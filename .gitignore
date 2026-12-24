@@ -1,0 +1,6 @@
+.dart_tool/
+build/
+__pycache__/
+.venv/
+.flutter-plugins-dependencies
+review.json
