@@ -1,9 +1,28 @@
 import unittest
+import gzip,json
+from national import parse_board,decode,DIRECTORY
 from datetime import date
 from catalog import compare,retire,identify
 from update import parse,reconcile
 
 class Checks(unittest.TestCase):
+    def test_directory(self):
+        boards=json.loads(DIRECTORY.read_text(encoding="utf8"))
+        self.assertEqual(len({r['state'] for r in boards}-{'Central'}),36)
+        self.assertEqual(sum(r['kind']=='Public service' for r in boards),29)
+        self.assertEqual(len(boards),len({r['url'] for r in boards}))
+        self.assertTrue(all(r['url'].startswith('https://') for r in boards))
+
+    def test_compressed_feed(self):
+        self.assertEqual(decode(gzip.compress(b'Official notice'),8),b'Official')
+
+    def test_listing_cannot_imply_open(self):
+        a='<a href="/2026.pdf">Recruitment examination notice</a>'
+        raw=a+a+a.replace('/2026','https://example.com/2026')
+        rows=parse_board('Assam PSC','Assam','https://apsc.nic.in/',raw,date(2026,12,24))
+        self.assertEqual(len(rows),1)
+        self.assertNotIn('close',rows[0])
+
     def test_result_expiry(self):
         rows=[dict(id='cycle',stage='Applications'),dict(id='next',stage='Result',title='Preliminary result')]
         for day,count in [(15,2),(16,1)]:

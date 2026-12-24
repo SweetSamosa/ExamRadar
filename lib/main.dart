@@ -1,6 +1,9 @@
 // Web platform adapter for browser storage and calendar downloads.
 // ignore_for_file: deprecated_member_use
 import 'dart:async';
+
+import 'status.dart';
+
 import 'dart:convert';
 import 'dart:html' as html;
 
@@ -36,7 +39,119 @@ class _Board extends State<Board> {
   RowData? data;
   String q = '', tab = 'All', message = '';
   bool busy = false;
-  late final Timer timer;
+  late final Timer timer, clock;
+  List<RowData> directory = [];
+  String filterState = 'All regions', kind = 'All types', term = '';
+  bool directoryError = false;
+  Future<void> loadBoards() async {
+    try {
+      final data = await html.HttpRequest.getString('boards.json')
+          .timeout(const Duration(seconds: 15));
+      if (mounted)
+        setState(() {
+          directory = List<RowData>.from(jsonDecode(data));
+          directoryError = false;
+        });
+    } catch (_) {
+      if (mounted) setState(() => directoryError = true);
+    }
+  }
+
+  bool boardMatch(RowData row, String q) => [
+    row['name'],
+    row['state'],
+    row['tags'],
+    row['kind'],
+    row['url'],
+  ].join(' ').toLowerCase().contains(q);
+  Widget selectFilter(
+    String current,
+    List<String> options,
+    ValueChanged<String> update,
+  ) {
+    return DropdownButtonFormField<String>(
+      initialValue: current,
+      isExpanded: true,
+      decoration: const InputDecoration(
+        filled: true,
+        fillColor: Colors.white,
+        border: OutlineInputBorder(),
+        isDense: true,
+      ),
+      items: [
+        for (final v in options)
+          DropdownMenuItem(
+            value: v,
+            child: Text(v, overflow: TextOverflow.ellipsis),
+          ),
+      ],
+      onChanged: (v) => setState(() => update(v!)),
+    );
+  }
+
+  Widget boardTile(RowData b) {
+    final site = Uri.parse(b['url']).host;
+    final icon = switch (b['kind']) {
+      'School' => Icons.menu_book_outlined,
+      'Railways' => Icons.train_outlined,
+      'Entrance' => Icons.school_outlined,
+      'Public service' => Icons.account_balance_outlined,
+      _ => Icons.work_outline,
+    };
+    return Material(
+      color: Colors.white,
+      borderRadius: BorderRadius.circular(17),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: () => html.window.open(b['url'], '_blank', 'noopener'),
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  Icon(icon, color: accent),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      b['state'],
+                      style: const TextStyle(
+                        color: accent,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                  ),
+                  const Icon(Icons.open_in_new, size: 18, color: accent),
+                ],
+              ),
+              const SizedBox(height: 12),
+              Text(
+                b['name'],
+                style: const TextStyle(
+                  color: ink,
+                  fontWeight: FontWeight.bold,
+                  fontSize: 17,
+                  height: 1.22,
+                ),
+              ),
+              const SizedBox(height: 9),
+              Text(
+                b['kind'],
+                style: const TextStyle(fontSize: 13, color: accent),
+              ),
+              Text(
+                site,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(color: Colors.black54, fontSize: 12),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
   final saved = <String, RowData>{};
   final search = TextEditingController();
   @override
@@ -60,12 +175,17 @@ class _Board extends State<Board> {
       message = 'Browser storage is unavailable.';
     }
     load();
+    loadBoards();
+    clock = Timer.periodic(const Duration(minutes: 1), (_) {
+      if (mounted) setState(() {});
+    });
     timer = Timer.periodic(const Duration(minutes: 15), (_) => load());
   }
 
   @override
   void dispose() {
     timer.cancel();
+    clock.cancel();
     search.dispose();
     super.dispose();
   }
@@ -90,6 +210,9 @@ class _Board extends State<Board> {
       for (final i in d['items']) {
         if (saved.containsKey(i['url'])) saved[i['url']] = i;
       }
+      for (final i in saved.values) {
+        if (!d['items'].any((r) => r['url'] == i['url'])) i['status'] = 'Stale';
+      }
       data = d;
       saved.removeWhere((k, i) => expired(i));
       message = '';
@@ -111,20 +234,8 @@ class _Board extends State<Board> {
       DateTime.now().difference(DateTime.parse(data!['checked'])).inHours >=
           12 ||
       message.startsWith('Refresh');
-  bool active(RowData i) =>
-      !stale &&
-      i['close'] != null &&
-      i['opens'] != null &&
-      i['resultDate'] == null &&
-      i['status'] != 'Stale' &&
-      i['status'] != 'Review required' &&
-      (i['deadline'] == null
-          ? now.isBefore(
-              DateTime.parse(i['close'] + 'T00:00:00Z')
-                  .add(const Duration(days: 1)),
-            )
-          : DateTime.parse(i['deadline']).isAfter(DateTime.now())) &&
-      !now.isBefore(DateTime.parse(i['opens'] + 'T00:00:00Z'));
+  String status(RowData i) => windowStatus(i, DateTime.now(), fresh: !stale);
+  bool active(RowData i) => status(i) == 'LIVE';
   void toggle(RowData i) => setState(() {
     if (saved.containsKey(i['url'])) {
       saved.remove(i['url']);
@@ -204,11 +315,19 @@ class _Board extends State<Board> {
                 ),
               ),
               const SizedBox(height: 16),
+              if (i['stage'] == 'Applications')
+                Text(
+                  active(i) ? 'LIVE  •  Applications open' : status(i),
+                  style: const TextStyle(
+                    fontWeight: FontWeight.bold,
+                    color: accent,
+                  ),
+                ),
               Text(i['status'] ?? 'Official listing • Dates not reviewed'),
               if (i['close'] != null) ...[
                 const SizedBox(height: 12),
                 Text(
-                  "Applications  ${i['opens']} – ${i['close']}\nPayment deadline  ${i['pay']}\nExam  ${i['exam'] ?? 'Check the official schedule'}",
+                  "Applications  ${i['opens']} – ${i['close']}\nPayment deadline  ${i['pay'] ?? 'See official notice'}\nExam  ${i['exam'] ?? 'Check the official schedule'}",
                   style: const TextStyle(
                     height: 1.6,
                     fontWeight: FontWeight.w600,
@@ -555,7 +674,7 @@ class _Board extends State<Board> {
                   ),
                 const SizedBox(height: 12),
                 const Text(
-                  'Current coverage includes central NTA exams and Bihar PSC. More boards can be added.',
+                  'Find portals nationwide in Boards. Only reviewed dates appear under Live.',
                   style: TextStyle(color: Colors.black54),
                 ),
               ],
@@ -613,15 +732,60 @@ class _Board extends State<Board> {
             children: [
               Row(
                 children: [
-                  Image.network(
-                    "${i['site'].toLowerCase()}.png",
-                    width: i['site'] == 'NTA' ? 135 : 45,
-                    height: 44,
-                    fit: BoxFit.contain,
-                    alignment: Alignment.centerLeft,
-                    errorBuilder: (_, a, b) => Text(i['site']),
-                  ),
-                  const Spacer(),
+                  if (['NTA', 'BPSC'].contains(i['site']))
+                    Flexible(
+                      child: Image.network(
+                        "${i['site'].toLowerCase()}.png",
+                        width: i['site'] == 'NTA' ? 120 : 45,
+                        height: 44,
+                        fit: BoxFit.contain,
+                        alignment: Alignment.centerLeft,
+                        errorBuilder: (_, a, b) => Text(i['site']),
+                      ),
+                    )
+                  else
+                    Expanded(
+                      child: Text(
+                        i['site'],
+                        style: const TextStyle(
+                          color: ink,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    ),
+                  if (['NTA', 'BPSC'].contains(i['site']))
+                    const SizedBox(width: 8),
+                  if (open)
+                    Tooltip(
+                      message: 'Applications are open',
+                      child: Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 9,
+                          vertical: 5,
+                        ),
+                        decoration: BoxDecoration(
+                          color: const Color(0xff067445),
+                          borderRadius: BorderRadius.circular(24),
+                        ),
+                        child: const Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Icon(Icons.circle, size: 7, color: Colors.white),
+                            SizedBox(width: 5),
+                            Text(
+                              'LIVE',
+                              style: TextStyle(
+                                color: Colors.white,
+                                letterSpacing: 1,
+                                fontWeight: FontWeight.w800,
+                                fontSize: 11,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  const SizedBox(width: 4),
                   IconButton(
                     tooltip: savedHere ? 'Remove from saved' : 'Add to saved',
                     icon: Icon(
@@ -661,7 +825,7 @@ class _Board extends State<Board> {
                 style: const TextStyle(fontSize: 13, color: Colors.black54),
               ),
               const SizedBox(height: 12),
-              if (open && i['pay'] != i['close'])
+              if (open && i['pay'] != null && i['pay'] != i['close'])
                 Text(
                   "Pay by ${nice(DateTime.parse(i['pay']))}",
                   style: const TextStyle(
@@ -685,9 +849,7 @@ class _Board extends State<Board> {
                       child: Text(
                         open
                             ? "Apply by ${nice(DateTime.parse(i['close']))}"
-                            : i['status'] == 'Review required'
-                            ? 'Under review'
-                            : i['stage'],
+                            : status(i),
                         style: const TextStyle(
                           color: ink,
                           fontWeight: FontWeight.w600,
@@ -696,7 +858,7 @@ class _Board extends State<Board> {
                       ),
                     ),
                   ),
-                  const Spacer(),
+                  const SizedBox(width: 10),
                   const Icon(Icons.arrow_outward, size: 19, color: accent),
                 ],
               ),
@@ -709,30 +871,46 @@ class _Board extends State<Board> {
 
   @override
   Widget build(BuildContext context) {
-    if (!ready || page == 3) return Scaffold(body: SafeArea(child: setup()));
+    if (!ready || page == 4) return Scaffold(body: SafeArea(child: setup()));
     final all = List<RowData>.from(data?['items'] ?? [])
         .where((i) => !expired(i))
         .toList();
-    final results = (page == 2 ? saved.values : all)
-        .where(
-          (i) =>
-              !expired(i) &&
-              (page == 2 ||
-                  (page == 0
-                      ? q != '' &&
-                            [
-                              i['title'],
-                              i['site'],
-                              i['name'],
-                              i['state'],
-                              i['category'],
-                            ].join(' ').toLowerCase().contains(q)
-                      : mode == 'Notices' ||
-                            active(i) && (mode == 'All open' || matches(i)))),
-        )
-        .toList();
+    final results =
+        (page == 3
+                ? <RowData>[]
+                : page == 2
+                ? saved.values
+                : all)
+            .where(
+              (i) =>
+                  !expired(i) &&
+                  (page == 2 ||
+                      (page == 0
+                          ? q != '' &&
+                                [
+                                  i['title'],
+                                  i['site'],
+                                  i['name'],
+                                  i['state'],
+                                  i['category'],
+                                ].join(' ').toLowerCase().contains(q)
+                          : mode == 'Notices' ||
+                                active(i) && (mode == 'Live' || matches(i)))),
+            )
+            .toList();
     if (page == 1 && mode != 'Notices')
       results.sort((a, b) => a['close'].compareTo(b['close']));
+    final boards = directory
+        .where(
+          (b) => page == 0
+              ? q.isNotEmpty && boardMatch(b, q)
+              : page == 3 &&
+                    (filterState == 'All regions' ||
+                        filterState == b['state']) &&
+                    (kind == 'All types' || kind == b['kind']) &&
+                    boardMatch(b, term),
+        )
+        .toList();
     final form = TextField(
       key: searchKey,
       controller: search,
@@ -782,6 +960,10 @@ class _Board extends State<Board> {
             icon: Icon(Icons.bookmark_outline),
             label: 'Saved',
           ),
+          NavigationDestination(
+            icon: Icon(Icons.account_balance_outlined),
+            label: 'Boards',
+          ),
           NavigationDestination(icon: Icon(Icons.tune), label: 'Profile'),
         ],
       ),
@@ -822,7 +1004,10 @@ class _Board extends State<Board> {
                             const Spacer(),
                             IconButton(
                               tooltip: 'Refresh feed',
-                              onPressed: load,
+                              onPressed: () {
+                                load();
+                                loadBoards();
+                              },
                               icon: const Icon(Icons.refresh),
                             ),
                           ],
@@ -830,12 +1015,64 @@ class _Board extends State<Board> {
                       if (busy) const LinearProgressIndicator(),
                       const SizedBox(height: 22),
                       heading(
-                        page == 1
+                        page == 3
+                            ? 'Boards & portals'
+                            : page == 1
                             ? 'Explore exams'
                             : page == 2
                             ? 'Saved notices'
                             : 'Search results',
                       ),
+                      if (page == 3) ...[
+                        const SizedBox(height: 8),
+                        Text(
+                          '${directory.length} portals across India • Directory links do not indicate open applications.',
+                        ),
+                        const SizedBox(height: 14),
+                        TextFormField(
+                          initialValue: term,
+                          key: const ValueKey('boardSearch'),
+                          decoration: const InputDecoration(
+                            prefixIcon: Icon(Icons.search),
+                            hintText: 'Find a board or exam',
+                            filled: true,
+                            fillColor: Colors.white,
+                            border: OutlineInputBorder(),
+                          ),
+                          onChanged: (v) =>
+                              setState(() => term = v.trim().toLowerCase()),
+                        ),
+                        const SizedBox(height: 10),
+                        Row(
+                          children: [
+                            Expanded(
+                              child: selectFilter(filterState, [
+                                'All regions',
+                                'Central',
+                                ...regions.skip(1),
+                              ], (v) => filterState = v),
+                            ),
+                            const SizedBox(width: 8),
+                            Expanded(
+                              child: selectFilter(kind, [
+                                'All types',
+                                'Public service',
+                                'Recruitment',
+                                'Entrance',
+                                'Railways',
+                                'School',
+                                'Professional',
+                              ], (v) => kind = v),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 12),
+                        Text(
+                          directoryError
+                              ? 'Directory unavailable. Tap refresh.'
+                              : '${boards.length} matching portals',
+                        ),
+                      ],
                       if (page == 1) ...[
                         const SizedBox(height: 6),
                         Text(
@@ -849,7 +1086,7 @@ class _Board extends State<Board> {
                         Wrap(
                           spacing: 7,
                           children: [
-                            for (final s in ['For you', 'All open', 'Notices'])
+                            for (final s in ['For you', 'Live', 'Notices'])
                               ChoiceChip(
                                 showCheckmark: false,
                                 selectedColor: ink,
@@ -871,11 +1108,11 @@ class _Board extends State<Board> {
                         ),
                       if (page == 1 && mode == 'For you')
                         const Text(
-                          'Matches use your education level. Check subject, age and experience rules before applying.',
+                          'LIVE means applications are open. Matches use your education level. Check subject, age and experience rules before applying.',
                           style: TextStyle(color: Colors.black54, fontSize: 13),
                         ),
                       const SizedBox(height: 16),
-                      if (results.isEmpty && !busy)
+                      if (results.isEmpty && boards.isEmpty && !busy)
                         Padding(
                           padding: const EdgeInsets.symmetric(vertical: 44),
                           child: Column(
@@ -889,8 +1126,8 @@ class _Board extends State<Board> {
                               Text(
                                 page == 2
                                     ? 'Tap the bookmark on a card to save it.'
-                                    : page == 0
-                                    ? 'No matching notices found.'
+                                    : page == 0 || page == 3
+                                    ? 'No matches found.'
                                     : 'No confirmed openings match this view.',
                                 textAlign: TextAlign.center,
                               ),
@@ -925,7 +1162,40 @@ class _Board extends State<Board> {
                         },
                       ),
                       const SizedBox(height: 18),
-                      if (data != null)
+                      if (boards.isNotEmpty) ...[
+                        if (page == 0)
+                          const Padding(
+                            padding: EdgeInsets.symmetric(vertical: 15),
+                            child: Text(
+                              'Boards & portals',
+                              style: TextStyle(
+                                fontWeight: FontWeight.bold,
+                                fontSize: 19,
+                              ),
+                            ),
+                          ),
+                        LayoutBuilder(
+                          builder: (c, b) {
+                            final n = b.maxWidth > 850
+                                ? 3
+                                : b.maxWidth > 590
+                                ? 2
+                                : 1;
+                            return Wrap(
+                              spacing: 14,
+                              runSpacing: 14,
+                              children: [
+                                for (final board in boards)
+                                  SizedBox(
+                                    width: (b.maxWidth - 14 * (n - 1)) / n,
+                                    child: boardTile(board),
+                                  ),
+                              ],
+                            );
+                          },
+                        ),
+                      ],
+                      if (page != 3 && data != null)
                         Text(
                           "Last check ${data!['checked'].substring(0, 16).replaceAll('T', ' ')} IST   •   Independent pilot",
                           style: const TextStyle(
@@ -941,4 +1211,3 @@ class _Board extends State<Board> {
     );
   }
 }
-

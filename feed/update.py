@@ -9,6 +9,7 @@ sys.path.insert(0,str(Path(__file__).with_name('vendor.zip')))
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
 from catalog import enrich
+from national import append_national,decode
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'web/feed.json'
@@ -20,7 +21,7 @@ def fetch(url):
     with urlopen(Request(url,headers={'User-Agent':'ExamRadar/0.1 (public notice reader)'}),timeout=25) as r:
         if urlparse(r.url).scheme!='https' or urlparse(r.url).hostname!=urlparse(url).hostname:
             raise ValueError('Unexpected redirect')
-        return r.read(12_000_000)
+        return decode(r.read(12_000_000),12_000_000)
 
 def parse(site,raw):
     soup=BeautifulSoup(raw,'html.parser')
@@ -97,6 +98,7 @@ def main():
         result['items']+=items
     if not any(result['health'].values()):raise RuntimeError(issues)
     enrich(result,old,fetch,issues)
+    append_national(result)
     print(len(result['items']),result['health'],issues)
     temp=OUT.with_suffix('.tmp')
     temp.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')
