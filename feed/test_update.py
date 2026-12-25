@@ -10,6 +10,18 @@ from catalog import compare,retire,identify
 from central import reports, dynamic, authority
 
 class Checks(unittest.TestCase):
+    def test_official_cache(self):
+        from central import supplement, SSC
+        entry=dict(site='SSC',title='Notice',url=SSC+'#:~:text=Notice')
+        saved=dict(seen='2026-12-25',items=[entry,entry,dict(entry,url='https://example.org/')])
+        for day,count in [(25,1),(28,1),(29,0)]:
+            result=dict(checked='2026-12-'+str(day),boards={'SSC':'Unavailable'},items=[],results={})
+            supplement(result,saved)
+            self.assertEqual(len(result['items']),count)
+            if count:
+                self.assertEqual(result['items'][0]['seen'],saved['seen'])
+                self.assertNotIn('close',result['items'][0])
+
     def test_portal_dates(self):
         page = '<div class="flx"><div class="dateBox"><span class="year">Dec</span><span class="date">22</span><span class="year">2026</span></div><div class="rightSection"><p class="text">GD notice</p></div></div>'
         self.assertEqual(len(list(dynamic('SSC',page,date(2026,12,25)))),1)

@@ -11,7 +11,7 @@ from pypdf import PdfReader
 from catalog import enrich
 from national import append_national,decode
 from discovery import discover
-from central import append_central
+from central import append_central, supplement
 from regional import add_regional
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -105,6 +105,7 @@ def main():
     add_regional(result)
     append_central(result)
     discover(result,old)
+    supplement(result,json.loads((ROOT/'feed/official_cache.json').read_text(encoding='utf8')))
     print(len(result['items']),result['health'],issues)
     temp=OUT.with_suffix('.tmp')
     temp.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')

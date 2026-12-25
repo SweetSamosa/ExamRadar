@@ -169,3 +169,27 @@ def append_central(result):
     add('SarkariExam',lambda: reports(collect(SARKARI),today))
     for sector in ('railway','ssc','banking','defence'):
         add('GovExamTracker '+sector,lambda: reports(collect(TRACKER+'category/'+sector),today,sector))
+
+def supplement(result, snapshot):
+    """Add recent official links checked outside the runner, without renewing their age."""
+    seen = date.fromisoformat(snapshot['seen'])
+    today = date.fromisoformat(result['checked'][:10])
+    if not 0 <= (today-seen).days <= 3:
+        return
+    known = {i['url'] for i in result['items']}
+    for entry in snapshot['items']:
+        site, url = entry['site'], entry['url']
+        if site=='SSC' and url.startswith(SSC+'#:~:text='):
+            key='SSC'
+        elif site=='IBPS' and url.startswith(IBPS+'wp-content/uploads/') and url.lower().endswith('.pdf'):
+            key='IBPS recruitment pages'
+        else:
+            continue
+        if result['boards'].get(key) not in ('Unavailable','0 new notices'):
+            continue
+        if url in known or url in result['results']:
+            continue
+        row = notice(site,entry['title'],url)
+        row.update(status='Cached official notice • last checked '+str(seen),seen=str(seen))
+        result['items'].append(row)
+        known.add(url)
