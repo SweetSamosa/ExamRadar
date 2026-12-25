@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T12:03:07+05:30",
+  "checked": "2026-12-25T12:49:48+05:30",
   "items": [
     {
       "title": "Facility to withdraw candidature with partial refund of application fee - JEE (Main) 2027-(Session 1) - reg.",
@@ -655,23 +655,6 @@
       "status": "Official listing • Check PDF for dates"
     },
     {
-      "id": "https://www.cbse.gov.in/cbsenew/documents/Detailed_Notification_17122026.pdf",
-      "title": "CBSE recruitment on deputation • 2026",
-      "url": "https://www.cbse.gov.in/cbsenew/documents/Detailed_Notification_17122026.pdf",
-      "site": "CBSE",
-      "state": "Central",
-      "name": "CBSE • Deputation",
-      "stage": "Applications",
-      "level": 3,
-      "category": "Jobs",
-      "status": "One official record • page 1",
-      "opens": "2026-12-18",
-      "close": "2027-02-02",
-      "apply": "https://www.cbse.gov.in/cbsenew/recruitment.html",
-      "detail": "Five posts across four roles. Online submission only. The initial deputation is three years.",
-      "eligibility": "For serving officers meeting the role-specific criteria. Maximum age 56 on the closing date. See pages 6–9 for service, qualification and experience requirements."
-    },
-    {
       "id": "https://www.cbse.gov.in/cbsenew/documents/DRQ2026_Tier-II_Result_notice_15052026.pdf",
       "title": "Result Notice for DRQ2026 (Tier-II) examination (358 KB) 15/05/2026",
       "url": "https://www.cbse.gov.in/cbsenew/documents/DRQ2026_Tier-II_Result_notice_15052026.pdf",
@@ -730,11 +713,23 @@
       "level": 0,
       "category": "Jobs",
       "status": "Official listing • Check PDF for dates"
+    },
+    {
+      "id": "https://www.cbse.gov.in/cbsenew/documents/PUBLIC_NOTICE_KEY_CHALLANGE_DRQ2026_11022026.pdf",
+      "title": "Public Notice (OMR and Answer Keys ) (427 KB)",
+      "url": "https://www.cbse.gov.in/cbsenew/documents/PUBLIC_NOTICE_KEY_CHALLANGE_DRQ2026_11022026.pdf",
+      "site": "CBSE",
+      "state": "Central",
+      "name": "CBSE • Public Notice (OMR and Answer Keys ) (427 KB)",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates"
     }
   ],
   "health": {
-    "NTA": "2026-12-25T12:03:07+05:30",
-    "BPSC": "2026-12-25T12:03:07+05:30",
+    "NTA": "2026-12-25T12:49:48+05:30",
+    "BPSC": "2026-12-25T12:49:48+05:30",
     "Sarkari Result": null
   },
   "results": {
@@ -758,7 +753,7 @@
     "Manipur PSC": "Notices found",
     "Meghalaya PSC": "Notices found",
     "Mizoram PSC": "Unavailable",
-    "Nagaland PSC": "Unavailable",
+    "Nagaland PSC": "No matching notices",
     "Odisha PSC": "No matching notices",
     "Punjab PSC": "Unavailable",
     "Rajasthan PSC": "Unavailable",
