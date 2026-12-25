@@ -10,6 +10,14 @@ from catalog import compare,retire,identify
 from central import reports, dynamic, authority
 
 class Checks(unittest.TestCase):
+    def test_authority_links(self):
+        from official import extract,allowed
+        body='<a href="https://ssc.gov.in/a.pdf">Details</a><a href="https://ssc.gov.in/">Official website</a>'
+        page=body+body+'<a href="https://example.org/c.pdf">Download</a>'
+        self.assertEqual([i['kind'] for i in extract(page,'https://www.sarkariexam.com/')],['Document','Official site'])
+        for url in ['https://ssc.gov.in.example.org/a.pdf','https://user@ssc.gov.in/a.pdf','https://ssc.gov.in/redirect?url=https://example.org','http://ssc.gov.in/']:
+            self.assertFalse(allowed(url))
+
     def test_official_cache(self):
         from central import supplement, SSC
         entry=dict(site='SSC',title='Notice',url=SSC+'#:~:text=Notice')

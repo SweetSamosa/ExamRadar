@@ -9,6 +9,7 @@ sys.path.insert(0,str(Path(__file__).with_name('vendor.zip')))
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
 from catalog import enrich
+from official import enrich_links
 from national import append_national,decode
 from discovery import discover
 from central import append_central, supplement
@@ -106,6 +107,7 @@ def main():
     append_central(result)
     discover(result,old)
     supplement(result,json.loads((ROOT/'feed/official_cache.json').read_text(encoding='utf8')))
+    enrich_links(result,old)
     print(len(result['items']),result['health'],issues)
     temp=OUT.with_suffix('.tmp')
     temp.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')
