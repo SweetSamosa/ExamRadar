@@ -977,7 +977,19 @@ class _Board extends State<Board> {
         : i['reportedClose'] != null
         ? 2
         : 3;
+    int relevance(RowData item) {
+      if (page != 0 || q.isEmpty) return 0;
+      final site = item['site'].toString().toLowerCase();
+      final name = item['name'].toString().toLowerCase();
+      if (site == q || name.startsWith('$q •')) return 0;
+      if (q == 'ssc' && site.startsWith('staff selection commission')) return 0;
+      if (name.startsWith('$q ')) return 1;
+      return 2;
+    }
+
     results.sort((a, b) {
+      final match = relevance(a).compareTo(relevance(b));
+      if (match != 0) return match;
       final order = rank(a).compareTo(rank(b));
       if (order != 0) return order;
       return (a['close'] ?? a['reportedClose'] ?? '9999').toString().compareTo(
