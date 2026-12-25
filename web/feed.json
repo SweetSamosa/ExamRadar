@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T13:28:11+05:30",
+  "checked": "2026-12-25T13:47:11+05:30",
   "items": [
     {
       "title": "Facility to withdraw candidature with partial refund of application fee - JEE (Main) 2027-(Session 1) - reg.",
@@ -1268,6 +1268,19 @@
       "site": "Meghalaya PSC",
       "state": "Meghalaya",
       "name": "Meghalaya PSC • PROGRAMME FOR EXAMINATION. Assistant Librarian under Megha",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-25"
+    },
+    {
+      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "site": "IBPS",
+      "state": "Central",
+      "name": "IBPS • Corrigendum dated 23.12.2026 in connection with CRP-CSA-XV",
       "stage": "Notice",
       "level": 0,
       "category": "Jobs",
@@ -2635,6 +2648,58 @@
       "seen": "2026-12-25"
     },
     {
+      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-PO_MT-XVI_Vacancy_Update3.pdf",
+      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-PO_MT-XVI_Vacancy_Update3.pdf",
+      "name": "IBPS • Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
+      "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
+      "site": "IBPS",
+      "category": "Jobs",
+      "state": "Central",
+      "level": 0,
+      "stage": "Notice",
+      "status": "Official notice • Check dates on the portal",
+      "seen": "2026-12-25"
+    },
+    {
+      "id": "https://www.ibps.in/wp-content/uploads/Annexure-I_PO_Updated-on-24.12.2026.pdf",
+      "url": "https://www.ibps.in/wp-content/uploads/Annexure-I_PO_Updated-on-24.12.2026.pdf",
+      "name": "IBPS • Updated Vacancies as on 24.12.2026 for Common Recruitment Process for ",
+      "title": "Updated Vacancies as on 24.12.2026 for Common Recruitment Process for CRP-PO/MTs-XVI",
+      "site": "IBPS",
+      "category": "Jobs",
+      "state": "Central",
+      "level": 0,
+      "stage": "Notice",
+      "status": "Official notice • Check dates on the portal",
+      "seen": "2026-12-25"
+    },
+    {
+      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-SPL-XVI_Vacancy_Update3.pdf",
+      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-SPL-XVI_Vacancy_Update3.pdf",
+      "name": "IBPS • Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
+      "title": "Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
+      "site": "IBPS",
+      "category": "Jobs",
+      "state": "Central",
+      "level": 0,
+      "stage": "Notice",
+      "status": "Official notice • Check dates on the portal",
+      "seen": "2026-12-25"
+    },
+    {
+      "id": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-24.12.2026.pdf",
+      "url": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-24.12.2026.pdf",
+      "name": "IBPS • Updated Vacancies as on 24.12.2026 for Common Recruitment Process for ",
+      "title": "Updated Vacancies as on 24.12.2026 for Common Recruitment Process for CRP-SPL-XVI",
+      "site": "IBPS",
+      "category": "Jobs",
+      "state": "Central",
+      "level": 0,
+      "stage": "Notice",
+      "status": "Official notice • Check dates on the portal",
+      "seen": "2026-12-25"
+    },
+    {
       "id": "https://www.sarkariexam.com/rrb-technician-grade-i-iii-2026/",
       "url": "https://www.sarkariexam.com/rrb-technician-grade-i-iii-2026/",
       "name": "Railway RRB • Railway RRB Technician Grade I & III Online Form 2026 (6565 Posts) – A",
@@ -2650,7 +2715,38 @@
         "https://www.rrbapply.gov.in/#/auth/landing"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://rrb.indianrailways.gov.in/-/image/1792060256462Notice_on_viewing_of_obj_tracker_Tech_Grade-I_Signal.pdf/examsDocuments",
+          "kind": "Document"
+        },
+        {
+          "url": "https://rrb.indianrailways.gov.in/-/image/1792060491825Notice_on_viewing_of_obj_tracker__Tech_Grade_III.pdf/examsDocuments",
+          "kind": "Document"
+        },
+        {
+          "url": "https://rrb.indianrailways.gov.in/-/image/1789045819129notice_on_appln_status_ENGLISH.pdf/examsDocuments",
+          "kind": "Document"
+        },
+        {
+          "url": "https://rrb.indianrailways.gov.in/-/image/1789044386892Tentative_schedule_tec_02_2026_ENGLISH.pdf/examsDocuments",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.rrbapply.gov.in/",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://www.rrbapply.gov.in/#/auth/home",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://rrb.indianrailways.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariexam.com/ssc-chsl-2026/",
@@ -2668,7 +2764,34 @@
         "https://ssc.gov.in/home/notice-board"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2026.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://ssc.gov.in/candidate-portal/one-time-registration/home-page",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://ssc.gov.in/login",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://ssc.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariexam.com/rrb-ntpc-102-ug-level-07-2026/",
@@ -2686,7 +2809,38 @@
         "https://www.rrbapply.gov.in/#/auth/landing"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://rrb.indianrailways.gov.in/-/image/1797057703427Notice_on_Application_Status_CEN-07_2026_(English).pdf/examsDocuments",
+          "kind": "Document"
+        },
+        {
+          "url": "https://rrb.indianrailways.gov.in/-/image/1796730171756Tentative_schedule_notice_for_CBT-1_under_CEN__07-2026__English_(1).pdf/examsDocuments",
+          "kind": "Document"
+        },
+        {
+          "url": "https://rrb.indianrailways.gov.in/-/image/1796730227276Tentative_schedule_notice_for_CBT_-1_under_CEN__07-2026__Hindi_(1).pdf/examsDocuments",
+          "kind": "Document"
+        },
+        {
+          "url": "https://rrb.indianrailways.gov.in/-/image/1794594347754corrigendum1.pdf/examsDocuments",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.rrbapply.gov.in/#/auth/landing",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://www.rrbapply.gov.in/#/auth/home",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://rrb.indianrailways.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariexam.com/rrb-ntpc-graduate-level-06-2026/",
@@ -2704,7 +2858,34 @@
         "https://www.rrbapply.gov.in/#/auth/landing"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://rrb.indianrailways.gov.in/-/image/1796988633780Notice_regarding_city_intimation_slip_&_helpdesk_link_for_CBT-1_under_CEN-06_2026_(English).pdf/examsDocuments",
+          "kind": "Document"
+        },
+        {
+          "url": "https://rrb.indianrailways.gov.in/-/image/1796126438652Notice_regarding_Tentative_CBT-1_Exam_dates_under_CEN-06_2026_(NTPC_Graduate).pdf/examsDocuments",
+          "kind": "Document"
+        },
+        {
+          "url": "https://rrb.indianrailways.gov.in/-/image/1796126438654Notice_regarding_Tentative_CBT-1_Exam_dates_under_CEN-06_2026_(NTPC_Graduate)_hindi.pdf/examsDocuments",
+          "kind": "Document"
+        },
+        {
+          "url": "https://rrb.indianrailways.gov.in/-/image/1795638880094Notice_on_Application_Status_CEN-06-2026.pdf/examsDocuments",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.rrbapply.gov.in/#/auth/landing",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://rrb.indianrailways.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariexam.com/ibps-clerk-csa-16th-2026/",
@@ -2722,7 +2903,42 @@
         "https://www.ibps.in/"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_29.09.2026.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_03.09.26.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-for-extension_CRP_CSA_XVI.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://ibpsreg.ibps.in/csaxvijul26/omeclza_dec26/login.php?appid=d0769518d0dcfaa925ddbaf209092fea",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://ibpsreg.ibps.in/csaxvijul26/scdcsay_dec26/downloadstart.php",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://ibpsreg.ibps.in/csaxvijul26/oecla_sep26/login.php?appid=948c445571d2f4e9f8749da0111eee4b",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariexam.com/rrb-group-d-2027/",
@@ -2740,7 +2956,14 @@
         "https://www.rrbapply.gov.in/#/auth/landing"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://rrb.indianrailways.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariexam.com/indian-army-ssc-technical-69th-men-october-2027/",
@@ -2758,7 +2981,14 @@
         "https://joinindianarmy.nic.in/"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://joinindianarmy.nic.in/Authentication.aspx",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariexam.com/indian-army-ssc-technical-69th-women-october-2027/",
@@ -2776,7 +3006,14 @@
         "https://joinindianarmy.nic.in/"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://joinindianarmy.nic.in/Authentication.aspx",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariexam.com/rrc-wr-apprentice-2027/",
@@ -2830,7 +3067,34 @@
         "https://www.ibps.in/"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://www.ibps.in/wp-content/uploads/IMPORTANT-NOTICE_Edit_Window_RRBs.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://ibpsreg.ibps.in/rrbxvaug26/osmecla_dec26/login.php?appid=1ca83c43d8f90ce480d9a23c8e8a10ba",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://ibpsreg.ibps.in/rrbxvaug26/oeclma_dece26/login.php?appid=591af8fd17f38c6eb0e8696412f4cbe0",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://ibpsreg.ibps.in/rrboaxvaug26/opyexcla_nov26/login.php?appid=938356007e1899e1dcd222a992f77ba0",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.govexamtracker.com/jobs/1432-rrb-cen-07-2026-city-intimation-for-cbt-1-25-dec-2026",
@@ -2848,7 +3112,14 @@
         "https://www.rrbapply.gov.in/#/auth/landing"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://rrb.indianrailways.gov.in/chandigarh",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.govexamtracker.com/jobs/1331-rrb-section-controller-cen-03-2026-scorecard-of-cbt-for-cen-03-2026-section-cont",
@@ -2866,7 +3137,14 @@
         "https://www.rrbapply.gov.in/#/auth/landing"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://rrb.indianrailways.gov.in/chandigarh",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.govexamtracker.com/jobs/1265-rrb-cen-06-2026-of-city-intimation-slip-for-cbt-1-under-cen-06-2026-ntpc-g-12-de",
@@ -2884,7 +3162,14 @@
         "https://www.rrbapply.gov.in/#/auth/landing"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://rrb.indianrailways.gov.in/chandigarh",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.govexamtracker.com/jobs/1278-updated-final-vacancy-for-multi-tasking-non-technical-and-havaldar-cbic-amp-cbn",
@@ -2902,7 +3187,14 @@
         "https://ssc.gov.in/home/notice-board"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/MTS_2026_updated%20final%20vacancy%20as%20on%2014.12.2026.pdf",
+          "kind": "Document"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.govexamtracker.com/jobs/1422-identity-verification-iv-for-the-candidates-shortlisted-in-frta-of-multi-tasking",
@@ -2920,7 +3212,14 @@
         "https://ssc.gov.in/home/notice-board"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/MTS2025_IV_24122026.pdf",
+          "kind": "Document"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.govexamtracker.com/jobs/1367-stenographer-grade-c-and-d-examination-2026-declaration-of-result-of-computer-ba",
@@ -2938,7 +3237,14 @@
         "https://ssc.gov.in/home/notice-board"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_steno_2026_23122026.pdf",
+          "kind": "Document"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.govexamtracker.com/jobs/1325-multi-tasking-non-technical-staff-and-havaldar-cbic-and-cbn-examination-2025-dec",
@@ -2956,7 +3262,14 @@
         "https://ssc.gov.in/home/notice-board"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/result_writeup_18122026.pdf",
+          "kind": "Document"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.govexamtracker.com/jobs/1398-updated-vacancies-as-on-23-12-2026-for-common-recruitment-process-for-crp-csa-xv",
@@ -2974,7 +3287,14 @@
         "https://www.ibps.in/"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+          "kind": "Document"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.govexamtracker.com/jobs/1264-interview-call-letter-for-crp-spl-xvi",
@@ -3010,7 +3330,14 @@
         "https://joinindianarmy.nic.in/"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://joinindianarmy.nic.in/OpenRallySchedule.htm",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.govexamtracker.com/jobs/1414-eligibility-criteria-for-agniveer-recruitment",
@@ -3028,7 +3355,14 @@
         "https://joinindianarmy.nic.in/"
       ],
       "detail": "The supporting source opens the organising body’s portal. Application dates have not been verified.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://joinindianarmy.nic.in/eligibility-criteria-for-agniveer-recruitment-process.htm",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2027/upsrtc-conductor-all-district/",
@@ -3043,7 +3377,18 @@
       "reportedClose": "2027-01-08",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://upsrtc.up.gov.in/site/writereaddata/UploadNews/corrigendum/pdf/C_202612241646559255.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://upsrtc.up.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/iim-sambalpur-various-dec-2026/",
@@ -3058,7 +3403,22 @@
       "reportedClose": "2027-01-11",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://iimsambalpur.ac.in/uploads/documents/20261218055755_08dedc48fae70446.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://ntrecruit.iimsambalpur.ac.in/",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://iimsambalpur.ac.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/du-non-teaching-post-dec-2026/",
@@ -3073,7 +3433,22 @@
       "reportedClose": "2027-01-02",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://dunt.uod.ac.in/index.php/site/login",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19321&cntnt01returnid=219",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://www.du.ac.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2027/navy-ssc-officer-st28/",
@@ -3088,7 +3463,18 @@
       "reportedClose": "2027-02-04",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://www.joinindiannavy.gov.in/en/account/account/state",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://www.joinindiannavy.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/ahc-uphjs-2026/",
@@ -3133,7 +3519,30 @@
       "reportedClose": "2026-12-30",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.upessc.up.gov.in/syllabus/ede204de-908b-435f-9028-5fe87a4d460c.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.upessc.up.gov.in/syllabus/6f31864c-e9ce-4e7c-aa44-77924ddc8213.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://upessc.up.gov.in/Notice/7f12-b8f3-4fc3-fc59-5e5a.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://upessc.up.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/iocl-mathura-apprentice-dec26/",
@@ -3163,7 +3572,22 @@
       "reportedClose": "2027-01-22",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-262026-District-Art-Culture-Officer-Art-Culture-Dept_BPSC-20261207-t6ar0e.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://bpsconline.bihar.gov.in/candidate/login",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://bpsc.bihar.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/iiit-kota-recruitment-dec26/",
@@ -3178,7 +3602,26 @@
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://cdn.iiitkota.ac.in/recruitment/2026-12-11_Non-Faculty%20Advertisement%202026.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://cdn.iiitkota.ac.in/recruitment/2026-12-11_Faculty%20Advertisement%202026.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://iiitkota.ac.in/recruitment",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://iiitkota.ac.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/hppsc-various-post-dec-2026/",
@@ -3193,7 +3636,22 @@
       "reportedClose": "2027-01-18",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://hppsconline.hp.gov.in/HPPSC/ApplicantRegistration/Home/Login",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://hppsc.hp.gov.in/CommonControls/ViewCMSFile?qs=KI3gZ53zz1wSGo29lXLTBfw1DHezN8KfEg%2BrikZhi%2FLLqiZME0%2BQRfdkGlH8WWhtzbI7zyGuzgoXG0At3DuEH2UJBFplb2fAkWBYTP8ZEq8%3D",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://hppsc.hp.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/crpf-paramedical-staff-jan27/",
@@ -3208,7 +3666,18 @@
       "reportedClose": "2027-01-30",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://crpf.mha.gov.in/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/bpsc-asso-prof-advt23-25-2026/",
@@ -3223,7 +3692,22 @@
       "reportedClose": "2027-01-21",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-23-252026-Associate-Professor-Phy-Math-Chem-in-EC_BPSC-20261127-8o94lb.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://bpsconline.bihar.gov.in/candidate/login",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://bpsc.bihar.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/coast-guard-cgcat-2028/",
@@ -3238,7 +3722,14 @@
       "reportedClose": "2026-12-27",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://joinindiancoastguard.cdac.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/apsc-14-2026/",
@@ -3253,7 +3744,18 @@
       "reportedClose": "2027-01-20",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://apsc.nic.in/advt_2026/Advt_14_2026_APGCL.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.apsc.nic.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/hprca-clerk-ldr-advt-16-2026/",
@@ -3268,7 +3770,14 @@
       "reportedClose": "2027-01-15",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://hprca.hp.gov.in/homepage",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/mdl-mazagon-apprentices-dec26/",
@@ -3298,7 +3807,14 @@
       "reportedClose": "2026-12-27",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://www.apprenticeshipindia.gov.in/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/ippb-ja-am-dec-2026/",
@@ -3328,7 +3844,18 @@
       "reportedClose": "2027-01-10",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://niperhyd.ac.in/PDFFiles/Non-Faculty%20Notification_2026_Final.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://niperhyd.ac.in/index.html",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/cgssb-sub-engineer-dec26/",
@@ -3343,7 +3870,22 @@
       "reportedClose": "2027-01-08",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://cgssb.cgstate.gov.in/uploads/posts/1797330054286-407774679.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://vyapamprofile.cgstate.gov.in/online/",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://cgssb.cgstate.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/bihar-bseidc-ae-je-dec26/",
@@ -3358,7 +3900,18 @@
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://bseidc.bihar.gov.in/media/public_content/homepage_notices/Requirement_JE_AE_Advt_04_2026.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://bseidc.bihar.gov.in/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/hprca-fireman-dec26/",
@@ -3373,7 +3926,14 @@
       "reportedClose": "2027-01-15",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://hprca.hp.gov.in/homepage",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/navy-btech-entry-july2027/",
@@ -3388,7 +3948,22 @@
       "reportedClose": "2027-01-11",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.joinindiannavy.gov.in/account/state",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://www.joinindiannavy.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/goa-gssc-advt-05-06-2026/",
@@ -3403,7 +3978,18 @@
       "reportedClose": "2027-01-04",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://cbes.goa.gov.in/advertisement",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://cbes.goa.gov.in/landing",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/asrb-icar-technical-assistant-nov26/",
@@ -3418,7 +4004,22 @@
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://asrb.gov.in/UserDocs/__/__9667ca70-b8b3-4269-88f2-6c495401f63d_doc01689820261217193516_.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://asrb.gov.in/asset/pdf/netSyllabus/T3T4%20Syllabus.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://asrb.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2027/up-police-si-asi-01-2026/",
@@ -3433,7 +4034,18 @@
       "reportedClose": "2027-01-17",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://uppbpb.gov.in/Home/Index",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/bom-specialist-officer-dec26/",
@@ -3448,7 +4060,14 @@
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ibpsreg.ibps.in/bomgeooct26/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/bpsc-ag-assistant-director-nov26/",
@@ -3463,7 +4082,26 @@
       "reportedClose": "2027-01-12",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Agriculture-Advt-No.-17-to-21-2026_BPSC-20261126-mj9cbs.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice_BPSC-20261126-8n7etp.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://bpsconline.bihar.gov.in/candidate/login",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://bpsc.bihar.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/pgimer-group-b-and-c-dec26/",
@@ -3493,7 +4131,26 @@
       "reportedClose": "2027-01-01",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://nats.education.gov.in/",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://www.apprenticeshipindia.gov.in/",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://www.drdo.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/uksssc-graduate-advt-87-2026/",
@@ -3508,7 +4165,18 @@
       "reportedClose": "2027-01-10",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011736894850.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://sssc.uk.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/sb-junior-officer-dec2026/",
@@ -3523,7 +4191,14 @@
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ibpsreg.ibps.in/crnssbloct26/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/biada-various-post-dec2026/",
@@ -3538,7 +4213,22 @@
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://biada1.bihar.gov.in/UploadFile/LatestNews/2026/Dec/09-Dec-2026/IMG_c740dc4e-4cf1-4d54-831e-3c78c0174d4e.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://biada1.bihar.gov.in/Recruitment/LOGIN.ASPX",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://biada1.bihar.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2027/up-police-constable-dec26/",
@@ -3553,7 +4243,14 @@
       "reportedClose": "2027-01-10",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://uppbpb.gov.in/Home/Index",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/mdnl-various-post-dec2026/",
@@ -3583,7 +4280,18 @@
       "reportedClose": "2026-12-26",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://www.apprenticeshipindia.gov.in/",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://www.apprenticeshipindia.gov.in/candidate-login",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/bob-hrm-rec-advt-2026-21/",
@@ -3613,7 +4321,14 @@
       "reportedClose": "2027-01-08",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ibpsreg.ibps.in/nseclnove26/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/bob-hrm-rec-advt-2026-22/",
@@ -3643,7 +4358,18 @@
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://sssc.uk.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/uksssc-various-post-nov26/",
@@ -3658,7 +4384,18 @@
       "reportedClose": "2026-12-30",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://sssc.uk.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/nlc-india-paramedical-dec26/",
@@ -3688,7 +4425,14 @@
       "reportedClose": "2027-01-04",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://uppbpb.gov.in/Home/Index",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/kerala-hc-assistant-dec-2026/",
@@ -3703,7 +4447,18 @@
       "reportedClose": "2026-12-26",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://hckrecruitment.keralacourts.in/hckrecruitment/Login",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://hckrecruitment.keralacourts.in/hckrecruitment/Recruitment",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/rrc-ncr-scouts-dec-2026/",
@@ -3733,7 +4488,22 @@
       "reportedClose": "2027-01-31",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://iiitl.ac.in/wp-content/uploads/2026/11/Non-Teaching-Advt.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://iiitl.ac.in/wp-content/uploads/2026/11/Faculty-dvertisement.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://iiitl.ac.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/nhpc-engineer-07-2026/",
@@ -3763,7 +4533,22 @@
       "reportedClose": "2026-12-30",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://bpsconline.bihar.gov.in/candidate/login",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://bpsc.bihar.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/npc-technical-assistant-nov26/",
@@ -3778,7 +4563,18 @@
       "reportedClose": "2026-12-28",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://npcindia.gov.in/api/v1/careers/files/career_20261130063322_c35ee6eeeb0747b6b780383e9ebc8805.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://npcindia.gov.in/career",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/latestjob/#:~:text=MPPSC%20Pre%202027%20Online%20Form",
@@ -3808,7 +4604,18 @@
       "reportedClose": "2027-04-08",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://kiitee.kiit.ac.in/wp-content/uploads/2026/11/Information-Brochure-17th-November-2027.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://kiitee.kiit.ac.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2027/bihar-bseb-deled-dec27/",
@@ -3838,7 +4645,22 @@
       "reportedClose": "2027-01-10",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://edudel.nic.in/CMShriApp/CMSHRIbranch_GuidelinesforAdmissionstoClassesVIandIXandXI_dt_18122026_1039_45.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.edudel.nic.in/cmshriapp/home.aspx",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://www.edudel.nic.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2027/up-polytechnic-jeecup-2027/",
@@ -3853,7 +4675,22 @@
       "reportedClose": "2027-04-20",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s325db67c5657914454081c6a18e93d6dd/uploads/2026/11/20261130479036053.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://jeecup.admissions.nic.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.sarkariresult.com/2026/atal-samiti-prayagraj-nov-2026/",
@@ -3868,7 +4705,14 @@
       "reportedClose": "2027-01-05",
       "sourceType": "publisher",
       "status": "Cached listing • check dates",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://prayagraj.nic.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/western-railway-apprentice-recruitment.html",
@@ -3898,7 +4742,14 @@
       "reportedClose": "2027-02-03",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://upsconline.nic.in/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/aiims-awantipora-senior-resident.html",
@@ -3958,7 +4809,14 @@
       "reportedClose": "2027-01-14",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://cbri.res.in/notifications/recruitments/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/drdo-arde-iti-apprentice-recruitment.html",
@@ -4018,7 +4876,14 @@
       "reportedClose": "2027-01-06",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://asrb.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/sainik-school-amethi-recruitment-2027.html",
@@ -4048,7 +4913,18 @@
       "reportedClose": "2027-01-10",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s33de568f8597b94bda53149c7d7f5958c/uploads/2026/12/202612041051758305.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://ncmei.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/nhpc-limited-apprentice-recruitment.html",
@@ -4063,7 +4939,18 @@
       "reportedClose": "2027-01-05",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://nats.education.gov.in",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://apprenticeshipindia.gov.in",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/sainik-school-korukonda-recruitment.html",
@@ -4093,7 +4980,14 @@
       "reportedClose": "2027-01-10",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ibpsreg.ibps.in/ippblmay26/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/rcfl-operator-chemical-trainee.html",
@@ -4108,7 +5002,14 @@
       "reportedClose": "2027-01-06",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ibpsreg.ibps.in/rcflocedec26/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/bel-trainee-engineer-recruitment-2027.html",
@@ -4138,7 +5039,14 @@
       "reportedClose": "2027-01-11",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ibpsreg.ibps.in/nabrdamdec26/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/ntpc-limited-assistant-officer.html",
@@ -4213,7 +5121,18 @@
       "reportedClose": "2026-12-25",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://cetonline.karnataka.gov.in/keawebentry456/dsepuerpc2026/PU_RPC_NOTI_26112026kannada.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://cetonline.karnataka.gov.in/kea/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/india-seeds-recruitment.html",
@@ -4228,7 +5147,14 @@
       "reportedClose": "2027-01-08",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ibpsreg.ibps.in/nseclnove26/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/11/bhel-supervisor-trainee-recruitment-2027.html",
@@ -4258,7 +5184,18 @@
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://nats.education.gov.in/",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://drdo.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/gbpihed-recruitment.html",
@@ -4273,7 +5210,14 @@
       "reportedClose": "2026-12-30",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://gbpihed.gov.in/PDF/Recruitment/Rec_Doc17969090661796907298_Advt_GBPI_1_26.pdf",
+          "kind": "Document"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/cihts-non-teaching-recruitment.html",
@@ -4288,7 +5232,18 @@
       "reportedClose": "2027-01-04",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://cihts.ac.in/wp-content/uploads/2026/12/Advertisement-03_2026.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://cihts.ac.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/uksssc-constable-fireman-jail-warder.html",
@@ -4318,7 +5273,22 @@
       "reportedClose": "2027-01-22",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ichr.ac.in/assets/upload-pdf/Notification-for-ICHR-JRF-2026-27.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://ichr.ac.in/assets/upload-pdf/Application-Form-for-ICHR-JRF-2026-27.docx",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://ichr.ac.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/seci-experienced-professionals.html",
@@ -4378,7 +5348,14 @@
       "reportedClose": "2026-12-26",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://www.apprenticeshipindia.gov.in/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/ippb-cyber-security-expert-recruitment.html",
@@ -4393,7 +5370,14 @@
       "reportedClose": "2026-12-25",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ibpsreg.ibps.in/ippbcsenov26/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/gujarat-high-court-stenographer.html",
@@ -4408,7 +5392,30 @@
       "reportedClose": "2027-01-20",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://hc-ojas.gujarat.gov.in/AdvtDetailFiles/999_999_2026_12_21_392.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://hc-ojas.gujarat.gov.in/AdvtDetailFiles/999_999_2026_12_21_248.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://hc-ojas.gujarat.gov.in/AdvtDetailFiles/999_999_2026_12_21_145.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://hc-ojas.gujarat.gov.in/AdvtDetailFiles/999_999_2026_12_21_496_1.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://hc-ojas.gujarat.gov.in/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/nlc-apprentice-recruitment-2027.html",
@@ -4468,7 +5475,14 @@
       "reportedClose": "2026-12-30",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/drdo-cabs-jrf-recruitment.html",
@@ -4483,7 +5497,14 @@
       "reportedClose": "2027-01-24",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://www.drdo.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/hemrl-drdo-paid-internship.html",
@@ -4498,7 +5519,14 @@
       "reportedClose": "2026-12-27",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://drdo.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/upsc-advertisement-no-15-2026.html",
@@ -4513,7 +5541,18 @@
       "reportedClose": "2027-01-01",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://upsconline.nic.in/",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://upsc.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/11/bhel-engineer-executive-trainee.html",
@@ -4573,7 +5612,14 @@
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ibpsreg.ibps.in/bomgeooct26/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/indian-navy-102-btech-cadet-entry.html",
@@ -4588,7 +5634,18 @@
       "reportedClose": "2027-01-11",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.joinindiannavy.gov.in/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/mdl-apprentice-recruitment.html",
@@ -4618,7 +5675,14 @@
       "reportedClose": "2027-01-17",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://uppbpb.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/drdo-arde-graduate-diploma-apprentice.html",
@@ -4633,7 +5697,18 @@
       "reportedClose": "2027-01-01",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://nats.education.gov.in/",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://www.drdo.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/tdsat-recruitment.html",
@@ -4648,7 +5723,18 @@
       "reportedClose": "2027-01-01",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://tdsat.gov.in//admin/notice/uploads/vacancy%20circular30112026.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://tdsat.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/bgssl-recruitment.html",
@@ -4678,7 +5764,18 @@
       "reportedClose": "2027-01-04",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://www.dvc.gov.in/storage/app/notice_qr/notice_5877522e2520262dbba0cd609c5896ed819.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.dvc.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/avfccl-executive-recruitment.html",
@@ -4723,7 +5820,14 @@
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://ibpsreg.ibps.in/crnssbloct26/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/drdo-issa-jrf-recruitment.html",
@@ -4738,7 +5842,22 @@
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtISSA14122026.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/AF_ISSA14122026.docx",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://www.drdo.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/nielit-delhi-it-resource-persons.html",
@@ -4753,7 +5872,26 @@
       "reportedClose": "2026-12-27",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-25"
+      "seen": "2026-12-25",
+      "officialLinks": [
+        {
+          "url": "https://www.nielit.gov.in/Fileviewer?fileId=zx4OYqIJB/zweGwvxV3JPw==",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://www.nielit.gov.in/Fileviewer?fileId=QfOOrrBqUfzrpQHNvtigrw==",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://www.nielit.gov.in/Fileviewer?fileId=QY8zEtii2o1ruuNG/Fq3Eg==",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://www.nielit.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
     },
     {
       "name": "NIT Warangal • Group A",
@@ -4771,19 +5909,6 @@
       "category": "Jobs",
       "stage": "Applications",
       "status": "One official record",
-      "seen": "2026-12-25"
-    },
-    {
-      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
-      "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
-      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
-      "site": "IBPS",
-      "state": "Central",
-      "name": "IBPS • Corrigendum dated 23.12.2026 in connection with CRP-CSA-XV",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-25",
       "seen": "2026-12-25"
     },
     {
@@ -5636,7 +6761,7 @@
       "state": "Central",
       "level": 0,
       "stage": "Notice",
-      "status": "Cached official notice • last checked 2026-12-25",
+      "status": "Cached notice • last seen 2026-12-25",
       "seen": "2026-12-25"
     },
     {
@@ -5649,7 +6774,7 @@
       "state": "Central",
       "level": 0,
       "stage": "Notice",
-      "status": "Cached official notice • last checked 2026-12-25",
+      "status": "Cached notice • last seen 2026-12-25",
       "seen": "2026-12-25"
     },
     {
@@ -5662,7 +6787,7 @@
       "state": "Central",
       "level": 0,
       "stage": "Notice",
-      "status": "Cached official notice • last checked 2026-12-25",
+      "status": "Cached notice • last seen 2026-12-25",
       "seen": "2026-12-25"
     },
     {
@@ -5675,7 +6800,7 @@
       "state": "Central",
       "level": 0,
       "stage": "Notice",
-      "status": "Cached official notice • last checked 2026-12-25",
+      "status": "Cached notice • last seen 2026-12-25",
       "seen": "2026-12-25"
     },
     {
@@ -5688,7 +6813,7 @@
       "state": "Central",
       "level": 0,
       "stage": "Notice",
-      "status": "Cached official notice • last checked 2026-12-25",
+      "status": "Cached notice • last seen 2026-12-25",
       "seen": "2026-12-25"
     },
     {
@@ -5701,20 +6826,7 @@
       "state": "Central",
       "level": 0,
       "stage": "Notice",
-      "status": "Cached official notice • last checked 2026-12-25",
-      "seen": "2026-12-25"
-    },
-    {
-      "id": "https://ssc.gov.in/home/notice-board#:~:text=Clarification%20regarding%20the%20final%20result%20of%20Constable%20%28Executive%29%20Male%20and%20Femal",
-      "url": "https://ssc.gov.in/home/notice-board#:~:text=Clarification%20regarding%20the%20final%20result%20of%20Constable%20%28Executive%29%20Male%20and%20Femal",
-      "name": "SSC • 23 Dec 2026 • Clarification regarding the final result of Constable (E",
-      "title": "23 Dec 2026 • Clarification regarding the final result of Constable (Executive) Male and Female in Delhi Police Examination, 2025",
-      "site": "SSC",
-      "category": "Jobs",
-      "state": "Central",
-      "level": 0,
-      "stage": "Notice",
-      "status": "Cached official notice • last checked 2026-12-25",
+      "status": "Cached notice • last seen 2026-12-25",
       "seen": "2026-12-25"
     },
     {
@@ -5722,6 +6834,32 @@
       "url": "https://ssc.gov.in/home/notice-board#:~:text=Important%20Notice%20-%20Grade%20%27C%27%20Stenographers%20Limited%20Departmental%20Competitive%20Exam",
       "name": "SSC • 21 Dec 2026 • Important Notice - Grade 'C' Stenographers Limited Depar",
       "title": "21 Dec 2026 • Important Notice - Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
+      "site": "SSC",
+      "category": "Jobs",
+      "state": "Central",
+      "level": 0,
+      "stage": "Notice",
+      "status": "Cached notice • last seen 2026-12-25",
+      "seen": "2026-12-25"
+    },
+    {
+      "id": "https://ssc.gov.in/home/notice-board#:~:text=Multi%20Tasking%20%28Non-Technical%29%20Staff%2C%20and%20Havaldar%20%28CBIC%20and%20CBN%29%20Examination%2C%2020",
+      "url": "https://ssc.gov.in/home/notice-board#:~:text=Multi%20Tasking%20%28Non-Technical%29%20Staff%2C%20and%20Havaldar%20%28CBIC%20and%20CBN%29%20Examination%2C%2020",
+      "name": "SSC • 18 Dec 2026 • Multi Tasking (Non-Technical) Staff, and Havaldar (CBIC ",
+      "title": "18 Dec 2026 • Multi Tasking (Non-Technical) Staff, and Havaldar (CBIC and CBN) Examination, 2025: Declaration of First Round of Tentative Allocation (FRTA)",
+      "site": "SSC",
+      "category": "Jobs",
+      "state": "Central",
+      "level": 0,
+      "stage": "Notice",
+      "status": "Cached notice • last seen 2026-12-25",
+      "seen": "2026-12-25"
+    },
+    {
+      "id": "https://ssc.gov.in/home/notice-board#:~:text=Clarification%20regarding%20the%20final%20result%20of%20Constable%20%28Executive%29%20Male%20and%20Femal",
+      "url": "https://ssc.gov.in/home/notice-board#:~:text=Clarification%20regarding%20the%20final%20result%20of%20Constable%20%28Executive%29%20Male%20and%20Femal",
+      "name": "SSC • 23 Dec 2026 • Clarification regarding the final result of Constable (E",
+      "title": "23 Dec 2026 • Clarification regarding the final result of Constable (Executive) Male and Female in Delhi Police Examination, 2025",
       "site": "SSC",
       "category": "Jobs",
       "state": "Central",
@@ -5742,76 +6880,11 @@
       "stage": "Notice",
       "status": "Cached official notice • last checked 2026-12-25",
       "seen": "2026-12-25"
-    },
-    {
-      "id": "https://ssc.gov.in/home/notice-board#:~:text=Multi%20Tasking%20%28Non-Technical%29%20Staff%2C%20and%20Havaldar%20%28CBIC%20and%20CBN%29%20Examination%2C%2020",
-      "url": "https://ssc.gov.in/home/notice-board#:~:text=Multi%20Tasking%20%28Non-Technical%29%20Staff%2C%20and%20Havaldar%20%28CBIC%20and%20CBN%29%20Examination%2C%2020",
-      "name": "SSC • 18 Dec 2026 • Multi Tasking (Non-Technical) Staff, and Havaldar (CBIC ",
-      "title": "18 Dec 2026 • Multi Tasking (Non-Technical) Staff, and Havaldar (CBIC and CBN) Examination, 2025: Declaration of First Round of Tentative Allocation (FRTA)",
-      "site": "SSC",
-      "category": "Jobs",
-      "state": "Central",
-      "level": 0,
-      "stage": "Notice",
-      "status": "Cached official notice • last checked 2026-12-25",
-      "seen": "2026-12-25"
-    },
-    {
-      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-PO_MT-XVI_Vacancy_Update3.pdf",
-      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-PO_MT-XVI_Vacancy_Update3.pdf",
-      "name": "IBPS • Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
-      "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
-      "site": "IBPS",
-      "category": "Jobs",
-      "state": "Central",
-      "level": 0,
-      "stage": "Notice",
-      "status": "Cached official notice • last checked 2026-12-25",
-      "seen": "2026-12-25"
-    },
-    {
-      "id": "https://www.ibps.in/wp-content/uploads/Annexure-I_PO_Updated-on-24.12.2026.pdf",
-      "url": "https://www.ibps.in/wp-content/uploads/Annexure-I_PO_Updated-on-24.12.2026.pdf",
-      "name": "IBPS • Updated Vacancies as on 24.12.2026 for Common Recruitment Process for ",
-      "title": "Updated Vacancies as on 24.12.2026 for Common Recruitment Process for CRP-PO/MTs-XVI",
-      "site": "IBPS",
-      "category": "Jobs",
-      "state": "Central",
-      "level": 0,
-      "stage": "Notice",
-      "status": "Cached official notice • last checked 2026-12-25",
-      "seen": "2026-12-25"
-    },
-    {
-      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-SPL-XVI_Vacancy_Update3.pdf",
-      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-SPL-XVI_Vacancy_Update3.pdf",
-      "name": "IBPS • Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
-      "title": "Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
-      "site": "IBPS",
-      "category": "Jobs",
-      "state": "Central",
-      "level": 0,
-      "stage": "Notice",
-      "status": "Cached official notice • last checked 2026-12-25",
-      "seen": "2026-12-25"
-    },
-    {
-      "id": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-24.12.2026.pdf",
-      "url": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-24.12.2026.pdf",
-      "name": "IBPS • Updated Vacancies as on 24.12.2026 for Common Recruitment Process for ",
-      "title": "Updated Vacancies as on 24.12.2026 for Common Recruitment Process for CRP-SPL-XVI",
-      "site": "IBPS",
-      "category": "Jobs",
-      "state": "Central",
-      "level": 0,
-      "stage": "Notice",
-      "status": "Cached official notice • last checked 2026-12-25",
-      "seen": "2026-12-25"
     }
   ],
   "health": {
-    "NTA": "2026-12-25T13:28:11+05:30",
-    "BPSC": "2026-12-25T13:28:11+05:30",
+    "NTA": "2026-12-25T13:47:11+05:30",
+    "BPSC": "2026-12-25T13:47:11+05:30",
     "Sarkari Result": null
   },
   "results": {
@@ -5846,7 +6919,7 @@
     "Uttar Pradesh PSC": "No matching notices",
     "Uttarakhand PSC": "Unavailable",
     "West Bengal PSC": "Unavailable",
-    "IBPS": "Unavailable",
+    "IBPS": "Notices found",
     "CBSE": "Notices found",
     "UPSC": "No matching notices",
     "UPSC Online": "No matching notices",
@@ -5890,7 +6963,7 @@
     "Prasar Bharati": "No matching notices",
     "National Highways Authority of India": "No matching notices",
     "Central Public Works Department": "Unavailable",
-    "Bureau of Indian Standards": "No matching notices",
+    "Bureau of Indian Standards": "Unavailable",
     "Food Safety and Standards Authority of India": "No matching notices",
     "National Institute of Open Schooling": "Unavailable",
     "Indian Council of Forestry Research and Education": "No matching notices",
@@ -5988,7 +7061,7 @@
     "IIM Ahmedabad Admissions": "No matching notices",
     "IIM Calcutta Admissions": "No matching notices",
     "IIM Kozhikode Admissions": "No matching notices",
-    "IIM Lucknow Admissions": "Unavailable",
+    "IIM Lucknow Admissions": "No matching notices",
     "IIM Indore Admissions": "No matching notices",
     "Board of Secondary Education, Andhra Pradesh": "Unavailable",
     "Board of Intermediate Education, Andhra Pradesh": "Unavailable",
@@ -6045,7 +7118,7 @@
     "Nicobar Forest Division": "Notices found",
     "SSC": "Unavailable",
     "Railway RRB": "Unavailable",
-    "IBPS recruitment pages": "Unavailable",
+    "IBPS recruitment pages": "4 new notices",
     "SarkariExam": "11 new notices",
     "GovExamTracker railway": "3 new notices",
     "GovExamTracker ssc": "4 new notices",
