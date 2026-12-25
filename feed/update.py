@@ -11,6 +11,7 @@ from pypdf import PdfReader
 from catalog import enrich
 from national import append_national,decode
 from discovery import discover
+from regional import add_regional
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'web/feed.json'
@@ -100,6 +101,7 @@ def main():
     if not any(result['health'].values()):raise RuntimeError(issues)
     enrich(result,old,fetch,issues)
     append_national(result)
+    add_regional(result)
     discover(result,old)
     print(len(result['items']),result['health'],issues)
     temp=OUT.with_suffix('.tmp')

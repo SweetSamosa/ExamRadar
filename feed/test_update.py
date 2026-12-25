@@ -1,12 +1,26 @@
 import unittest
 from update import parse,reconcile
 from discovery import candidate,retain
+from regional import rows
 import gzip,json
 from national import parse_board,decode,DIRECTORY
 from datetime import date
 from catalog import compare,retire,identify
 
 class Checks(unittest.TestCase):
+    def test_district_listing_deadline_is_not_application_deadline(self):
+        page='<table><tr><td>Recruitment notification</td><td>Details</td><td>22/12/2026</td><td>23/01/2027</td><td><a href="https://cdn.s3waas.gov.in/test.pdf">PDF</a></td></tr></table>'
+        item=rows('Kargil recruitment',page,date(2026,12,25))[0]
+        self.assertEqual(item['state'],'Ladakh')
+        self.assertNotIn('close',item)
+        self.assertEqual(rows('Kargil recruitment',page,date(2027,1,24)),[])
+
+    def test_state_link(self):
+        page='<a href="/recruitment_detail.php?id=123">Junior Accountant, 2026</a>'
+        item=rows('Rajasthan High Court',page,date(2026,12,25))[0]
+        self.assertEqual(item['state'],'Rajasthan')
+        self.assertEqual(item['stage'],'Notice')
+
     def test_publisher_dates_never_become_live(self):
         title='HPRCA Clerk Online Form | Last Date : 15/01/2027'
         row=candidate(title,'https://www.sarkariresult.com/2026/hprca/','Jobs','Sarkari Result',date(2026,12,25))

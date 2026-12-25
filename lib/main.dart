@@ -502,7 +502,7 @@ class _Board extends State<Board> {
             label: Text(
               i['sourceType'] == 'publisher'
                   ? 'Publisher listing'
-                  : 'Official PDF',
+                  : 'Official notice',
             ),
           ),
         ],

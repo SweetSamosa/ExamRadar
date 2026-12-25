@@ -2,7 +2,7 @@
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date,datetime,timedelta
 import hashlib,json,re
-from urllib.parse import urlparse
+from urllib.parse import urlparse,quote
 from xml.etree import ElementTree
 from bs4 import BeautifulSoup
 from national import DIRECTORY,collect,irrelevant
@@ -51,7 +51,12 @@ def parse_index(data,category,today):
             if row:yield row
     else:
         for a in BeautifulSoup(data,'html.parser').select('li a[href]'):
-            item=candidate(' '.join(a.stripped_strings),a['href'],category,'Sarkari Result',today)
+            name=' '.join(a.stripped_strings)
+            url=a['href']
+            if urlparse(url).hostname=='tinyurl.com':
+                # Link to the source index instead of sending users through a shortener.
+                url=SR+('latestjob/' if category=='Jobs' else 'admission/')+'#:~:text='+quote(name.split('|')[0].strip(),safe='')
+            item=candidate(name,url,category,'Sarkari Result',today)
             if item:yield item
 
 def verified():
