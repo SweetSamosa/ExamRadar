@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /public/{doc} {
+      allow get: if doc in ['notices','boards'];
+      allow list, write: if false;
+    }
+  }
+}

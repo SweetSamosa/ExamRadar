@@ -1,10 +1,14 @@
 name: Refresh notices
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/refresh.yml', 'feed/**', 'web/boards.json']
   workflow_dispatch:
   schedule:
     - cron: '23 */3 * * *'
 permissions:
   contents: write
+  id-token: write
 concurrency: refresh-feed
 jobs:
   update:
@@ -20,6 +24,8 @@ jobs:
       - id: fetch
         continue-on-error: true
         run: python feed/update.py
+      - name: Publish public data to Firebase
+        run: python feed/publish.py
       - run: |
           git config user.name "examradar-bot"
           git config user.email "examradar-bot@users.noreply.github.com"
