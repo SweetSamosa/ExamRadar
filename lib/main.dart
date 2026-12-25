@@ -43,10 +43,51 @@ class _Board extends State<Board> {
   List<RowData> directory = [];
   String filterState = 'All regions', kind = 'All types', term = '';
   bool directoryError = false;
+  String area = 'All regions', track = 'All categories';
+  int limit = 24;
+  bool online = false;
+  static const cloud =
+      'https://firestore.googleapis.com/v1/projects/examradar-686ed/databases/(default)/documents/public/';
+  Future<String> readShared(String key) async {
+    final cache = html.window.localStorage;
+    final version = cache['cloudVersion.' + key];
+    final existing = cache['cloud.' + key];
+    Future<RowData> getFields(String query) async {
+      final raw = await html.HttpRequest.getString(cloud + key + query)
+          .timeout(const Duration(seconds: 8));
+      return jsonDecode(raw)['fields'];
+    }
+
+    if (version != null && existing != null) {
+      final fields = await getFields('?mask.fieldPaths=version');
+      if (fields['version']['stringValue'] == version) return existing;
+    }
+    final fields = await getFields('');
+    final String raw = fields['payload']['stringValue'];
+    final obj = jsonDecode(raw);
+    final List rows = key == 'boards' ? obj : obj['items'];
+    if (rows.isEmpty ||
+        rows.any((r) => Uri.tryParse(r['url'] ?? '')?.scheme != 'https'))
+      throw const FormatException('Invalid source data');
+    try {
+      cache['cloud.' + key] = raw;
+      cache['cloudVersion.' + key] = fields['version']['stringValue'];
+    } catch (_) {}
+    return raw;
+  }
+
+  Future<String> boardsPayload() async {
+    try {
+      return await readShared('boards');
+    } catch (_) {
+      return html.window.localStorage['cloud.boards'] ??
+          await html.HttpRequest.getString('boards.json');
+    }
+  }
+
   Future<void> loadBoards() async {
     try {
-      final data = await html.HttpRequest.getString('boards.json')
-          .timeout(const Duration(seconds: 15));
+      final data = await boardsPayload().timeout(const Duration(seconds: 15));
       if (mounted)
         setState(() {
           directory = List<RowData>.from(jsonDecode(data));
@@ -202,9 +243,17 @@ class _Board extends State<Board> {
     if (busy) return;
     setState(() => busy = true);
     try {
-      final raw = await html.HttpRequest.getString(
-        'feed.json?t=${DateTime.now().millisecondsSinceEpoch}',
-      ).timeout(const Duration(seconds: 15));
+      String raw;
+      try {
+        raw = await readShared('notices');
+        online = true;
+      } catch (_) {
+        online = false;
+        raw =
+            html.window.localStorage['cloud.notices'] ??
+            await html.HttpRequest.getString('feed.json')
+                .timeout(const Duration(seconds: 8));
+      }
       final RowData d = jsonDecode(raw);
       if (!mounted) return;
       for (final i in d['items']) {
@@ -215,7 +264,7 @@ class _Board extends State<Board> {
       }
       data = d;
       saved.removeWhere((k, i) => expired(i));
-      message = '';
+      message = online ? '' : 'Offline copy • Firebase unavailable';
       try {
         html.window.localStorage['feed'] = raw;
         persist();
@@ -324,6 +373,10 @@ class _Board extends State<Board> {
                   ),
                 ),
               Text(i['status'] ?? 'Official listing • Dates not reviewed'),
+              if (i['reportedClose'] != null)
+                Text(
+                  "Reported deadline • ${nice(DateTime.parse(i['reportedClose']))}",
+                ),
               if (i['close'] != null) ...[
                 const SizedBox(height: 12),
                 Text(
@@ -353,7 +406,7 @@ class _Board extends State<Board> {
               if (i['deadline'] != null) ...[
                 const SizedBox(height: 12),
                 Text(
-                  'Regular deadline · ${nice(DateTime.parse(i['deadline']).add(const Duration(minutes: 330)))} · 11:50 PM IST',
+                  'Regular deadline · ${nice(DateTime.parse(i['deadline']).add(const Duration(minutes: 330)))} · ${DateTime.parse(i['deadline']).toUtc().add(const Duration(minutes: 330)).toIso8601String().substring(11, 16)} IST',
                   style: const TextStyle(fontWeight: FontWeight.bold),
                 ),
                 const SizedBox(height: 8),
@@ -446,7 +499,11 @@ class _Board extends State<Board> {
           FilledButton.icon(
             onPressed: () => html.window.open(i['url'], '_blank', 'noopener'),
             icon: const Icon(Icons.open_in_new, size: 16),
-            label: const Text('Official PDF'),
+            label: Text(
+              i['sourceType'] == 'publisher'
+                  ? 'Publisher listing'
+                  : 'Official PDF',
+            ),
           ),
         ],
       ),
@@ -455,7 +512,7 @@ class _Board extends State<Board> {
 
   final searchKey = GlobalKey();
   int page = 1, step = 0, level = -1;
-  String role = '', scope = '', region = '', mode = 'For you';
+  String role = '', scope = '', region = '', mode = 'All';
   bool ready = false;
   final levels = [
     'Below Class 10',
@@ -481,7 +538,7 @@ class _Board extends State<Board> {
     setState(() {
       ready = true;
       page = 1;
-      mode = 'For you';
+      mode = 'All';
     });
   }
 
@@ -674,7 +731,7 @@ class _Board extends State<Board> {
                   ),
                 const SizedBox(height: 12),
                 const Text(
-                  'Find portals nationwide in Boards. Only reviewed dates appear under Live.',
+                  'All shows nationwide listings. For you uses your preferences. Live shows confirmed application windows.',
                   style: TextStyle(color: Colors.black54),
                 ),
               ],
@@ -825,6 +882,14 @@ class _Board extends State<Board> {
                 style: const TextStyle(fontSize: 13, color: Colors.black54),
               ),
               const SizedBox(height: 12),
+              if (i['reportedClose'] != null)
+                Text(
+                  "Reported deadline • ${nice(DateTime.parse(i['reportedClose']))}",
+                  style: const TextStyle(
+                    color: Color(0xff915826),
+                    fontSize: 13,
+                  ),
+                ),
               if (open && i['pay'] != null && i['pay'] != i['close'])
                 Text(
                   "Pay by ${nice(DateTime.parse(i['pay']))}",
@@ -894,12 +959,32 @@ class _Board extends State<Board> {
                                   i['state'],
                                   i['category'],
                                 ].join(' ').toLowerCase().contains(q)
-                          : mode == 'Notices' ||
-                                active(i) && (mode == 'Live' || matches(i)))),
+                          : mode == 'For you'
+                          ? active(i) && matches(i)
+                          : (area == 'All regions' || i['state'] == area) &&
+                                (track == 'All categories' ||
+                                    i['category'] == track) &&
+                                (mode == 'All' ||
+                                    (mode == 'Live'
+                                        ? active(i)
+                                        : !active(i))))),
             )
             .toList();
-    if (page == 1 && mode != 'Notices')
-      results.sort((a, b) => a['close'].compareTo(b['close']));
+    int rank(RowData i) => active(i)
+        ? 0
+        : i['stage'] == 'Applications'
+        ? 1
+        : i['reportedClose'] != null
+        ? 2
+        : 3;
+    results.sort((a, b) {
+      final order = rank(a).compareTo(rank(b));
+      if (order != 0) return order;
+      return (a['close'] ?? a['reportedClose'] ?? '9999').toString().compareTo(
+        (b['close'] ?? b['reportedClose'] ?? '9999').toString(),
+      );
+    });
+    final visible = results.take(limit).toList();
     final boards = directory
         .where(
           (b) => page == 0
@@ -948,6 +1033,7 @@ class _Board extends State<Board> {
         selectedIndex: page,
         onDestinationSelected: (v) => setState(() {
           page = v;
+          limit = 24;
           step = 0;
         }),
         destinations: const [
@@ -1074,19 +1160,24 @@ class _Board extends State<Board> {
                         ),
                       ],
                       if (page == 1) ...[
-                        const SizedBox(height: 6),
+                        const SizedBox(height: 10),
                         Text(
-                          "$role   •   ${levels[level]}   •   ${scope == 'Central'
-                              ? scope
-                              : scope == 'Both'
-                              ? 'Central + $region'
-                              : region}",
+                          '${results.length} listings   •   ${results.where(active).length} live   •   ${online ? "Firebase" : "Saved snapshot"}',
+                          style: const TextStyle(
+                            color: accent,
+                            fontWeight: FontWeight.w600,
+                          ),
                         ),
-                        const SizedBox(height: 14),
+                        const SizedBox(height: 8),
                         Wrap(
                           spacing: 7,
                           children: [
-                            for (final s in ['For you', 'Live', 'Notices'])
+                            for (final s in [
+                              'All',
+                              'For you',
+                              'Live',
+                              'Notices',
+                            ])
                               ChoiceChip(
                                 showCheckmark: false,
                                 selectedColor: ink,
@@ -1095,12 +1186,66 @@ class _Board extends State<Board> {
                                 ),
                                 label: Text(s),
                                 selected: mode == s,
-                                onSelected: (_) => setState(() => mode = s),
+                                onSelected: (_) => setState(() {
+                                  mode = s;
+                                  limit = 24;
+                                }),
                               ),
                           ],
                         ),
                       ],
                       const SizedBox(height: 12),
+                      if (page == 1 && mode != 'For you') ...[
+                        Row(
+                          children: [
+                            Expanded(
+                              child: selectFilter(
+                                area,
+                                [
+                                  'All regions',
+                                  'Central',
+                                  ...regions.skip(1),
+                                  'Other',
+                                ],
+                                (v) {
+                                  area = v;
+                                  limit = 24;
+                                },
+                              ),
+                            ),
+                            const SizedBox(width: 10),
+                            Expanded(
+                              child: selectFilter(
+                                track,
+                                ['All categories', 'Jobs', 'Entrance'],
+                                (v) {
+                                  track = v;
+                                  limit = 24;
+                                },
+                              ),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 10),
+                        Text(
+                          mode == 'Live' ? 'LIVE means applications are open.' : 'Check dates means the listing needs official confirmation.',
+                          style: const TextStyle(
+                            color: Colors.black54,
+                            fontSize: 13,
+                          ),
+                        ),
+                        if (area != 'All regions' && area != 'Other')
+                          TextButton.icon(
+                            onPressed: () => setState(() {
+                              page = 3;
+                              filterState = area;
+                              kind = 'All types';
+                              term = '';
+                            }),
+                            icon: const Icon(Icons.account_balance_outlined),
+                            label: Text('Browse $area portals'),
+                          ),
+                      ],
                       if (message != '' || stale || unavailable != '')
                         Text(
                           "$message ${stale ? 'Refresh needed. Open dates hidden.' : ''} ${unavailable.isEmpty ? '' : 'Unavailable: $unavailable'}",
@@ -1133,8 +1278,11 @@ class _Board extends State<Board> {
                               ),
                               if (page == 1)
                                 TextButton(
-                                  onPressed: () =>
-                                      setState(() => mode = 'Notices'),
+                                  onPressed: () => setState(() {
+                                    mode = 'All';
+                                    area = 'All regions';
+                                    track = 'All categories';
+                                  }),
                                   child: const Text('Browse all notices'),
                                 ),
                             ],
@@ -1151,7 +1299,7 @@ class _Board extends State<Board> {
                             spacing: 14,
                             runSpacing: 14,
                             children: [
-                              for (final i in results)
+                              for (final i in visible)
                                 SizedBox(
                                   width:
                                       (b.maxWidth - 14 * (count - 1)) / count,
@@ -1162,6 +1310,13 @@ class _Board extends State<Board> {
                         },
                       ),
                       const SizedBox(height: 18),
+                      if (results.length > limit)
+                        OutlinedButton(
+                          onPressed: () => setState(() => limit += 24),
+                          child: Text(
+                            'Show more • ${results.length - limit} remaining',
+                          ),
+                        ),
                       if (boards.isNotEmpty) ...[
                         if (page == 0)
                           const Padding(

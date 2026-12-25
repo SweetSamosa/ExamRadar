@@ -10,6 +10,7 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 from catalog import enrich
 from national import append_national,decode
+from discovery import discover
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'web/feed.json'
@@ -38,7 +39,7 @@ def parse(site,raw):
         category='Jobs' if site=='BPSC' or re.search(r'UGC.?NET|recruitment',title,re.I) else 'Entrance'
         stage=next((s for p,s in [(r'extension|extended','Extension'),(r'correction','Correction'),(r'admit card','Admit card'),(r'result|scorecard','Result'),(r'inviting online','Applications'),(r'city','Exam city'),(r'schedule','Schedule')] if re.search(p,title,re.I)),'Notice')
         yield dict(title=title,url=url,site=site,category=category,stage=stage)
-        if len(seen)>=24:break
+        if len(seen)>=60:break
 
 def reconcile(evidence):
     # One origin per distinct underlying record, including any mirrors.
@@ -99,6 +100,7 @@ def main():
     if not any(result['health'].values()):raise RuntimeError(issues)
     enrich(result,old,fetch,issues)
     append_national(result)
+    discover(result,old)
     print(len(result['items']),result['health'],issues)
     temp=OUT.with_suffix('.tmp')
     temp.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')

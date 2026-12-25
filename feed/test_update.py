@@ -1,11 +1,26 @@
 import unittest
+from update import parse,reconcile
+from discovery import candidate,retain
 import gzip,json
 from national import parse_board,decode,DIRECTORY
 from datetime import date
 from catalog import compare,retire,identify
-from update import parse,reconcile
 
 class Checks(unittest.TestCase):
+    def test_publisher_dates_never_become_live(self):
+        title='HPRCA Clerk Online Form | Last Date : 15/01/2027'
+        row=candidate(title,'https://www.sarkariresult.com/2026/hprca/','Jobs','Sarkari Result',date(2026,12,25))
+        self.assertEqual(row['state'],'Himachal Pradesh')
+        self.assertNotIn('close',row)
+        self.assertEqual(row['reportedClose'],'2027-01-15')
+        self.assertIsNone(candidate(title,'https://tinyurl.com/example','Jobs','Sarkari Result',date(2026,12,25)))
+
+    def test_outage_only_keeps_recent_notices(self):
+        now={'items':[],'boards':{'HPSC':'Unavailable'},'results':{},'checked':'2026-12-25'}
+        old={'items':[dict(site='HPSC',title='Exam notice',url='a'),dict(site='HPSC',title='Exam notice',url='b',close='2026-12-31')],'checked':'2026-12-23'}
+        retain(now,old)
+        self.assertEqual([r['url'] for r in now['items']],['a'])
+        self.assertIn('Cached',now['items'][0]['status'])
     def test_directory(self):
         boards=json.loads(DIRECTORY.read_text(encoding="utf8"))
         self.assertEqual(len({r['state'] for r in boards}-{'Central'}),36)
