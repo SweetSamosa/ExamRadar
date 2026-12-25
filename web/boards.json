@@ -16,7 +16,7 @@
  {
   "name": "Staff Selection Commission",
   "state": "Central",
-  "url": "https://ssc.gov.in/",
+  "url": "https://ssc.gov.in/home/notice-board",
   "kind": "Recruitment",
   "tags": "SSC CGL; CHSL; MTS; GD; CPO; JE"
  },
@@ -44,7 +44,7 @@
  {
   "name": "Railway Recruitment Boards application portal",
   "state": "Central",
-  "url": "https://www.rrbapply.gov.in/",
+  "url": "https://www.rrbapply.gov.in/#/auth/landing",
   "kind": "Recruitment",
   "tags": "RRB railway NTPC Group D ALP"
  },

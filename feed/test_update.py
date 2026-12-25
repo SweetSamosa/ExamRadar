@@ -7,7 +7,33 @@ from national import parse_board,decode,DIRECTORY
 from datetime import date
 from catalog import compare,retire,identify
 
+from central import reports, dynamic, authority
+
 class Checks(unittest.TestCase):
+    def test_portal_dates(self):
+        page = '<div class="flx"><div class="dateBox"><span class="year">Dec</span><span class="date">22</span><span class="year">2026</span></div><div class="rightSection"><p class="text">GD notice</p></div></div>'
+        self.assertEqual(len(list(dynamic('SSC',page,date(2026,12,25)))),1)
+        self.assertFalse(list(dynamic('SSC',page,date(2027,1,12))))
+        page = '<span class="notice-item">CEN 01 <span class="new-date">01.12.2026</span><span class="new-date">31.12.2026</span></span>'
+        self.assertFalse(list(dynamic('Railway RRB',page+'Currently no advertisement is live',date(2026,12,25))))
+        self.assertFalse(list(dynamic('Railway RRB',page,date(2027,1,1))))
+        self.assertNotIn('close',next(dynamic('Railway RRB',page,date(2026,12,25))))
+
+    def test_publishers(self):
+        today=date(2026,12,25)
+        page='<li><a href="/jobs/1">IBPS RRB applications</a> (last date 28 Dec 2026)</li>'
+        row=next(reports(page,today,'banking'))
+        self.assertEqual(row['reportedClose'],'2026-12-28')
+        self.assertTrue(row['name'].startswith('IBPS'))
+        self.assertNotIn('close',row)
+        self.assertFalse(list(reports(page,date(2026,12,29),'banking')))
+        self.assertFalse(list(reports(page.replace('/jobs/','https://example.org/jobs/'),today,'banking')))
+        item=next(reports('<a href="/rrb/">Railway RRB Group D Online Form 2027</a>',today))
+        self.assertEqual(item['sourceType'],'publisher')
+        self.assertNotIn('opens',item)
+        self.assertEqual(authority('Indian Army SSC Technical'),'Indian Army')
+        self.assertIsNone(authority('Indian Navy SSC Officer'))
+
     def test_district_listing_deadline_is_not_application_deadline(self):
         page='<table><tr><td>Recruitment notification</td><td>Details</td><td>22/12/2026</td><td>23/01/2027</td><td><a href="https://cdn.s3waas.gov.in/test.pdf">PDF</a></td></tr></table>'
         item=rows('Kargil recruitment',page,date(2026,12,25))[0]
