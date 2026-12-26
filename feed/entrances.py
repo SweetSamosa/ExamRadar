@@ -6,7 +6,9 @@ from bs4 import BeautifulSoup
 from national import collect
 from official import allowed
 
-INDEX='https://www.shiksha.com/'
+INDEXES={'Shiksha':'https://www.shiksha.com/',
+         'Collegedunia':'https://collegedunia.com/exams',
+         'AglaSem':'https://admission.aglasem.com/entrance-exams/'}
 CATALOG=json.loads(Path(__file__).with_name('entrances.json').read_text(encoding='utf8'))
 
 def index_names(raw):
@@ -14,20 +16,25 @@ def index_names(raw):
     for link in BeautifulSoup(raw,'html.parser').select('a[href]'):
         title=' '.join(link.stripped_strings)
         title=re.sub(' college predictor$','',title,flags=re.I)
+        title=re.sub(r'\s+20\d{2}.*$','',title)
+        title={'NID DAT':'NID Entrance Exam','NCHM JEE':'NCHMCT JEE','AIIMS B.Sc Nursing':'AIIMS Nursing'}.get(title,title)
         if title in CATALOG['names']:
             names.add(title)
     return names
 
 def append_entrances(result,fetch=collect):
-    try:
-        names=index_names(fetch(INDEX))
-        if len(names)<5:
-            raise ValueError('Incomplete exam index')
-        status='Public index'
-    except Exception:
-        names=set(CATALOG['names'])
-        status='Reviewed index '+CATALOG['checked']
-    result['boards']['Shiksha entrance index']=f'{status} • {len(names)} exams'
+    names=set()
+    for site,url in INDEXES.items():
+        try:
+            found=index_names(fetch(url))
+            if len(found)<5:
+                raise ValueError('Incomplete index')
+            status='Public index'
+        except Exception:
+            found=set(CATALOG['reviewed'][site])
+            status='Reviewed index '+CATALOG['checked']
+        result['boards'][site+' entrance index']=f'{status} • {len(found)} exams'
+        names.update(found)
     for entry in CATALOG['programmes']:
         exam=entry['exam']
         if exam not in names or not allowed(entry['url']):

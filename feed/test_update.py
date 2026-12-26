@@ -14,9 +14,9 @@ class Checks(unittest.TestCase):
         from entrances import index_names,append_entrances
         self.assertEqual(index_names('<a href="/a">NEET UG</a><a href="/b">KCET College predictor</a>'),{'NEET UG','KCET'})
         result=dict(items=[],boards={},results={})
-        append_entrances(result,lambda _: b'')
+        append_entrances(result,lambda _: b'<html></html>')
         rows=result['items']
-        self.assertEqual(len(rows),33)
+        self.assertEqual(len(rows),49)
         self.assertEqual(len({i['id'] for i in rows}),len(rows))
         self.assertTrue(all(i['fields'] and 'close' not in i and 'shiksha' not in i['url'] for i in rows))
         self.assertEqual({i['level'] for i in rows if 'CLAT' in i['name']},{2,3})

@@ -30,8 +30,115 @@
   "NEET PG",
   "GPAT",
   "MAH MCA CET",
-  "TANCET"
+  "TANCET",
+  "AP EAPCET",
+  "BCECE",
+  "JCECE",
+  "IISER IAT",
+  "JENPAS UG",
+  "Kerala LLB 5 Year",
+  "Kerala LLB 3 Year",
+  "MAH BHMCT CET",
+  "MAH MHMCT CET",
+  "WB JECA",
+  "AP ICET",
+  "AP EdCET",
+  "Karnataka PGCET",
+  "AIIMS M.Sc Nursing",
+  "JKBOPEE B.Sc Nursing",
+  "JEECUP"
  ],
+ "reviewed": {
+  "Shiksha": [
+   "JEE Main",
+   "JEE Advanced",
+   "NEET UG",
+   "AIIMS Nursing",
+   "CUET UG",
+   "NEST",
+   "NATA",
+   "NCHMCT JEE",
+   "UCEED",
+   "NID Entrance Exam",
+   "NIFT Entrance Exam",
+   "CLAT",
+   "AILET",
+   "WBJEE",
+   "GUJCET",
+   "KCET",
+   "KEAM",
+   "MHT CET",
+   "MHCET Law",
+   "TS EAMCET",
+   "CUET PG",
+   "CAT",
+   "CMAT",
+   "IIT JAM",
+   "GATE",
+   "CEED",
+   "NEET PG",
+   "GPAT",
+   "MAH MCA CET",
+   "TANCET"
+  ],
+  "Collegedunia": [
+   "JEE Main",
+   "JEE Advanced",
+   "NCHMCT JEE",
+   "CLAT",
+   "WBJEE",
+   "KCET",
+   "KEAM",
+   "MHT CET",
+   "TS EAMCET",
+   "CUET PG",
+   "CAT",
+   "CMAT",
+   "GATE",
+   "CEED",
+   "GPAT",
+   "AP EAPCET",
+   "BCECE",
+   "JCECE"
+  ],
+  "AglaSem": [
+   "JEE Main",
+   "JEE Advanced",
+   "NEET UG",
+   "CUET UG",
+   "NEST",
+   "NATA",
+   "UCEED",
+   "CLAT",
+   "AILET",
+   "WBJEE",
+   "GUJCET",
+   "KCET",
+   "KEAM",
+   "MHT CET",
+   "CUET PG",
+   "CAT",
+   "CMAT",
+   "IIT JAM",
+   "GATE",
+   "NEET PG",
+   "GPAT",
+   "AP EAPCET",
+   "IISER IAT",
+   "JENPAS UG",
+   "Kerala LLB 5 Year",
+   "Kerala LLB 3 Year",
+   "MAH BHMCT CET",
+   "MAH MHMCT CET",
+   "WB JECA",
+   "AP ICET",
+   "AP EdCET",
+   "Karnataka PGCET",
+   "AIIMS M.Sc Nursing",
+   "JKBOPEE B.Sc Nursing",
+   "JEECUP"
+  ]
+ },
  "programmes": [
   {
    "exam": "JEE Main",
@@ -414,6 +521,188 @@
    "site": "NLU Delhi",
    "state": "Central",
    "course": "LLM"
+  },
+  {
+   "exam": "AP EAPCET",
+   "level": 2,
+   "fields": [
+    "Engineering",
+    "Pharmacy",
+    "Agriculture"
+   ],
+   "url": "https://cets.apsche.ap.gov.in/",
+   "site": "APSCHE",
+   "state": "Andhra Pradesh",
+   "course": ""
+  },
+  {
+   "exam": "BCECE",
+   "level": 2,
+   "fields": [
+    "Agriculture",
+    "Pharmacy"
+   ],
+   "url": "https://bceceboard.bihar.gov.in/",
+   "site": "BCECEB",
+   "state": "Bihar",
+   "course": ""
+  },
+  {
+   "exam": "JCECE",
+   "level": 2,
+   "fields": [
+    "Agriculture"
+   ],
+   "url": "https://jceceb.jharkhand.gov.in/",
+   "site": "JCECEB",
+   "state": "Jharkhand",
+   "course": ""
+  },
+  {
+   "exam": "IISER IAT",
+   "level": 2,
+   "fields": [
+    "Science"
+   ],
+   "url": "https://www.iiseradmission.in/",
+   "site": "IISER",
+   "state": "Central",
+   "course": "BS and BS-MS"
+  },
+  {
+   "exam": "JENPAS UG",
+   "level": 2,
+   "fields": [
+    "Nursing"
+   ],
+   "url": "https://wbjeeb.nic.in/",
+   "site": "WBJEEB",
+   "state": "West Bengal",
+   "course": ""
+  },
+  {
+   "exam": "Kerala LLB 5 Year",
+   "level": 2,
+   "fields": [
+    "Law"
+   ],
+   "url": "https://cee.kerala.gov.in/",
+   "site": "CEE Kerala",
+   "state": "Kerala",
+   "course": ""
+  },
+  {
+   "exam": "Kerala LLB 3 Year",
+   "level": 3,
+   "fields": [
+    "Law"
+   ],
+   "url": "https://cee.kerala.gov.in/",
+   "site": "CEE Kerala",
+   "state": "Kerala",
+   "course": ""
+  },
+  {
+   "exam": "MAH BHMCT CET",
+   "level": 2,
+   "fields": [
+    "Hospitality"
+   ],
+   "url": "https://cetcell.mahacet.org/",
+   "site": "State CET Cell",
+   "state": "Maharashtra",
+   "course": ""
+  },
+  {
+   "exam": "MAH MHMCT CET",
+   "level": 3,
+   "fields": [
+    "Hospitality"
+   ],
+   "url": "https://cetcell.mahacet.org/",
+   "site": "State CET Cell",
+   "state": "Maharashtra",
+   "course": ""
+  },
+  {
+   "exam": "WB JECA",
+   "level": 3,
+   "fields": [
+    "Computer applications"
+   ],
+   "url": "https://wbjeeb.nic.in/",
+   "site": "WBJEEB",
+   "state": "West Bengal",
+   "course": ""
+  },
+  {
+   "exam": "AP ICET",
+   "level": 3,
+   "fields": [
+    "Management",
+    "Computer applications"
+   ],
+   "url": "https://cets.apsche.ap.gov.in/",
+   "site": "APSCHE",
+   "state": "Andhra Pradesh",
+   "course": ""
+  },
+  {
+   "exam": "AP EdCET",
+   "level": 3,
+   "fields": [
+    "Education"
+   ],
+   "url": "https://cets.apsche.ap.gov.in/",
+   "site": "APSCHE",
+   "state": "Andhra Pradesh",
+   "course": ""
+  },
+  {
+   "exam": "Karnataka PGCET",
+   "level": 3,
+   "fields": [
+    "Management",
+    "Engineering",
+    "Computer applications"
+   ],
+   "url": "https://cetonline.karnataka.gov.in/kea/",
+   "site": "KEA",
+   "state": "Karnataka",
+   "course": ""
+  },
+  {
+   "exam": "AIIMS M.Sc Nursing",
+   "level": 3,
+   "fields": [
+    "Nursing"
+   ],
+   "url": "https://www.aiimsexams.ac.in/",
+   "site": "AIIMS",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "JKBOPEE B.Sc Nursing",
+   "level": 2,
+   "fields": [
+    "Nursing"
+   ],
+   "url": "https://jkbopee.gov.in/",
+   "site": "JKBOPEE",
+   "state": "Jammu and Kashmir",
+   "course": ""
+  },
+  {
+   "exam": "JEECUP",
+   "level": 1,
+   "fields": [
+    "Polytechnic"
+   ],
+   "url": "https://jeecup.admissions.nic.in/",
+   "site": "JEECUP",
+   "state": "Uttar Pradesh",
+   "course": "Group A"
   }
  ]
 }

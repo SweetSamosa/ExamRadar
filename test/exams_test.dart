@@ -60,5 +60,20 @@ void main() {
       'resultDate': '2026-12-25',
     }, today).every((v) => v != null),
   );
+  final ug = {...college, 'name': 'NEET UG', 'title': 'NEET UG', 'level': 2};
+  final pg = {...ug, 'name': 'NEET PG', 'title': 'NEET PG', 'level': 3};
+  check(eligibleAudience(ug, 'Student', 2, {'Medicine'}));
+  check(!eligibleAudience(pg, 'Student', 2, {}));
+  check(
+    !eligibleAudience({...pg, 'level': 0}, 'Student', 2, {}, unknown: true),
+  );
+  check(!eligibleAudience({...pg, 'level': 2}, 'Student', 2, {}));
+  check(!eligibleAudience(ug, 'Student', 2, {'Law'}));
+  check(!eligibleAudience(ug, 'Job seeker', 2, {}));
+  check(!eligibleAudience(job, 'Student', 3, {}));
+  check(eligibleAudience(pg, 'Student', 3, {'Medicine'}));
+  check(!eligibleAudience(ug, 'Student', 3, {}));
+  check(!selectedRegion(job, 'Central', 'Bihar'));
+  check(selectedRegion(job, 'Both', 'Bihar'));
   print('Exam checks passed');
 }

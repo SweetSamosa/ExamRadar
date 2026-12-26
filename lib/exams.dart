@@ -74,7 +74,10 @@ Map<String, String> officialLinks(Exam i, Set<String> hosts) {
   }
 
   if (!publisher(i)) {
-    add(i['url'], 'Official notice');
+    add(
+      i['url'],
+      i['sourceType'] == 'guide' ? 'Official exam portal' : 'Official notice',
+    );
     add(i['apply'], 'Application portal');
   }
   for (final l in i['officialLinks'] ?? []) {
@@ -119,4 +122,112 @@ List<String?> milestones(Exam i, DateTime ist) {
   }
   if (i['resultDate'] != null) values[3] = i['resultDate'];
   return values;
+}
+
+const fieldsOfStudy = [
+  'Engineering',
+  'Medicine',
+  'Nursing',
+  'Science',
+  'Commerce',
+  'Arts & humanities',
+  'Management',
+  'Law',
+  'Design',
+  'Architecture',
+  'Pharmacy',
+  'Agriculture',
+  'Hospitality',
+  'Computer applications',
+  'Education',
+  'Polytechnic',
+];
+String recordKey(Exam i) => i['sourceType'] == 'guide' ? i['id'] : i['url'];
+
+List<String> fieldsFor(Exam i) {
+  if (i['fields'] is List) return List<String>.from(i['fields']);
+  final text = "${i['name']} ${i['title']}";
+  bool has(String pattern) =>
+      RegExp(pattern, caseSensitive: false).hasMatch(text);
+  if (has(r'\b(CUET|Common University Entrance Test)\b'))
+    return [
+      'Arts & humanities',
+      'Commerce',
+      'Science',
+      'Management',
+      if (has(r'\bPG\b')) 'Computer applications' else 'Agriculture',
+    ];
+  if (has(
+    r'\b(JEE Main|Joint Entrance Examination|JEE Advanced|KIITEE|BARC)\b',
+  ))
+    return ['Engineering', if (has(r'B.?Arch|Paper 2')) 'Architecture'];
+  if (has(r'\b(CMAT|CAT|MBA|MAT|XAT|IPMAT)\b')) return ['Management'];
+  if (has(r'\b(NEET|UGMAC|PGMAC|MBBS|BDS|AIIMS)\b')) return ['Medicine'];
+  if (has(r'\b(NIFT|NIFTEE|NID|UCEED|CEED)\b')) return ['Design'];
+  if (has(r'\b(WBJEE|MHT CET|GUJCET|KCET)\b'))
+    return has('pharmacy') ? ['Pharmacy'] : ['Engineering', 'Pharmacy'];
+  if (has(r'\b(CLAt|AILET|LLB|LLM)\b')) return ['Law'];
+  if (has(r'JEECUP|polytechnic')) return ['Polytechnic'];
+  if (has(r'DELED|D\.El\.Ed|B\.Ed')) return ['Education'];
+  return [];
+}
+
+bool eligibleAudience(
+  Exam i,
+  String role,
+  int level,
+  Set<String> interests, {
+  bool unknown = false,
+}) {
+  final studying = role == 'Student';
+  final track = examTrack(i);
+  if (studying ? track != 'College entrance' : track != 'Jobs') return false;
+  final text = "${i['name']} ${i['title']}";
+  bool has(String pattern) =>
+      RegExp(pattern, caseSensitive: false).hasMatch(text);
+  if (has(
+        r'\b(recruitment|vacanc(?:y|ies)|teaching posts?|job|invigilators|empanelment|apprentice|assistant professor|staff selection|engagement of)\b',
+      ) &&
+      studying)
+    return false;
+  if (!studying &&
+      (i['category'] == 'Entrance' &&
+          !has(r'recruitment|invigilator|empanelment|engagement|vacanc')))
+    return false;
+  if (level < 3 &&
+      has(
+        r'\b(PG(?:MAC|DM|DAC)?|post[\s-]*grad\w*|masters?|M[. ]?(?:Tech|Des|Arch|BA|CA|Sc|Ed|Phil|Com|Pharm)|LL[. ]?M|CAT|CMAT|XAT|GATE|CEED|JAM|Ph[. ]?D|doctoral|graduate(?:s)?|graduation)\b',
+      ))
+    return false;
+  if (level < 4 && has(r'\b(Ph[. ]?D|doctoral|engineering postgraduates)\b'))
+    return false;
+  var min = i['level'] as int? ?? 0;
+  if (!studying) return min > 0 ? level >= min : unknown;
+  final fields = fieldsFor(i);
+  if (fields.isEmpty ||
+      (interests.isNotEmpty && !fields.any(interests.contains)))
+    return false;
+  if (i['sourceType'] != 'guide') {
+    if (has(
+      r'\b(CMAT|CUET[\s(-]*PG|PGMAC|NEET[\s-]*PG|MBA|MCA|GATE|CAT|CEED|JAM|BARC)\b',
+    ))
+      min = 3;
+    else if (has(r'\bJEECUP\b'))
+      min = 1;
+    else if (has(
+      r'\b(JEE Main|Joint Entrance Examination|NIFTEE|NIFT|UGMAC|WBJEE|NEET[\s-]*UG|CUET[\s(-]*UG|DELED)\b',
+    ))
+      min = 2;
+  }
+  // Higher qualifications do not imply interest in a lower admission tier.
+  return min > 0 && (level >= 3 ? min >= 3 && min <= level : min == level);
+}
+
+bool selectedRegion(Exam i, String scope, String region) {
+  final state = i['state'];
+  if (state == 'Central') return scope != 'State';
+  return scope != 'Central' &&
+      state != null &&
+      state != 'Other' &&
+      (region == 'All states' || region == state);
 }
