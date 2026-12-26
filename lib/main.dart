@@ -133,11 +133,50 @@ class _Board extends State<Board> {
   }
 
   Map<String, dynamic> marks = {};
+  Map<String, dynamic> wikiMarks = {};
   Future<void> loadMarks() async {
-    try {
-      final raw = await html.HttpRequest.getString('logos.json');
-      if (mounted) setState(() => marks = jsonDecode(raw));
-    } catch (_) {}
+    await Future.wait(
+      ['logos.json', 'wikimedia.json'].map((file) async {
+        try {
+          final data = jsonDecode(await html.HttpRequest.getString(file));
+          if (mounted)
+            setState(() {
+              if (file == 'logos.json') {
+                marks = data;
+              } else {
+                wikiMarks = data;
+              }
+            });
+        } catch (_) {}
+      }),
+    );
+  }
+
+  String? authorityKey(RowData r) {
+    final site = r['site'];
+    final name = r['name'].toString();
+    if (site == 'Railway RRB' || name.startsWith('Railway RRB •'))
+      return 'indianrailways.gov.in';
+    if (site == 'SSC' || name.startsWith('SSC •')) return 'ssc.gov.in';
+    if (site == 'NIFT') return 'nift.ac.in';
+    if (site == 'Indian Army' || name.startsWith('Indian Army •'))
+      return 'joinindianarmy.nic.in';
+    if (site == 'IBPS' || name.startsWith('IBPS •')) return 'www.ibps.in';
+    if (site == 'UPSC' || name.startsWith('UPSC •')) return 'upsc.gov.in';
+    if (publisher(r)) {
+      return const {
+        'NHPC': 'www.nhpcindia.com',
+        'IOCL': 'iocl.com',
+        'NTPC': 'careers.ntpc.co.in',
+        'BHEL': 'careers.bhel.in',
+        'SBI': 'sbi.co.in',
+        'ISRO': 'www.isro.gov.in',
+        'GAIL': 'gailonline.com',
+        'HPCL': 'www.hindustanpetroleum.com',
+        'BPCL': 'www.bharatpetroleum.in',
+      }[name.split(' ').first];
+    }
+    return null;
   }
 
   Widget mark(RowData r, {IconData icon = Icons.account_balance_outlined}) {
@@ -153,15 +192,37 @@ class _Board extends State<Board> {
         height: 30,
         errorBuilder: (_, __, ___) => fallback,
       );
-    for (final u in [
-      r['origin'],
-      if (!publisher(r)) r['url'],
-      for (final l in r['officialLinks'] ?? []) l['url'],
-    ]) {
-      if (u is! String) continue;
-      final host = Uri.tryParse(u)?.host;
-      final raw = marks[host] ?? marks['www.$host'];
-      if (raw != null)
+    final hosts = <String>[
+      if (authorityKey(r) != null) authorityKey(r)!,
+      for (final u in [
+        r['origin'],
+        if (!publisher(r)) r['url'],
+        for (final l in r['officialLinks'] ?? []) l['url'],
+      ])
+        if (u is String) Uri.tryParse(u)?.host ?? '',
+    ];
+    for (final source in [marks, wikiMarks]) {
+      for (final host in hosts) {
+        final key = host.replaceFirst(RegExp(r'^www\.'), '');
+        final alias =
+            source == marks &&
+                (key.startsWith('rrb') ||
+                    key.endsWith('.indianrailways.gov.in'))
+            ? 'indianrailways.gov.in'
+            : source == marks &&
+                  const [
+                    'sscwr.net',
+                    'sscnwr.org',
+                    'ssc-cr.org',
+                    'sscner.org.in',
+                    'sscmpr.org',
+                    'ssckkr.kar.nic.in',
+                  ].contains(key)
+            ? 'ssc.gov.in'
+            : null;
+        final raw =
+            source[host] ?? source[key] ?? source['www.$key'] ?? source[alias];
+        if (raw is! String) continue;
         return Image.memory(
           base64Decode(raw),
           width: 30,
@@ -169,6 +230,7 @@ class _Board extends State<Board> {
           fit: BoxFit.contain,
           errorBuilder: (_, __, ___) => fallback,
         );
+      }
     }
     return fallback;
   }
@@ -1816,6 +1878,15 @@ class _Board extends State<Board> {
                     },
                   ),
                 ],
+                if (page == 3)
+                  TextButton(
+                    onPressed: () => html.window.open(
+                      'logo-credits.html',
+                      '_blank',
+                      'noopener',
+                    ),
+                    child: const Text('Wikimedia logo credits'),
+                  ),
                 if (page != 3 && data != null)
                   Text(
                     "Last check ${data!['checked'].substring(0, 16).replaceAll('T', ' ')} IST   •   Independent pilot",
