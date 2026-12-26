@@ -10,6 +10,7 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 from catalog import enrich
 from official import enrich_links
+from entrances import append_entrances
 from national import append_national,decode
 from discovery import discover
 from central import append_central, supplement
@@ -108,6 +109,7 @@ def main():
     discover(result,old)
     supplement(result,json.loads((ROOT/'feed/official_cache.json').read_text(encoding='utf8')))
     enrich_links(result,old)
+    append_entrances(result)
     print(len(result['items']),result['health'],issues)
     temp=OUT.with_suffix('.tmp')
     temp.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')

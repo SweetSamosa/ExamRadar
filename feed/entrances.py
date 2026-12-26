@@ -1,0 +1,46 @@
+"""Review programme mappings separately from public exam-index discovery."""
+import json
+import re
+from pathlib import Path
+from bs4 import BeautifulSoup
+from national import collect
+from official import allowed
+
+INDEX='https://www.shiksha.com/'
+CATALOG=json.loads(Path(__file__).with_name('entrances.json').read_text(encoding='utf8'))
+
+def index_names(raw):
+    names=set()
+    for link in BeautifulSoup(raw,'html.parser').select('a[href]'):
+        title=' '.join(link.stripped_strings)
+        title=re.sub(' college predictor$','',title,flags=re.I)
+        if title in CATALOG['names']:
+            names.add(title)
+    return names
+
+def append_entrances(result,fetch=collect):
+    try:
+        names=index_names(fetch(INDEX))
+        if len(names)<5:
+            raise ValueError('Incomplete exam index')
+        status='Public index'
+    except Exception:
+        names=set(CATALOG['names'])
+        status='Reviewed index '+CATALOG['checked']
+    result['boards']['Shiksha entrance index']=f'{status} • {len(names)} exams'
+    for entry in CATALOG['programmes']:
+        exam=entry['exam']
+        if exam not in names or not allowed(entry['url']):
+            continue
+        course=entry['course']
+        name=exam+(' · '+course if course else '')
+        key='study:'+name
+        if key in result['results']:
+            continue
+        result['items'].append(dict(id=key,name=name,site=entry['site'],
+            title=name+' • '+', '.join(entry['fields']),category='Entrance',
+            state=entry['state'],fields=entry['fields'],level=entry['level'],
+            url=entry['url'],stage='Exam guide',sourceType='guide',
+            detail='Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.',
+            status='Directory listing'))
+

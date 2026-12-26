@@ -1,0 +1,419 @@
+{
+ "checked": "2026-12-26",
+ "names": [
+  "JEE Main",
+  "JEE Advanced",
+  "NEET UG",
+  "AIIMS Nursing",
+  "CUET UG",
+  "NEST",
+  "NATA",
+  "NCHMCT JEE",
+  "UCEED",
+  "NID Entrance Exam",
+  "NIFT Entrance Exam",
+  "CLAT",
+  "AILET",
+  "WBJEE",
+  "GUJCET",
+  "KCET",
+  "KEAM",
+  "MHT CET",
+  "MHCET Law",
+  "TS EAMCET",
+  "CUET PG",
+  "CAT",
+  "CMAT",
+  "IIT JAM",
+  "GATE",
+  "CEED",
+  "NEET PG",
+  "GPAT",
+  "MAH MCA CET",
+  "TANCET"
+ ],
+ "programmes": [
+  {
+   "exam": "JEE Main",
+   "level": 2,
+   "fields": [
+    "Engineering",
+    "Architecture"
+   ],
+   "url": "https://jeemain.nta.nic.in/",
+   "site": "NTA",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "JEE Advanced",
+   "level": 2,
+   "fields": [
+    "Engineering"
+   ],
+   "url": "https://jeeadv.ac.in/",
+   "site": "IITs",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "NEET UG",
+   "level": 2,
+   "fields": [
+    "Medicine"
+   ],
+   "url": "https://neet.nta.nic.in/",
+   "site": "NTA",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "AIIMS Nursing",
+   "level": 2,
+   "fields": [
+    "Nursing"
+   ],
+   "url": "https://www.aiimsexams.ac.in/",
+   "site": "AIIMS",
+   "state": "Central",
+   "course": "BSc (Hons) Nursing"
+  },
+  {
+   "exam": "CUET UG",
+   "level": 2,
+   "fields": [
+    "Arts & humanities",
+    "Commerce",
+    "Science",
+    "Management",
+    "Agriculture"
+   ],
+   "url": "https://cuet.nta.nic.in/",
+   "site": "NTA",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "NEST",
+   "level": 2,
+   "fields": [
+    "Science"
+   ],
+   "url": "https://www.nestexam.in/",
+   "site": "NEST",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "NATA",
+   "level": 2,
+   "fields": [
+    "Architecture"
+   ],
+   "url": "https://www.nata.in/",
+   "site": "Council of Architecture",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "NCHMCT JEE",
+   "level": 2,
+   "fields": [
+    "Hospitality"
+   ],
+   "url": "https://exams.nta.nic.in/NCHM.jee/",
+   "site": "NTA",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "UCEED",
+   "level": 2,
+   "fields": [
+    "Design"
+   ],
+   "url": "https://www.uceed.iitb.ac.in/",
+   "site": "IIT Bombay",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "NID Entrance Exam",
+   "level": 2,
+   "fields": [
+    "Design"
+   ],
+   "url": "https://admissions.nid.edu/",
+   "site": "NID",
+   "state": "Central",
+   "course": "BDes"
+  },
+  {
+   "exam": "NIFT Entrance Exam",
+   "level": 2,
+   "fields": [
+    "Design"
+   ],
+   "url": "https://www.nift.ac.in/",
+   "site": "NIFT",
+   "state": "Central",
+   "course": "BDes and BFTech"
+  },
+  {
+   "exam": "CLAT",
+   "level": 2,
+   "fields": [
+    "Law"
+   ],
+   "url": "https://consortiumofnlus.ac.in/",
+   "site": "Consortium of NLUs",
+   "state": "Central",
+   "course": "UG"
+  },
+  {
+   "exam": "AILET",
+   "level": 2,
+   "fields": [
+    "Law"
+   ],
+   "url": "https://nationallawuniversitydelhi.in/",
+   "site": "NLU Delhi",
+   "state": "Central",
+   "course": "BA LLB"
+  },
+  {
+   "exam": "WBJEE",
+   "level": 2,
+   "fields": [
+    "Engineering",
+    "Pharmacy"
+   ],
+   "url": "https://wbjeeb.nic.in/",
+   "site": "WBJEEB",
+   "state": "West Bengal",
+   "course": ""
+  },
+  {
+   "exam": "GUJCET",
+   "level": 2,
+   "fields": [
+    "Engineering",
+    "Pharmacy"
+   ],
+   "url": "https://gujcet.gseb.org/",
+   "site": "GSEB",
+   "state": "Gujarat",
+   "course": ""
+  },
+  {
+   "exam": "KCET",
+   "level": 2,
+   "fields": [
+    "Engineering",
+    "Pharmacy",
+    "Agriculture"
+   ],
+   "url": "https://cetonline.karnataka.gov.in/kea/",
+   "site": "KEA",
+   "state": "Karnataka",
+   "course": ""
+  },
+  {
+   "exam": "KEAM",
+   "level": 2,
+   "fields": [
+    "Engineering",
+    "Pharmacy"
+   ],
+   "url": "https://cee.kerala.gov.in/",
+   "site": "CEE Kerala",
+   "state": "Kerala",
+   "course": ""
+  },
+  {
+   "exam": "MHT CET",
+   "level": 2,
+   "fields": [
+    "Engineering",
+    "Pharmacy"
+   ],
+   "url": "https://cetcell.mahacet.org/",
+   "site": "State CET Cell",
+   "state": "Maharashtra",
+   "course": ""
+  },
+  {
+   "exam": "MHCET Law",
+   "level": 2,
+   "fields": [
+    "Law"
+   ],
+   "url": "https://cetcell.mahacet.org/",
+   "site": "State CET Cell",
+   "state": "Maharashtra",
+   "course": "Five-year LLB"
+  },
+  {
+   "exam": "TS EAMCET",
+   "level": 2,
+   "fields": [
+    "Engineering",
+    "Pharmacy",
+    "Agriculture"
+   ],
+   "url": "https://eapcet.tgche.ac.in/",
+   "site": "TG EAPCET",
+   "state": "Telangana",
+   "course": "TG EAPCET"
+  },
+  {
+   "exam": "CUET PG",
+   "level": 3,
+   "fields": [
+    "Arts & humanities",
+    "Commerce",
+    "Science",
+    "Management",
+    "Computer applications"
+   ],
+   "url": "https://nta.gov.in/exams/cuet-pg/",
+   "site": "NTA",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "CAT",
+   "level": 3,
+   "fields": [
+    "Management"
+   ],
+   "url": "https://iimcat.ac.in/",
+   "site": "IIMs",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "CMAT",
+   "level": 3,
+   "fields": [
+    "Management"
+   ],
+   "url": "https://nta.gov.in/exams/cmat/",
+   "site": "NTA",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "IIT JAM",
+   "level": 3,
+   "fields": [
+    "Science"
+   ],
+   "url": "https://www.jam.iitkgp.ac.in/",
+   "site": "IITs",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "GATE",
+   "level": 3,
+   "fields": [
+    "Engineering",
+    "Science"
+   ],
+   "url": "https://gate2027.iitm.ac.in/",
+   "site": "IITs and IISc",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "CEED",
+   "level": 3,
+   "fields": [
+    "Design"
+   ],
+   "url": "https://www.ceed.iitb.ac.in/",
+   "site": "IIT Bombay",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "NEET PG",
+   "level": 3,
+   "fields": [
+    "Medicine"
+   ],
+   "url": "https://natboard.edu.in/",
+   "site": "NBEMS",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "GPAT",
+   "level": 3,
+   "fields": [
+    "Pharmacy"
+   ],
+   "url": "https://natboard.edu.in/",
+   "site": "NBEMS",
+   "state": "Central",
+   "course": ""
+  },
+  {
+   "exam": "MAH MCA CET",
+   "level": 3,
+   "fields": [
+    "Computer applications"
+   ],
+   "url": "https://cetcell.mahacet.org/",
+   "site": "State CET Cell",
+   "state": "Maharashtra",
+   "course": ""
+  },
+  {
+   "exam": "TANCET",
+   "level": 3,
+   "fields": [
+    "Computer applications",
+    "Management"
+   ],
+   "url": "https://tancet.annauniv.edu/",
+   "site": "Anna University",
+   "state": "Tamil Nadu",
+   "course": ""
+  },
+  {
+   "exam": "CLAT",
+   "level": 3,
+   "fields": [
+    "Law"
+   ],
+   "url": "https://consortiumofnlus.ac.in/",
+   "site": "Consortium of NLUs",
+   "state": "Central",
+   "course": "PG"
+  },
+  {
+   "exam": "NID Entrance Exam",
+   "level": 3,
+   "fields": [
+    "Design"
+   ],
+   "url": "https://admissions.nid.edu/",
+   "site": "NID",
+   "state": "Central",
+   "course": "MDes"
+  },
+  {
+   "exam": "AILET",
+   "level": 3,
+   "fields": [
+    "Law"
+   ],
+   "url": "https://nationallawuniversitydelhi.in/",
+   "site": "NLU Delhi",
+   "state": "Central",
+   "course": "LLM"
+  }
+ ]
+}

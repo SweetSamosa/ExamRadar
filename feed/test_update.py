@@ -10,6 +10,17 @@ from catalog import compare,retire,identify
 from central import reports, dynamic, authority
 
 class Checks(unittest.TestCase):
+    def test_entrance_index(self):
+        from entrances import index_names,append_entrances
+        self.assertEqual(index_names('<a href="/a">NEET UG</a><a href="/b">KCET College predictor</a>'),{'NEET UG','KCET'})
+        result=dict(items=[],boards={},results={})
+        append_entrances(result,lambda _: b'')
+        rows=result['items']
+        self.assertEqual(len(rows),33)
+        self.assertEqual(len({i['id'] for i in rows}),len(rows))
+        self.assertTrue(all(i['fields'] and 'close' not in i and 'shiksha' not in i['url'] for i in rows))
+        self.assertEqual({i['level'] for i in rows if 'CLAT' in i['name']},{2,3})
+
     def test_authority_links(self):
         from official import extract,allowed
         body='<a href="https://ssc.gov.in/a.pdf">Details</a><a href="https://ssc.gov.in/">Official website</a>'
