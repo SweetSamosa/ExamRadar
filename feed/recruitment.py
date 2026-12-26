@@ -76,6 +76,8 @@ def extend(result,old):
                 row.update(origin=b['url'])
                 row.setdefault('seen',result['checked'][:10])
                 result['items'].append(row)
+    reconcile_gujarat(result)
+    seen.update(i['url'] for i in result['items'])
     result['items']=[i for i in result['items'] if not (i.get('sourceType')=='publisher' and 'Gujarat High Court Stenographer' in i['name'] and len([l for l in i.get('officialLinks',[]) if l['url'] in seen])>=4)]
     for i in result['items']:
         if i['category']!='Jobs':continue
@@ -95,3 +97,35 @@ def extend(result,old):
             i.update(sector=sector(b),state=b['state'])
             if i.get('sourceType')=='publisher' and not i.get('officialLinks'):i['officialLinks']=[dict(url=b['url'],kind='Official site')]
             break
+
+def reconcile_gujarat(result):
+    # Compare the advertisement file on both official hosts. Never infer an
+    # open window when the portal reader could not verify the current document.
+    rows=result['items']
+    today=result['checked'][:10]
+    fallback=json.loads(DIRECTORY.parents[1].joinpath('feed/gujarat.json').read_text(encoding='utf8'))
+    for entry in fallback:
+        if today>'2027-02-23' or entry['id'] in result.get('results',{}):continue
+        filename=entry['url'].rsplit('/',1)[1]
+        if entry.get('opens'):
+            copies=[i for i in rows if i['site']=='Gujarat High Court' and i['url'].endswith('/'+filename)]
+            current=next((i for i in copies if i.get('level')==3 and i.get('stage')=='Applications'),None)
+            rows[:]=[i for i in rows if i not in copies]
+            match=re.search(r'RC/(\d+/20\d\d)\s*[- ]*\((\w+)\)',entry['title'])
+            if match:entry['id']='GHC-'+match[1]+'-'+match[2]
+            if current:
+                rows.append(current)
+                continue
+            entry.update(stage='Upcoming' if today<entry['opens'] else 'Check dates',
+                         status='Reviewed advertisement • 26 December 2026. Check for changes on the official portal.')
+            entry['detail']='Advertised window 28 December 2026 to 20 January 2027. '+entry['detail']
+            if today>entry['close']:entry['stage']='Closed'
+        else:
+            if any(i['url']==entry['url'] for i in rows):continue
+            entry.update(status='Cached official notice • 26 December 2026')
+        rows.append(entry)
+    rows[:]=[i for i in rows if not (i['site']=='Gujarat High Court' and
+        (i['url'].endswith('/999_999_2026_12_18_420.pdf') or 'HIGH COURT OF JHARKHAND' in i['title'].upper()))]
+    for i in rows:
+        if i['name'] in ('NHPC Trainee Engineers','NHPC Trainee Engineer') and i.get('reportedClose')=='2026-12-26':
+            i['examKey']='NHPC:Trainee Engineer:2026-12-26'

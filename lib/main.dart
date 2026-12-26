@@ -132,6 +132,47 @@ class _Board extends State<Board> {
     );
   }
 
+  Map<String, dynamic> marks = {};
+  Future<void> loadMarks() async {
+    try {
+      final raw = await html.HttpRequest.getString('logos.json');
+      if (mounted) setState(() => marks = jsonDecode(raw));
+    } catch (_) {}
+  }
+
+  Widget mark(RowData r, {IconData icon = Icons.account_balance_outlined}) {
+    final fallback = CircleAvatar(
+      radius: 15,
+      backgroundColor: mint,
+      child: Icon(icon, size: 17, color: accent),
+    );
+    if (['NTA', 'BPSC'].contains(r['site']))
+      return Image.network(
+        "${r['site'].toLowerCase()}.png",
+        width: 30,
+        height: 30,
+        errorBuilder: (_, __, ___) => fallback,
+      );
+    for (final u in [
+      r['origin'],
+      if (!publisher(r)) r['url'],
+      for (final l in r['officialLinks'] ?? []) l['url'],
+    ]) {
+      if (u is! String) continue;
+      final host = Uri.tryParse(u)?.host;
+      final raw = marks[host] ?? marks['www.$host'];
+      if (raw != null)
+        return Image.memory(
+          base64Decode(raw),
+          width: 30,
+          height: 30,
+          fit: BoxFit.contain,
+          errorBuilder: (_, __, ___) => fallback,
+        );
+    }
+    return fallback;
+  }
+
   Widget boardTile(RowData b) {
     final site = Uri.parse(b['url']).host;
     final icon = switch (b['kind']) {
@@ -154,7 +195,7 @@ class _Board extends State<Board> {
             children: [
               Row(
                 children: [
-                  Icon(icon, color: accent),
+                  mark(b, icon: icon),
                   const SizedBox(width: 8),
                   Expanded(
                     child: Text(
@@ -229,6 +270,7 @@ class _Board extends State<Board> {
     }
     load();
     loadBoards();
+    loadMarks();
     clock = Timer.periodic(const Duration(minutes: 1), (_) {
       if (mounted) setState(() {});
     });
@@ -776,6 +818,8 @@ class _Board extends State<Board> {
         ? 'Result declared'
         : i['examDate'] != null
         ? 'Scheduled'
+        : !student && (i['level'] ?? 0) == 0
+        ? 'Check eligibility'
         : publisher(i)
         ? 'Check dates'
         : status(i);
@@ -784,7 +828,9 @@ class _Board extends State<Board> {
             !stale &&
             status(i) != 'Closed' &&
             status(i) != 'Check updates'
-        ? "Closes ${dateLabel(i['close'])}"
+        ? status(i) == 'Upcoming'
+              ? "Opens ${dateLabel(i['opens'])}"
+              : "Closes ${dateLabel(i['close'])}"
         : i['sourceType'] == 'guide'
         ? (i['examDate'] != null
               ? 'Exam · ${dateLabel(i['examDate'])}'
@@ -793,7 +839,7 @@ class _Board extends State<Board> {
               : i['level'] == 2
               ? 'Undergraduate'
               : 'Postgraduate')
-        : examTrack(i);
+        : i['sector'] ?? examTrack(i);
     return Material(
       color: Colors.white,
       shape: RoundedRectangleBorder(
@@ -810,15 +856,8 @@ class _Board extends State<Board> {
             children: [
               Row(
                 children: [
-                  if (['NTA', 'BPSC'].contains(i['site'])) ...[
-                    Image.network(
-                      "${i['site'].toLowerCase()}.png",
-                      width: 26,
-                      height: 26,
-                      errorBuilder: (_, __, ___) => const SizedBox.shrink(),
-                    ),
-                    const SizedBox(width: 8),
-                  ],
+                  mark(i),
+                  const SizedBox(width: 8),
                   Expanded(
                     child: Text(
                       "${caption(i)}  ·  ${i['state']}",
@@ -989,7 +1028,11 @@ class _Board extends State<Board> {
   void applyProfile() {
     mode = 'For you';
     track = student ? 'College entrance' : 'Jobs';
-    area = 'All regions';
+    area = scope == 'State' && region != 'All states'
+        ? region
+        : scope == 'Central'
+        ? 'Central'
+        : 'All regions';
     q = '';
     search.clear();
     unknown = false;
@@ -1270,14 +1313,28 @@ class _Board extends State<Board> {
         : page == 2
         ? saved.values
         : all;
+    const sectors = [
+      'State PCS',
+      'Staff selection',
+      'Judiciary',
+      'State PSU',
+      'Central PSU',
+    ];
+    final sectorMode = page == 1 && sectors.contains(mode);
+    final pending = <RowData>[];
     final results = candidates.map((i) => saved[examKey(i)] ?? i).where((i) {
+      final unspecified = (i['level'] ?? 0) == 0;
       if (expired(i) ||
           !eligibleAudience(
             i,
             role,
             level,
             interests,
-            unknown: page == 2 || (page == 1 && mode != 'For you' && unknown),
+            unknown:
+                page == 2 ||
+                page == 0 ||
+                sectorMode ||
+                (page == 1 && mode != 'For you' && unknown),
           ))
         return false;
       if (page == 2) return true;
@@ -1289,14 +1346,23 @@ class _Board extends State<Board> {
             ![
               i['title'],
               caption(i),
+              i['sector'],
+              if (i['state'] == 'Gujarat') 'Gujrat',
               i['name'],
               i['state'],
               ...fieldsFor(i),
               ...noticesOf(i).map((n) => n['title']),
             ].join(' ').toLowerCase().contains(q))
           return false;
+        if (!student && unspecified && page == 0) {
+          if (i['sector'] != null &&
+              officialLinks(i, authorityHosts).isNotEmpty)
+            pending.add(i);
+          return false;
+        }
         return true;
       }
+      if (sectorMode && i['sector'] != mode) return false;
       if (area != 'All regions' && i['state'] != area) return false;
       if (mode == 'Live') return active(i);
       if (mode == 'Notices') return noticesOf(i).isNotEmpty;
@@ -1334,13 +1400,38 @@ class _Board extends State<Board> {
       );
     });
     final visible = results.take(limit).toList();
+    final showPortals =
+        !student &&
+        (sectorMode ||
+            (page == 0 &&
+                (q.isNotEmpty ||
+                    scope != 'Central' && region != 'All states')));
+    bool related(RowData b) {
+      if (!showPortals) return false;
+      final state = b['state'];
+      final tag = b['tags'].toString().toLowerCase();
+      final type = b['kind'] == 'Public service' && state != 'Central'
+          ? 'State PCS'
+          : tag.contains('staff selection') && state != 'Central'
+          ? 'Staff selection'
+          : b['kind'];
+      if (!sectors.contains(type)) return false;
+      if (sectorMode)
+        return type == mode && (area == 'All regions' || state == area);
+      return matches(b) &&
+          (q.isEmpty ||
+              boardMatch(b, q.replaceAll('gujrat', 'gujarat')) ||
+              type.toString().toLowerCase().contains(q));
+    }
+
     final boards = directory
         .where(
           (b) =>
+              related(b) ||
               page == 3 &&
-              (filterState == 'All regions' || filterState == b['state']) &&
-              (kind == 'All types' || kind == b['kind']) &&
-              boardMatch(b, term),
+                  (filterState == 'All regions' || filterState == b['state']) &&
+                  (kind == 'All types' || kind == b['kind']) &&
+                  boardMatch(b, term),
         )
         .toList();
     final form = TextField(
@@ -1478,6 +1569,9 @@ class _Board extends State<Board> {
                         child: selectFilter(kind, [
                           'All types',
                           'Public service',
+                          'Judiciary',
+                          'State PSU',
+                          'Central PSU',
                           'Recruitment',
                           'Entrance',
                           'Railways',
@@ -1530,7 +1624,7 @@ class _Board extends State<Board> {
                         'All',
                         'Live',
                         'Notices',
-                        if (student) 'Guides',
+                        if (student) 'Guides' else ...sectors,
                       ])
                         ChoiceChip(
                           showCheckmark: false,
@@ -1539,13 +1633,20 @@ class _Board extends State<Board> {
                           selectedColor: mint,
                           onSelected: (_) => setState(() {
                             mode = s;
+                            if (s == 'Central PSU') area = 'Central';
+                            if (sectors.contains(s) &&
+                                s != 'Central PSU' &&
+                                area == 'Central')
+                              area = region.isNotEmpty && region != 'All states'
+                                  ? region
+                                  : 'All regions';
                             limit = 24;
                           }),
                         ),
                     ],
                   ),
                   if (mode != 'For you') ...[
-                    if (!student)
+                    if (!student && !sectorMode)
                       FilterChip(
                         label: const Text('Include unspecified qualifications'),
                         selected: unknown,
@@ -1580,7 +1681,10 @@ class _Board extends State<Board> {
                     style: const TextStyle(color: Colors.deepOrange),
                   ),
                 const SizedBox(height: 14),
-                if (results.isEmpty && boards.isEmpty && !busy)
+                if (results.isEmpty &&
+                    pending.isEmpty &&
+                    boards.isEmpty &&
+                    !busy)
                   Padding(
                     padding: const EdgeInsets.symmetric(vertical: 44),
                     child: Column(
@@ -1610,7 +1714,11 @@ class _Board extends State<Board> {
                           TextButton(
                             onPressed: () => setState(() {
                               mode = 'All';
-                              area = 'All regions';
+                              area = scope == 'State' && region != 'All states'
+                                  ? region
+                                  : scope == 'Central'
+                                  ? 'Central'
+                                  : 'All regions';
                               limit = 24;
                             }),
                             child: const Text('Browse all regions'),
@@ -1656,12 +1764,31 @@ class _Board extends State<Board> {
                       'Show more • ${results.length - limit} remaining',
                     ),
                   ),
+                if (pending.isNotEmpty) ...[
+                  const Padding(
+                    padding: EdgeInsets.symmetric(vertical: 12),
+                    child: Text(
+                      'Check eligibility · Qualification unconfirmed',
+                      style: TextStyle(fontWeight: FontWeight.bold),
+                    ),
+                  ),
+                  for (final item in pending.take(limit))
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 10),
+                      child: tile(item),
+                    ),
+                  if (pending.length > limit)
+                    TextButton(
+                      onPressed: () => setState(() => limit += 24),
+                      child: const Text('More notices'),
+                    ),
+                ],
                 if (boards.isNotEmpty) ...[
-                  if (page == 0)
+                  if (page != 3)
                     const Padding(
                       padding: EdgeInsets.symmetric(vertical: 15),
                       child: Text(
-                        'Boards & portals',
+                        'Official portals · Check for openings',
                         style: TextStyle(
                           fontWeight: FontWeight.bold,
                           fontSize: 19,

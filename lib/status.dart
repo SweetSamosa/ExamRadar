@@ -8,7 +8,9 @@ String windowStatus(
   if (row['status'] == 'Review required') return 'Under review';
   if (row['stage'] != 'Applications') return row['stage'] ?? 'Notice';
   if (!fresh || row['status'] == 'Stale') return 'Check updates';
-  final open = DateTime.tryParse("${row['opens']}T00:00:00+05:30");
+  final open = DateTime.tryParse(
+    row['opensAt'] ?? "${row['opens']}T00:00:00+05:30",
+  );
   final end = DateTime.tryParse("${row['close']}T00:00:00+05:30");
   if (open == null || end == null || end.isBefore(open)) return 'Check dates';
   if (instant.isBefore(open)) return 'Upcoming';

@@ -122,6 +122,16 @@ class Checks(unittest.TestCase):
         self.assertEqual(rows[0]['stage'],'Notice')
         self.assertEqual(rows[0]['sector'],'State PSU')
 
+    def test_gujarat_mirrors(self):
+        from recruitment import reconcile_gujarat
+        data=dict(items=[dict(url='https://gujarathighcourt.nic.in/999_999_2026_12_21_145.pdf',site='Gujarat High Court',title='Detailed Advertisement')],checked='2026-12-26')
+        reconcile_gujarat(data)
+        reconcile_gujarat(data)
+        jobs=[i for i in data['items'] if i.get('opens')]
+        self.assertEqual(len(jobs),4)
+        self.assertTrue(all(i['level']==3 and i['stage']=='Upcoming' for i in jobs))
+        self.assertEqual(len({i['url'] for i in jobs}),4)
+
     def test_compressed_feed(self):
         self.assertEqual(decode(gzip.compress(b'Official notice'),8),b'Official')
 

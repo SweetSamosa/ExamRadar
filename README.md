@@ -59,3 +59,9 @@ Reviewed opening dates come from specific official notices or reviewed applicati
 Final results close a cycle. The updater recognizes BPSC final-result filenames with a dated publication stamp and uses the advertisement number to connect related notices. For other formats add the confirmed cycle ID and ISO result date to feed/results.json. The client and updater hide the cycle at midnight IST 15 calendar days after that date, including bookmarks. Preliminary results do not trigger removal. The results map keeps removed cycles from reappearing. Review revised result dates manually.
 
 The local ZIP includes vendored Python libraries, a compiled browser preview and third-party notices. The repository uses source files and dependency declarations.
+
+## State and public sector recruitment
+
+Job seekers can filter Exams by State PCS, Staff selection, Judiciary, State PSU and Central PSU. State PCS includes commission notices for other posts. Judiciary includes judicial service exams and court staff. A High Court serving several states appears under each jurisdiction. Always check which posts and jurisdictions the advertisement covers.
+
+Home keeps notices with missing qualifications in a separate Check eligibility list. The directory can appear even if there are no matching applications. Only reviewed application windows can be LIVE. Some authorities publish dynamic pages or block automatic reading, so the directory is broader than the automated notice feed. The collector in feed/recruitment.py checks supported official pages for dated documents. The Gujarat OJAS dates and qualifications depend on the original PDF checksums. The app uses cached institutional marks from official websites in web/logos.json and a generic icon when one is unavailable.
