@@ -1,3 +1,4 @@
 beautifulsoup4==4.15.0
 pypdf==7.4.2
 playwright==1.56.0
+pywebpush==2.5.0

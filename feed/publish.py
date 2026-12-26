@@ -49,4 +49,10 @@ def publish():
         request(url,'PATCH',access,{'fields':fields})
         if request(PUBLIC+name)['fields']!=fields:raise ValueError('Read-back mismatch')
         print('Published and verified',len(rows),name)
+        if name=='notices':
+            try:
+                from push import notify
+                notify(access,json.loads(current['fields']['payload']['stringValue']),data)
+            except Exception as exc:
+                print('::warning::Push dispatch failed',type(exc).__name__)
 if __name__=='__main__':publish()
