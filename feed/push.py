@@ -55,7 +55,7 @@ def notify(access,before,after):
                 try:
                     response=webpush(subscription_info=subscription,
                         data=json.dumps({'updates':len(matches),'stage':matches[0][:60]}),
-                        vapid_private_key=vapid,vapid_claims={'sub':'https://examradar-686ed.web.app/'},
+                        vapid_private_key=vapid,vapid_claims={'sub':'https://examradar-686ed.web.app'},
                         requests_session=session,ttl=21600,timeout=8)
                     if 200<=response.status_code<300:sent+=1
                     else:errors+=1

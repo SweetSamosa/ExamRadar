@@ -5,5 +5,22 @@ service cloud.firestore {
       allow get: if doc in ['notices','boards'];
       allow list, write: if false;
     }
+    // A secret 256-bit browser capability. No public reads, lists or deletes.
+    match /alerts/{device} {
+      function valid() {
+        let d=request.resource.data;
+        return device.matches('[a-f0-9]{64}') &&
+          d.keys().hasOnly(['endpoint','p256dh','auth','topics']) &&
+          d.endpoint is string && d.endpoint.size() < 1500 &&
+          d.endpoint.matches('https://(fcm[.]googleapis[.]com|updates[.]push[.]services[.]mozilla[.]com|web[.]push[.]apple[.]com|[a-z0-9-]+[.]notify[.]windows[.]com)/[a-zA-Z0-9._~:/=-]+') &&
+          d.auth.matches('[a-zA-Z0-9_-]{22}') &&
+          d.p256dh.matches('[a-zA-Z0-9_-]{87}') &&
+          d.topics is string && d.topics.size() <= 16250 &&
+          d.topics.matches('([a-f0-9]{64},)*[a-f0-9]{0,64}');
+      }
+      allow create: if valid();
+      allow update: if valid() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['topics']);
+      allow delete: if device.matches('[a-f0-9]{64}');
+    }
   }
 }

@@ -8,6 +8,7 @@ import 'groups.dart';
 
 import 'dart:convert';
 import 'dart:html' as html;
+import 'dart:js' as js;
 
 import 'package:flutter/material.dart';
 
@@ -136,13 +137,13 @@ class _Board extends State<Board> {
   Map<String, dynamic> wikiMarks = {};
   Future<void> loadMarks() async {
     await Future.wait(
-      ['logos.json', 'wikimedia.json'].map((file) async {
+      ['logos.json', 'wikimedia.json', 'more-marks.json'].map((file) async {
         try {
           final data = jsonDecode(await html.HttpRequest.getString(file));
           if (mounted)
             setState(() {
-              if (file == 'logos.json') {
-                marks = data;
+              if (file != 'wikimedia.json') {
+                marks = {...marks, ...Map<String, dynamic>.from(data)};
               } else {
                 wikiMarks = data;
               }
@@ -158,6 +159,14 @@ class _Board extends State<Board> {
     if (site == 'Railway RRB' || name.startsWith('Railway RRB •'))
       return 'indianrailways.gov.in';
     if (site == 'SSC' || name.startsWith('SSC •')) return 'ssc.gov.in';
+    if (site == 'SSC' ||
+        site.toString().startsWith('Staff Selection Commission'))
+      return 'ssc.gov.in';
+    if (site == 'IITs and IISc' && name.contains('GATE'))
+      return 'gate2027.iitm.ac.in';
+    if (site == 'CBSE') return 'www.cbse.gov.in';
+    if (site == 'Jharkhand PSC') return 'www.jpsc.gov.in';
+    if (site == 'State CET Cell') return 'cetcell.mahacet.org';
     if (site == 'NIFT') return 'nift.ac.in';
     if (site == 'Indian Army' || name.startsWith('Indian Army •'))
       return 'joinindianarmy.nic.in';
@@ -304,14 +313,27 @@ class _Board extends State<Board> {
   @override
   void initState() {
     super.initState();
+    html.window.addEventListener('radar-alert', (_) {
+      if (!mounted) return;
+      setState(() {
+        pushBusy = false;
+        alerts = html.window.localStorage['alerts'] == 'on';
+        pushMessage = js.context['radarMessage'] ?? '';
+      });
+    });
     try {
       final cache = html.window.localStorage;
+      displayName = cache['displayName'] ?? '';
+      avatar = int.tryParse(cache['avatar'] ?? '') ?? 0;
+      location = cache['homeState'] ?? '';
+      alerts = cache['alerts'] == 'on';
       if (cache['profile2'] != null) {
         final p = jsonDecode(cache['profile2']!);
         role = p[0];
         level = p[1];
         scope = p[2];
         region = p[3];
+        if (location.isEmpty && region != 'All states') location = region;
         interests = p.length > 4 ? Set<String>.from(p[4]) : <String>{};
         applyProfile();
         ready = true;
@@ -327,6 +349,7 @@ class _Board extends State<Board> {
         saved[examKey(i)] = i;
       }
       if (cards.isNotEmpty) refreshSaved(saved, cards, now);
+      if (ready && html.window.location.hash == '#saved') page = 2;
     } catch (_) {
       message = 'Browser storage is unavailable.';
     }
@@ -350,6 +373,7 @@ class _Board extends State<Board> {
   void persist() {
     try {
       html.window.localStorage['saved'] = jsonEncode(saved.values.toList());
+      if (alerts) syncAlerts();
     } catch (_) {
       message = 'Saved for this session only.';
     }
@@ -942,6 +966,15 @@ class _Board extends State<Board> {
                       ),
                     ),
                   IconButton(
+                    tooltip: 'Share exam',
+                    onPressed: () => shareExam(i),
+                    icon: const Icon(
+                      Icons.ios_share_rounded,
+                      size: 20,
+                      color: accent,
+                    ),
+                  ),
+                  IconButton(
                     tooltip: bookmarked ? 'Remove bookmark' : 'Save exam',
                     onPressed: () => toggle(i),
                     icon: Icon(
@@ -1046,6 +1079,7 @@ class _Board extends State<Board> {
     if (student) interests.isEmpty ? 'All fields' : interests.join(', '),
   ].join('  ·  ');
   void editProfile() => setState(() {
+    editing = true;
     original = [
       role,
       level,
@@ -1070,6 +1104,7 @@ class _Board extends State<Board> {
       .split('|');
   void finish() {
     try {
+      storeIdentity();
       html.window.localStorage['profile2'] = jsonEncode([
         role,
         level,
@@ -1082,6 +1117,7 @@ class _Board extends State<Board> {
     }
     setState(() {
       ready = true;
+      editing = false;
       page = 0;
       applyProfile();
     });
@@ -1168,13 +1204,347 @@ class _Board extends State<Board> {
       ),
     ),
   );
+  bool editing = false, alerts = false, pushBusy = false;
+  String displayName = '', location = '', pushMessage = '';
+  int avatar = 0;
+  static const avatars = [
+    Icons.rocket_launch_rounded,
+    Icons.pets_rounded,
+    Icons.school_rounded,
+    Icons.auto_awesome_rounded,
+    Icons.psychology_rounded,
+    Icons.eco_rounded,
+  ];
+  static const colors = [
+    0xff0c6559,
+    0xffae5439,
+    0xff4754a2,
+    0xff845597,
+    0xff156787,
+    0xff547132,
+  ];
+  static const labels = [
+    'Rocket',
+    'Paw',
+    'Scholar',
+    'Stars',
+    'Thinker',
+    'Leaf',
+  ];
+  Widget portrait(double radius, [int? index]) {
+    final k = index ?? avatar;
+    return CircleAvatar(
+      radius: radius,
+      backgroundColor: Color(colors[k]),
+      child: Icon(avatars[k], color: Colors.white, size: radius * 1.05),
+    );
+  }
+
+  void storeIdentity() {
+    final cache = html.window.localStorage;
+    cache['displayName'] = displayName.trim();
+    cache['homeState'] = location;
+    cache['avatar'] = avatar.toString();
+  }
+
+  Widget identity() => Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [
+      const Text('Your avatar', style: TextStyle(fontWeight: FontWeight.w700)),
+      const SizedBox(height: 10),
+      Wrap(
+        spacing: 6,
+        runSpacing: 6,
+        children: [
+          for (int k = 0; k < avatars.length; k++)
+            Semantics(
+              button: true,
+              selected: avatar == k,
+              label: labels[k],
+              child: InkWell(
+                onTap: () => setState(() => avatar = k),
+                customBorder: const CircleBorder(),
+                child: Container(
+                  padding: const EdgeInsets.all(3),
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    border: Border.all(
+                      width: 2,
+                      color: k == avatar ? accent : Colors.transparent,
+                    ),
+                  ),
+                  child: portrait(18, k),
+                ),
+              ),
+            ),
+        ],
+      ),
+      const SizedBox(height: 16),
+      TextFormField(
+        initialValue: displayName,
+        textCapitalization: TextCapitalization.words,
+        maxLength: 36,
+        decoration: const InputDecoration(
+          labelText: 'Display name',
+          hintText: 'Your name',
+          border: OutlineInputBorder(),
+          prefixIcon: Icon(Icons.person_outline),
+        ),
+        onChanged: (v) => displayName = v,
+      ),
+      DropdownButtonFormField<String>(
+        isExpanded: true,
+        initialValue: location,
+        decoration: const InputDecoration(
+          labelText: 'Home state or union territory',
+          prefixIcon: Icon(Icons.place_outlined),
+          border: OutlineInputBorder(),
+        ),
+        items: [
+          const DropdownMenuItem(value: '', child: Text('Prefer not to say')),
+          for (final st in regions.skip(1))
+            DropdownMenuItem(
+              value: st,
+              child: Text(st, overflow: TextOverflow.ellipsis),
+            ),
+        ],
+        onChanged: (v) => setState(() => location = v ?? ''),
+      ),
+      const SizedBox(height: 8),
+      const Text(
+        'Private to this browser. Your exam region is set separately.',
+        style: TextStyle(fontSize: 12, color: Colors.black54),
+      ),
+    ],
+  );
+  void syncAlerts({bool? enable}) {
+    final keys = [for (final row in saved.values) row['id'] ?? row['url']];
+    js.context.callMethod('radarAlerts', [
+      enable == null
+          ? 'sync'
+          : enable
+          ? 'on'
+          : 'off',
+      jsonEncode(keys),
+    ]);
+  }
+
+  Widget alertPanel() => Container(
+    padding: const EdgeInsets.all(16),
+    decoration: BoxDecoration(
+      color: Colors.white,
+      borderRadius: BorderRadius.circular(20),
+    ),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        SwitchListTile(
+          contentPadding: EdgeInsets.zero,
+          title: const Text(
+            'Saved exam alerts',
+            style: TextStyle(fontWeight: FontWeight.w700),
+          ),
+          secondary: const Icon(
+            Icons.notifications_active_outlined,
+            color: accent,
+          ),
+          value: alerts,
+          onChanged: pushBusy
+              ? null
+              : (v) {
+                  setState(() {
+                    pushBusy = true;
+                    pushMessage = v ? 'Connecting…' : 'Turning off…';
+                  });
+                  syncAlerts(enable: v);
+                },
+        ),
+        const Text(
+          'Get a browser notification when a saved exam changes. Checked about every three hours. Only your push subscription and exam references are sent.',
+          style: TextStyle(fontSize: 13, height: 1.4),
+        ),
+        if (pushMessage.isNotEmpty)
+          Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: Text(
+              pushMessage,
+              style: const TextStyle(
+                color: accent,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+          ),
+      ],
+    ),
+  );
+  Widget profileView() => SafeArea(
+    child: Align(
+      alignment: Alignment.topCenter,
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: 550),
+        child: ListView(
+          padding: const EdgeInsets.all(18),
+          children: [
+            heading('Profile'),
+            const SizedBox(height: 18),
+            Container(
+              padding: const EdgeInsets.all(20),
+              decoration: BoxDecoration(
+                color: ink,
+                borderRadius: BorderRadius.circular(24),
+              ),
+              child: Row(
+                children: [
+                  Container(
+                    padding: const EdgeInsets.all(3),
+                    decoration: const BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: mint,
+                    ),
+                    child: portrait(29),
+                  ),
+                  const SizedBox(width: 14),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          displayName.trim().isEmpty
+                              ? 'Your profile'
+                              : displayName.trim(),
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(
+                            fontSize: 22,
+                            fontWeight: FontWeight.bold,
+                            color: Colors.white,
+                          ),
+                        ),
+                        const SizedBox(height: 4),
+                        Text(
+                          [role, if (location.isNotEmpty) location].join(' · '),
+                          style: const TextStyle(color: mint),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 14),
+            Container(
+              padding: const EdgeInsets.all(18),
+              decoration: BoxDecoration(
+                color: Colors.white,
+                borderRadius: BorderRadius.circular(20),
+              ),
+              child: Column(
+                children: [
+                  identity(),
+                  const SizedBox(height: 12),
+                  SizedBox(
+                    width: double.infinity,
+                    child: FilledButton(
+                      onPressed: () {
+                        try {
+                          storeIdentity();
+                          setState(() => displayName = displayName.trim());
+                          ScaffoldMessenger.of(context).showSnackBar(
+                            const SnackBar(
+                              content: Text('Profile saved on this device.'),
+                            ),
+                          );
+                        } catch (_) {
+                          ScaffoldMessenger.of(context).showSnackBar(
+                            const SnackBar(
+                              content: Text(
+                                'Could not save. Check browser storage.',
+                              ),
+                            ),
+                          );
+                        }
+                      },
+                      child: const Text('Save profile'),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 14),
+            Material(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(20),
+              child: ListTile(
+                contentPadding: const EdgeInsets.all(14),
+                leading: const Icon(Icons.tune, color: accent),
+                title: const Text('Exam preferences'),
+                subtitle: Text(preferenceSummary),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: editProfile,
+              ),
+            ),
+            const SizedBox(height: 14),
+            alertPanel(),
+            const SizedBox(height: 22),
+          ],
+        ),
+      ),
+    ),
+  );
+  void shareExam(RowData i) {
+    final links = officialLinks(i, authorityHosts);
+    String? url = links.keys.isEmpty ? null : links.keys.first;
+    if (links.containsKey(i['apply'])) url = i['apply'];
+    if (i['sourceType'] == 'guide' && links.containsKey(i['url']))
+      url = i['url'];
+    var org = caption(i);
+    final host =
+        authorityKey(i) ?? (url == null ? null : Uri.tryParse(url)?.host);
+    if (publisher(i)) {
+      for (final b in directory) {
+        if (Uri.tryParse(b['url'])?.host == host) {
+          org = b['name'];
+          break;
+        }
+      }
+    }
+    final dates = <List<String>>[];
+    if (!publisher(i) && !['Stale', 'Review required'].contains(i['status'])) {
+      for (final entry in const {
+        'opens': 'Registration starts',
+        'close': 'Registration closes',
+        'examDate': 'Exam date',
+        'admitDate': 'Admit card',
+        'resultDate': 'Result',
+      }.entries) {
+        if (i[entry.key] != null)
+          dates.add([entry.value, dateLabel(i[entry.key])]);
+      }
+      if (i['examDate'] == null && i['exam'] != null)
+        dates.add(['Exam', i['exam'].toString()]);
+    }
+    js.context.callMethod('radarShare', [
+      jsonEncode({
+        'name': headline(i),
+        'org': org == 'Jobs' ? 'Authority unconfirmed' : org,
+        'state': i['state'],
+        'stage': status(i),
+        'dates': dates,
+        'url': url,
+        'asOf': data?['checked']?.substring(0, 10),
+      }),
+    ]);
+  }
+
   Widget setup() {
-    final last = student ? 3 : 2;
+    final locationStep = student ? 3 : 2;
+    final last = locationStep + (ready ? 0 : 1);
     final ok = step == 0
         ? role != ''
         : step == 1
         ? level >= 0
-        : step < last || scope != '' && (scope == 'Central' || region != '');
+        : step != locationStep ||
+              scope != '' && (scope == 'Central' || region != '');
     return Center(
       child: SingleChildScrollView(
         key: ValueKey(step),
@@ -1199,7 +1569,8 @@ class _Board extends State<Board> {
                         interests = p.length > 4
                             ? Set<String>.from(p[4])
                             : <String>{};
-                        page = 0;
+                        editing = false;
+                        page = 4;
                       }),
                       icon: const Icon(Icons.close),
                     ),
@@ -1238,6 +1609,7 @@ class _Board extends State<Board> {
                   'Your highest qualification',
                   if (student) 'What do you want to study?',
                   'Where are you looking?',
+                  if (!ready) 'Make it yours',
                 ][step],
               ),
               const SizedBox(height: 7),
@@ -1248,6 +1620,7 @@ class _Board extends State<Board> {
                   if (student)
                     'Choose one or more fields, or keep all fields selected.',
                   'Choose central exams, state exams or both.',
+                  if (!ready) 'Choose an avatar, a name and your home state. You can edit these later.',
                 ][step],
               ),
               const SizedBox(height: 24),
@@ -1293,7 +1666,7 @@ class _Board extends State<Board> {
                       ),
                   ],
                 ),
-              if (step == last) ...[
+              if (step == locationStep) ...[
                 for (final s in ['Central', 'State', 'Both'])
                   choice(
                     s,
@@ -1320,13 +1693,21 @@ class _Board extends State<Board> {
                           child: Text(s, overflow: TextOverflow.ellipsis),
                         ),
                     ],
-                    onChanged: (v) => setState(() => region = v!),
+                    onChanged: (v) => setState(() {
+                      region = v!;
+                      if (!ready && v != "All states") location = v;
+                    }),
                   ),
                 const SizedBox(height: 12),
                 const Text(
                   'Your exams will open with these filters. You can browse other exams anytime.',
                   style: TextStyle(color: Colors.black54),
                 ),
+              ],
+              if (step == last && !ready) ...[
+                identity(),
+                const SizedBox(height: 16),
+                alertPanel(),
               ],
               const SizedBox(height: 20),
               Row(
@@ -1368,7 +1749,7 @@ class _Board extends State<Board> {
 
   @override
   Widget build(BuildContext context) {
-    if (!ready || page == 4) return Scaffold(body: SafeArea(child: setup()));
+    if (!ready || editing) return Scaffold(body: SafeArea(child: setup()));
     final all = cards.where((i) => !expired(i)).toList();
     final candidates = page == 3
         ? <RowData>[]
@@ -1558,345 +1939,366 @@ class _Board extends State<Board> {
             icon: Icon(Icons.account_balance_outlined),
             label: 'Boards',
           ),
-          NavigationDestination(icon: Icon(Icons.tune), label: 'Profile'),
+          NavigationDestination(icon: portrait(15), label: 'Profile'),
         ],
       ),
-      body: SafeArea(
-        child: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 1000),
-            child: ListView(
-              key: ValueKey(page),
-              padding: const EdgeInsets.all(18),
-              children: [
-                Row(
-                  children: [
-                    brand(),
-                    const Spacer(),
-                    IconButton(
-                      tooltip: 'Refresh feed',
-                      onPressed: () {
-                        load();
-                        loadBoards();
-                      },
-                      icon: const Icon(Icons.refresh),
-                    ),
-                  ],
-                ),
-                if (page == 0) ...[const SizedBox(height: 14), form],
-                if (busy) const LinearProgressIndicator(),
-                const SizedBox(height: 22),
-                heading(
-                  page == 3
-                      ? 'Boards & portals'
-                      : page == 1
-                      ? 'Explore exams'
-                      : page == 2
-                      ? 'Saved exams'
-                      : q.isEmpty
-                      ? 'Curated for you'
-                      : 'Search results',
-                ),
-                if (page == 3) ...[
-                  const SizedBox(height: 8),
-                  Text(
-                    '${directory.length} portals across India • Directory links do not indicate open applications.',
-                  ),
-                  const SizedBox(height: 14),
-                  TextFormField(
-                    initialValue: term,
-                    key: const ValueKey('boardSearch'),
-                    decoration: const InputDecoration(
-                      prefixIcon: Icon(Icons.search),
-                      hintText: 'Find a board or exam',
-                      filled: true,
-                      fillColor: Colors.white,
-                      border: OutlineInputBorder(),
-                    ),
-                    onChanged: (v) =>
-                        setState(() => term = v.trim().toLowerCase()),
-                  ),
-                  const SizedBox(height: 10),
-                  Row(
+      body: page == 4
+          ? profileView()
+          : SafeArea(
+              child: Center(
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 1000),
+                  child: ListView(
+                    key: ValueKey(page),
+                    padding: const EdgeInsets.all(18),
                     children: [
-                      Expanded(
-                        child: selectFilter(filterState, [
-                          'All regions',
-                          'Central',
-                          ...regions.skip(1),
-                        ], (v) => filterState = v),
-                      ),
-                      const SizedBox(width: 8),
-                      Expanded(
-                        child: selectFilter(kind, [
-                          'All types',
-                          'Public service',
-                          'Judiciary',
-                          'State PSU',
-                          'Central PSU',
-                          'Recruitment',
-                          'Entrance',
-                          'Railways',
-                          'School',
-                          'Professional',
-                        ], (v) => kind = v),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 12),
-                  Text(
-                    directoryError
-                        ? 'Directory unavailable. Tap refresh.'
-                        : '${boards.length} matching portals',
-                  ),
-                ],
-                if (page == 0 || page == 1) ...[
-                  const SizedBox(height: 8),
-                  Row(
-                    children: [
-                      Expanded(
-                        child: Text(
-                          '$track  ·  $preferenceSummary',
-                          style: const TextStyle(
-                            color: accent,
-                            fontSize: 14,
-                            height: 1.45,
-                            fontWeight: FontWeight.w600,
+                      Row(
+                        children: [
+                          brand(),
+                          const Spacer(),
+                          IconButton(
+                            tooltip: 'Refresh feed',
+                            onPressed: () {
+                              load();
+                              loadBoards();
+                            },
+                            icon: const Icon(Icons.refresh),
                           ),
+                        ],
+                      ),
+                      if (page == 0) ...[const SizedBox(height: 14), form],
+                      if (busy) const LinearProgressIndicator(),
+                      const SizedBox(height: 22),
+                      heading(
+                        page == 3
+                            ? 'Boards & portals'
+                            : page == 1
+                            ? 'Explore exams'
+                            : page == 2
+                            ? 'Saved exams'
+                            : q.isEmpty
+                            ? 'Curated for you'
+                            : 'Search results',
+                      ),
+                      if (page == 3) ...[
+                        const SizedBox(height: 8),
+                        Text(
+                          '${directory.length} portals across India • Directory links do not indicate open applications.',
                         ),
-                      ),
-                      TextButton(
-                        onPressed: editProfile,
-                        child: const Text('Edit'),
-                      ),
-                    ],
-                  ),
-                  if (page == 0 && student)
-                    const Text(
-                      'Save an exam to follow updates. LIVE means registration is open.',
-                      style: TextStyle(fontSize: 12, color: Colors.black54),
-                    ),
-                ],
-                if (page == 1) ...[
-                  Wrap(
-                    spacing: 6,
-                    children: [
-                      for (final s in [
-                        'For you',
-                        'All',
-                        'Live',
-                        'Notices',
-                        if (student) 'Guides' else ...sectors,
-                      ])
-                        ChoiceChip(
-                          showCheckmark: false,
-                          selected: mode == s,
-                          label: Text(s),
-                          selectedColor: mint,
-                          onSelected: (_) => setState(() {
-                            mode = s;
-                            if (s == 'Central PSU') area = 'Central';
-                            if (sectors.contains(s) &&
-                                s != 'Central PSU' &&
-                                area == 'Central')
-                              area = region.isNotEmpty && region != 'All states'
-                                  ? region
-                                  : 'All regions';
-                            limit = 24;
-                          }),
+                        const SizedBox(height: 14),
+                        TextFormField(
+                          initialValue: term,
+                          key: const ValueKey('boardSearch'),
+                          decoration: const InputDecoration(
+                            prefixIcon: Icon(Icons.search),
+                            hintText: 'Find a board or exam',
+                            filled: true,
+                            fillColor: Colors.white,
+                            border: OutlineInputBorder(),
+                          ),
+                          onChanged: (v) =>
+                              setState(() => term = v.trim().toLowerCase()),
                         ),
-                    ],
-                  ),
-                  if (mode != 'For you') ...[
-                    if (!student && !sectorMode)
-                      FilterChip(
-                        label: const Text('Include unspecified qualifications'),
-                        selected: unknown,
-                        onSelected: (v) => setState(() {
-                          unknown = v;
-                          limit = 24;
-                        }),
-                      ),
-                    const SizedBox(height: 8),
-                    selectFilter(
-                      area,
-                      ['All regions', 'Central', ...regions.skip(1), 'Other'],
-                      (s) {
-                        area = s;
-                        limit = 24;
-                      },
-                    ),
-                  ],
-                  const SizedBox(height: 14),
-                  Text(
-                    "${results.length} listings  ·  ${results.where(active).length} live",
-                    style: const TextStyle(
-                      color: accent,
-                      fontWeight: FontWeight.w600,
-                      fontSize: 13,
-                    ),
-                  ),
-                ],
-                if (message != '' || stale && !busy)
-                  Text(
-                    "$message ${stale && !busy ? 'Refresh needed. Open dates hidden.' : ''}",
-                    style: const TextStyle(color: Colors.deepOrange),
-                  ),
-                const SizedBox(height: 14),
-                if (results.isEmpty &&
-                    pending.isEmpty &&
-                    boards.isEmpty &&
-                    !busy)
-                  Padding(
-                    padding: const EdgeInsets.symmetric(vertical: 44),
-                    child: Column(
-                      children: [
-                        const Icon(
-                          Icons.inbox_outlined,
-                          size: 42,
-                          color: accent,
+                        const SizedBox(height: 10),
+                        Row(
+                          children: [
+                            Expanded(
+                              child: selectFilter(filterState, [
+                                'All regions',
+                                'Central',
+                                ...regions.skip(1),
+                              ], (v) => filterState = v),
+                            ),
+                            const SizedBox(width: 8),
+                            Expanded(
+                              child: selectFilter(kind, [
+                                'All types',
+                                'Public service',
+                                'Judiciary',
+                                'State PSU',
+                                'Central PSU',
+                                'Recruitment',
+                                'Entrance',
+                                'Railways',
+                                'School',
+                                'Professional',
+                              ], (v) => kind = v),
+                            ),
+                          ],
                         ),
                         const SizedBox(height: 12),
                         Text(
-                          page == 2
-                              ? 'Save an exam to follow its notices and date changes here.'
-                              : page == 0 && q.isEmpty
-                              ? 'No matching exams right now. Edit your preferences to change what you see.'
-                              : page == 0 || page == 3
-                              ? 'No matches found.'
-                              : 'No matching exams yet. Try another region or check for updates later.',
-                          textAlign: TextAlign.center,
+                          directoryError
+                              ? 'Directory unavailable. Tap refresh.'
+                              : '${boards.length} matching portals',
                         ),
-                        if (page == 0)
-                          TextButton(
-                            onPressed: editProfile,
-                            child: const Text('Edit preferences'),
-                          ),
-                        if (page == 1)
-                          TextButton(
-                            onPressed: () => setState(() {
-                              mode = 'All';
-                              area = scope == 'State' && region != 'All states'
-                                  ? region
-                                  : scope == 'Central'
-                                  ? 'Central'
-                                  : 'All regions';
-                              limit = 24;
-                            }),
-                            child: const Text('Browse all regions'),
+                      ],
+                      if (page == 0 || page == 1) ...[
+                        const SizedBox(height: 8),
+                        Row(
+                          children: [
+                            Expanded(
+                              child: Text(
+                                '$track  ·  $preferenceSummary',
+                                style: const TextStyle(
+                                  color: accent,
+                                  fontSize: 14,
+                                  height: 1.45,
+                                  fontWeight: FontWeight.w600,
+                                ),
+                              ),
+                            ),
+                            TextButton(
+                              onPressed: editProfile,
+                              child: const Text('Edit'),
+                            ),
+                          ],
+                        ),
+                        if (page == 0 && student)
+                          const Text(
+                            'Save an exam to follow updates. LIVE means registration is open.',
+                            style: TextStyle(
+                              fontSize: 12,
+                              color: Colors.black54,
+                            ),
                           ),
                       ],
-                    ),
-                  ),
-                for (final group in [track])
-                  if (visible.any((i) => examTrack(i) == group)) ...[
-                    if (page == 2)
-                      Padding(
-                        padding: const EdgeInsets.symmetric(vertical: 10),
-                        child: heading(group),
-                      ),
-                    LayoutBuilder(
-                      builder: (c, b) {
-                        final count = b.maxWidth > 850
-                            ? 3
-                            : b.maxWidth > 590
-                            ? 2
-                            : 1;
-                        return Wrap(
-                          spacing: 14,
-                          runSpacing: 14,
+                      if (page == 1) ...[
+                        Wrap(
+                          spacing: 6,
                           children: [
-                            for (final i in visible.where(
-                              (r) => examTrack(r) == group,
-                            ))
-                              SizedBox(
-                                width: (b.maxWidth - 14 * (count - 1)) / count,
-                                child: tile(i),
+                            for (final s in [
+                              'For you',
+                              'All',
+                              'Live',
+                              'Notices',
+                              if (student) 'Guides' else ...sectors,
+                            ])
+                              ChoiceChip(
+                                showCheckmark: false,
+                                selected: mode == s,
+                                label: Text(s),
+                                selectedColor: mint,
+                                onSelected: (_) => setState(() {
+                                  mode = s;
+                                  if (s == 'Central PSU') area = 'Central';
+                                  if (sectors.contains(s) &&
+                                      s != 'Central PSU' &&
+                                      area == 'Central')
+                                    area =
+                                        region.isNotEmpty &&
+                                            region != 'All states'
+                                        ? region
+                                        : 'All regions';
+                                  limit = 24;
+                                }),
                               ),
                           ],
-                        );
-                      },
-                    ),
-                  ],
-                const SizedBox(height: 18),
-                if (results.length > limit)
-                  OutlinedButton(
-                    onPressed: () => setState(() => limit += 24),
-                    child: Text(
-                      'Show more • ${results.length - limit} remaining',
-                    ),
-                  ),
-                if (pending.isNotEmpty) ...[
-                  const Padding(
-                    padding: EdgeInsets.symmetric(vertical: 12),
-                    child: Text(
-                      'Check eligibility · Qualification unconfirmed',
-                      style: TextStyle(fontWeight: FontWeight.bold),
-                    ),
-                  ),
-                  for (final item in pending.take(limit))
-                    Padding(
-                      padding: const EdgeInsets.only(bottom: 10),
-                      child: tile(item),
-                    ),
-                  if (pending.length > limit)
-                    TextButton(
-                      onPressed: () => setState(() => limit += 24),
-                      child: const Text('More notices'),
-                    ),
-                ],
-                if (boards.isNotEmpty) ...[
-                  if (page != 3)
-                    const Padding(
-                      padding: EdgeInsets.symmetric(vertical: 15),
-                      child: Text(
-                        'Official portals · Check for openings',
-                        style: TextStyle(
-                          fontWeight: FontWeight.bold,
-                          fontSize: 19,
                         ),
-                      ),
-                    ),
-                  LayoutBuilder(
-                    builder: (c, b) {
-                      final n = b.maxWidth > 850
-                          ? 3
-                          : b.maxWidth > 590
-                          ? 2
-                          : 1;
-                      return Wrap(
-                        spacing: 14,
-                        runSpacing: 14,
-                        children: [
-                          for (final board in boards)
-                            SizedBox(
-                              width: (b.maxWidth - 14 * (n - 1)) / n,
-                              child: boardTile(board),
+                        if (mode != 'For you') ...[
+                          if (!student && !sectorMode)
+                            FilterChip(
+                              label: const Text(
+                                'Include unspecified qualifications',
+                              ),
+                              selected: unknown,
+                              onSelected: (v) => setState(() {
+                                unknown = v;
+                                limit = 24;
+                              }),
                             ),
+                          const SizedBox(height: 8),
+                          selectFilter(
+                            area,
+                            [
+                              'All regions',
+                              'Central',
+                              ...regions.skip(1),
+                              'Other',
+                            ],
+                            (s) {
+                              area = s;
+                              limit = 24;
+                            },
+                          ),
                         ],
-                      );
-                    },
+                        const SizedBox(height: 14),
+                        Text(
+                          "${results.length} listings  ·  ${results.where(active).length} live",
+                          style: const TextStyle(
+                            color: accent,
+                            fontWeight: FontWeight.w600,
+                            fontSize: 13,
+                          ),
+                        ),
+                      ],
+                      if (message != '' || stale && !busy)
+                        Text(
+                          "$message ${stale && !busy ? 'Refresh needed. Open dates hidden.' : ''}",
+                          style: const TextStyle(color: Colors.deepOrange),
+                        ),
+                      const SizedBox(height: 14),
+                      if (results.isEmpty &&
+                          pending.isEmpty &&
+                          boards.isEmpty &&
+                          !busy)
+                        Padding(
+                          padding: const EdgeInsets.symmetric(vertical: 44),
+                          child: Column(
+                            children: [
+                              const Icon(
+                                Icons.inbox_outlined,
+                                size: 42,
+                                color: accent,
+                              ),
+                              const SizedBox(height: 12),
+                              Text(
+                                page == 2
+                                    ? 'Save an exam to follow its notices and date changes here.'
+                                    : page == 0 && q.isEmpty
+                                    ? 'No matching exams right now. Edit your preferences to change what you see.'
+                                    : page == 0 || page == 3
+                                    ? 'No matches found.'
+                                    : 'No matching exams yet. Try another region or check for updates later.',
+                                textAlign: TextAlign.center,
+                              ),
+                              if (page == 0)
+                                TextButton(
+                                  onPressed: editProfile,
+                                  child: const Text('Edit preferences'),
+                                ),
+                              if (page == 1)
+                                TextButton(
+                                  onPressed: () => setState(() {
+                                    mode = 'All';
+                                    area =
+                                        scope == 'State' &&
+                                            region != 'All states'
+                                        ? region
+                                        : scope == 'Central'
+                                        ? 'Central'
+                                        : 'All regions';
+                                    limit = 24;
+                                  }),
+                                  child: const Text('Browse all regions'),
+                                ),
+                            ],
+                          ),
+                        ),
+                      for (final group in [track])
+                        if (visible.any((i) => examTrack(i) == group)) ...[
+                          if (page == 2)
+                            Padding(
+                              padding: const EdgeInsets.symmetric(vertical: 10),
+                              child: heading(group),
+                            ),
+                          LayoutBuilder(
+                            builder: (c, b) {
+                              final count = b.maxWidth > 850
+                                  ? 3
+                                  : b.maxWidth > 590
+                                  ? 2
+                                  : 1;
+                              return Wrap(
+                                spacing: 14,
+                                runSpacing: 14,
+                                children: [
+                                  for (final i in visible.where(
+                                    (r) => examTrack(r) == group,
+                                  ))
+                                    SizedBox(
+                                      width:
+                                          (b.maxWidth - 14 * (count - 1)) /
+                                          count,
+                                      child: tile(i),
+                                    ),
+                                ],
+                              );
+                            },
+                          ),
+                        ],
+                      const SizedBox(height: 18),
+                      if (results.length > limit)
+                        OutlinedButton(
+                          onPressed: () => setState(() => limit += 24),
+                          child: Text(
+                            'Show more • ${results.length - limit} remaining',
+                          ),
+                        ),
+                      if (pending.isNotEmpty) ...[
+                        const Padding(
+                          padding: EdgeInsets.symmetric(vertical: 12),
+                          child: Text(
+                            'Check eligibility · Qualification unconfirmed',
+                            style: TextStyle(fontWeight: FontWeight.bold),
+                          ),
+                        ),
+                        for (final item in pending.take(limit))
+                          Padding(
+                            padding: const EdgeInsets.only(bottom: 10),
+                            child: tile(item),
+                          ),
+                        if (pending.length > limit)
+                          TextButton(
+                            onPressed: () => setState(() => limit += 24),
+                            child: const Text('More notices'),
+                          ),
+                      ],
+                      if (boards.isNotEmpty) ...[
+                        if (page != 3)
+                          const Padding(
+                            padding: EdgeInsets.symmetric(vertical: 15),
+                            child: Text(
+                              'Official portals · Check for openings',
+                              style: TextStyle(
+                                fontWeight: FontWeight.bold,
+                                fontSize: 19,
+                              ),
+                            ),
+                          ),
+                        LayoutBuilder(
+                          builder: (c, b) {
+                            final n = b.maxWidth > 850
+                                ? 3
+                                : b.maxWidth > 590
+                                ? 2
+                                : 1;
+                            return Wrap(
+                              spacing: 14,
+                              runSpacing: 14,
+                              children: [
+                                for (final board in boards)
+                                  SizedBox(
+                                    width: (b.maxWidth - 14 * (n - 1)) / n,
+                                    child: boardTile(board),
+                                  ),
+                              ],
+                            );
+                          },
+                        ),
+                      ],
+                      if (page == 3)
+                        TextButton(
+                          onPressed: () => html.window.open(
+                            'logo-credits.html',
+                            '_blank',
+                            'noopener',
+                          ),
+                          child: const Text('Wikimedia logo credits'),
+                        ),
+                      if (page != 3 && data != null)
+                        Text(
+                          "Last check ${data!['checked'].substring(0, 16).replaceAll('T', ' ')} IST   •   Independent pilot",
+                          style: const TextStyle(
+                            color: Colors.black54,
+                            fontSize: 12,
+                          ),
+                        ),
+                    ],
                   ),
-                ],
-                if (page == 3)
-                  TextButton(
-                    onPressed: () => html.window.open(
-                      'logo-credits.html',
-                      '_blank',
-                      'noopener',
-                    ),
-                    child: const Text('Wikimedia logo credits'),
-                  ),
-                if (page != 3 && data != null)
-                  Text(
-                    "Last check ${data!['checked'].substring(0, 16).replaceAll('T', ' ')} IST   •   Independent pilot",
-                    style: const TextStyle(color: Colors.black54, fontSize: 12),
-                  ),
-              ],
+                ),
+              ),
             ),
-          ),
-        ),
-      ),
     );
   }
 }
