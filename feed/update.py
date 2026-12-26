@@ -112,6 +112,8 @@ def main():
     enrich_links(result,old)
     from recruitment import extend
     extend(result,old)
+    from rounds import enrich_rounds
+    enrich_rounds(result)
     append_entrances(result)
     enrich_guides(result,old)
     print(len(result['items']),result['health'],issues)

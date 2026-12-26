@@ -2371,5 +2371,173 @@
     "url": "https://www.ecil.co.in/jobs.html",
     "kind": "Central PSU",
     "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "Mazagon Dock Shipbuilders MDL",
+    "state": "Central",
+    "url": "https://mazagondock.in/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment Mazagon Dock Shipbuilders MDL"
+  },
+  {
+    "name": "Nuclear Power Corporation NPCIL",
+    "state": "Central",
+    "url": "https://www.npcilcareers.co.in/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment Nuclear Power Corporation NPCIL"
+  },
+  {
+    "name": "National Seeds Corporation NSC",
+    "state": "Central",
+    "url": "https://www.indiaseeds.com/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment National Seeds Corporation NSC"
+  },
+  {
+    "name": "Madras Fertilizers MFL",
+    "state": "Central",
+    "url": "https://madrasfertilizers.org/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment Madras Fertilizers MFL"
+  },
+  {
+    "name": "Mishra Dhatu Nigam MIDHANI",
+    "state": "Central",
+    "url": "https://midhani-india.in/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment Mishra Dhatu Nigam MIDHANI"
+  },
+  {
+    "name": "Bharat Dynamics BDL",
+    "state": "Central",
+    "url": "https://bdl-india.in/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment Bharat Dynamics BDL"
+  },
+  {
+    "name": "RailTel",
+    "state": "Central",
+    "url": "https://www.railtel.in/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment RailTel"
+  },
+  {
+    "name": "NMDC",
+    "state": "Central",
+    "url": "https://www.nmdc.co.in/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment NMDC"
+  },
+  {
+    "name": "Engineers India EIL",
+    "state": "Central",
+    "url": "https://engineersindia.com/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment Engineers India EIL"
+  },
+  {
+    "name": "Cochin Shipyard CSL",
+    "state": "Central",
+    "url": "https://cochinshipyard.in/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment Cochin Shipyard CSL"
+  },
+  {
+    "name": "Garden Reach Shipbuilders GRSE",
+    "state": "Central",
+    "url": "https://www.grse.in/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment Garden Reach Shipbuilders GRSE"
+  },
+  {
+    "name": "IRCON",
+    "state": "Central",
+    "url": "https://www.ircon.org/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment IRCON"
+  },
+  {
+    "name": "DFCCIL",
+    "state": "Central",
+    "url": "https://dfccil.com/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment DFCCIL"
+  },
+  {
+    "name": "SJVN",
+    "state": "Central",
+    "url": "https://sjvn.nic.in/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment SJVN"
+  },
+  {
+    "name": "THDC India",
+    "state": "Central",
+    "url": "https://www.thdc.co.in/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment THDC India"
+  },
+  {
+    "name": "India Post Payments Bank IPPB",
+    "state": "Central",
+    "url": "https://www.ippbonline.com/",
+    "kind": "Central PSU",
+    "tags": "Public sector recruitment India Post Payments Bank IPPB"
+  },
+  {
+    "name": "Bihar Education Infrastructure BSEIDC",
+    "state": "Bihar",
+    "url": "https://bseidc.bihar.gov.in/",
+    "kind": "State PSU",
+    "tags": "Public sector recruitment Bihar Education Infrastructure BSEIDC"
+  },
+  {
+    "name": "UPSRTC",
+    "state": "Uttar Pradesh",
+    "url": "https://upsrtc.up.gov.in/",
+    "kind": "State PSU",
+    "tags": "Public sector recruitment UPSRTC"
+  },
+  {
+    "name": "MGVCL",
+    "state": "Gujarat",
+    "url": "https://www.mgvcl.com/",
+    "kind": "State PSU",
+    "tags": "Public sector recruitment MGVCL"
+  },
+  {
+    "name": "UGVCL",
+    "state": "Gujarat",
+    "url": "https://www.ugvcl.com/",
+    "kind": "State PSU",
+    "tags": "Public sector recruitment UGVCL"
+  },
+  {
+    "name": "DGVCL",
+    "state": "Gujarat",
+    "url": "https://www.dgvcl.com/",
+    "kind": "State PSU",
+    "tags": "Public sector recruitment DGVCL"
+  },
+  {
+    "name": "PGVCL",
+    "state": "Gujarat",
+    "url": "https://www.pgvcl.com/",
+    "kind": "State PSU",
+    "tags": "Public sector recruitment PGVCL"
+  },
+  {
+    "name": "Kerala State Road Transport Corporation",
+    "state": "Kerala",
+    "url": "https://www.keralartc.com/",
+    "kind": "State PSU",
+    "tags": "Public sector recruitment Kerala State Road Transport Corporation"
+  },
+  {
+    "name": "Tamil Nadu Newsprint TNPL",
+    "state": "Tamil Nadu",
+    "url": "https://www.tnpl.com/",
+    "kind": "State PSU",
+    "tags": "Public sector recruitment Tamil Nadu Newsprint TNPL"
   }
 ]
