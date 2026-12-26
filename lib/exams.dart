@@ -207,6 +207,13 @@ bool eligibleAudience(
   if (level < 4 && has(r'\b(Ph[. ]?D|doctoral|engineering postgraduates)\b'))
     return false;
   var min = i['level'] as int? ?? 0;
+  if (level == 5 &&
+      (studying || min == 4 || has(r'\b(post[ -]?graduate|masters?|PG)\b'))) {
+    return min == 5 &&
+        (!studying ||
+            interests.isEmpty ||
+            fieldsFor(i).any(interests.contains));
+  }
   if (!studying) return min > 0 ? level >= min : unknown;
   final fields = fieldsFor(i);
   if (fields.isEmpty ||
@@ -225,7 +232,7 @@ bool eligibleAudience(
       min = 2;
   }
   // Higher qualifications do not imply interest in a lower admission tier.
-  return min > 0 && (level >= 3 ? min >= 3 && min <= level : min == level);
+  return min > 0 && min == level;
 }
 
 bool selectedRegion(Exam i, String scope, String region) {

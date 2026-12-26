@@ -158,6 +158,7 @@ class _Board extends State<Board> {
     final name = r['name'].toString();
     if (site == 'Railway RRB' || name.startsWith('Railway RRB •'))
       return 'indianrailways.gov.in';
+    if (site == 'CBSE') return 'www.cbse.gov.in';
     if (site == 'SSC' || name.startsWith('SSC •')) return 'ssc.gov.in';
     if (site == 'SSC' ||
         site.toString().startsWith('Staff Selection Commission'))
@@ -240,6 +241,34 @@ class _Board extends State<Board> {
           errorBuilder: (_, __, ___) => fallback,
         );
       }
+    }
+    final label =
+        (r['employer'] ??
+                (publisher(r) ? r['name'] : r['site']) ??
+                r['name'] ??
+                '')
+            .toString();
+    final words = label
+        .split(RegExp(r'[^A-Za-z0-9]+'))
+        .where((w) => w.isNotEmpty)
+        .toList();
+    if (words.isNotEmpty) {
+      final letters =
+          words.first.length <= 5 && words.first == words.first.toUpperCase()
+          ? words.first
+          : words.take(3).map((w) => w[0]).join().toUpperCase();
+      return CircleAvatar(
+        radius: 15,
+        backgroundColor: mint,
+        child: Text(
+          letters,
+          style: TextStyle(
+            fontSize: letters.length > 3 ? 8 : 11,
+            fontWeight: FontWeight.bold,
+            color: accent,
+          ),
+        ),
+      );
     }
     return fallback;
   }
@@ -480,6 +509,7 @@ class _Board extends State<Board> {
   Set<String> get authorityHosts =>
       directory.map((b) => Uri.parse(b['url']).host).toSet();
   String caption(RowData i) {
+    if (i['employer'] != null) return i['employer'];
     if (!publisher(i)) return i['site'];
     final parts = i['name'].toString().split(' • ');
     if (parts.length > 1) return parts.first;
@@ -743,6 +773,19 @@ class _Board extends State<Board> {
               if (i['status'] == 'Stale' ||
                   (i['status'] ?? '').toString().startsWith('Cached'))
                 const Text('Saved copy. Check for changes.'),
+              if (i['rounds'] != null) roundList(i),
+              if (i['employer'] != null)
+                Text(
+                  i['employer'],
+                  style: const TextStyle(fontWeight: FontWeight.bold),
+                ),
+              if (i['reportedPosts'] != null)
+                Text("Reported openings · ${i['reportedPosts']} (unverified)"),
+              if (i['sector']?.toString().endsWith('PSU') == true &&
+                  i['detail'] == null)
+                Text(
+                  "Qualification · ${(i['level'] ?? 0) > 0 ? levels[i['level']] : 'Confirm in the official advertisement'}",
+                ),
               if (i['reportedClose'] != null)
                 Text("Unconfirmed deadline · ${dateLabel(i['reportedClose'])}"),
               if (i['opens'] != null)
@@ -760,33 +803,34 @@ class _Board extends State<Board> {
                     child: Text(i[field], style: const TextStyle(height: 1.4)),
                   ),
               const Divider(height: 30),
-              for (int k = 0; k < 4; k++)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: 8),
-                  child: Row(
-                    children: [
-                      Icon(
-                        values[k] == null
-                            ? Icons.radio_button_unchecked
-                            : Icons.check_circle,
-                        size: 17,
-                        color: values[k] == null ? Colors.black38 : accent,
-                      ),
-                      const SizedBox(width: 7),
-                      Text(stages[k]),
-                      const SizedBox(width: 8),
-                      Expanded(
-                        child: Text(
+              if (i['rounds'] == null)
+                for (int k = 0; k < 4; k++)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 8),
+                    child: Row(
+                      children: [
+                        Icon(
                           values[k] == null
-                              ? 'Unconfirmed'
-                              : dateLabel(values[k]),
-                          textAlign: TextAlign.end,
-                          style: const TextStyle(fontSize: 13),
+                              ? Icons.radio_button_unchecked
+                              : Icons.check_circle,
+                          size: 17,
+                          color: values[k] == null ? Colors.black38 : accent,
                         ),
-                      ),
-                    ],
+                        const SizedBox(width: 7),
+                        Text(stages[k]),
+                        const SizedBox(width: 8),
+                        Expanded(
+                          child: Text(
+                            values[k] == null
+                                ? 'Unconfirmed'
+                                : dateLabel(values[k]),
+                            textAlign: TextAlign.end,
+                            style: const TextStyle(fontSize: 13),
+                          ),
+                        ),
+                      ],
+                    ),
                   ),
-                ),
               const Divider(height: 28),
               if (portal != null)
                 TextButton.icon(
@@ -900,6 +944,8 @@ class _Board extends State<Board> {
     final grouped = i['sourceType'] == 'guide' || count > 1;
     final label = live
         ? 'LIVE'
+        : i['rounds'] != null
+        ? 'Stages'
         : i['resultDate'] != null
         ? 'Result declared'
         : i['examDate'] != null
@@ -1036,7 +1082,7 @@ class _Board extends State<Board> {
                 ],
               ),
               const SizedBox(height: 18),
-              timeline(i),
+              if (i['rounds'] != null) roundList(i) else timeline(i),
               const SizedBox(height: 8),
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -1147,15 +1193,15 @@ class _Board extends State<Board> {
         );
   }
 
-  Widget brand() => const Row(
+  Widget brand() => Row(
     mainAxisSize: MainAxisSize.min,
     children: [
-      CircleAvatar(
-        backgroundColor: ink,
-        child: Icon(Icons.radar, color: Color(0xffc7f890)),
+      ClipRRect(
+        borderRadius: BorderRadius.circular(12),
+        child: Image.network('app-icon.png', width: 42, height: 42),
       ),
-      SizedBox(width: 10),
-      Text(
+      const SizedBox(width: 10),
+      const Text(
         'ExamRadar',
         style: TextStyle(
           color: ink,
@@ -1207,39 +1253,60 @@ class _Board extends State<Board> {
   bool editing = false, alerts = false, pushBusy = false;
   String displayName = '', location = '', pushMessage = '';
   int avatar = 0;
-  static const avatars = [
-    Icons.rocket_launch_rounded,
-    Icons.pets_rounded,
-    Icons.school_rounded,
-    Icons.auto_awesome_rounded,
-    Icons.psychology_rounded,
-    Icons.eco_rounded,
-  ];
-  static const colors = [
-    0xff0c6559,
-    0xffae5439,
-    0xff4754a2,
-    0xff845597,
-    0xff156787,
-    0xff547132,
-  ];
   static const labels = [
-    'Rocket',
-    'Paw',
-    'Scholar',
-    'Stars',
-    'Thinker',
-    'Leaf',
+    'Glasses',
+    'Side part',
+    'Curls',
+    'Turban',
+    'Top knot',
+    'Beard',
   ];
   Widget portrait(double radius, [int? index]) {
     final k = index ?? avatar;
+    final raw = marks['face$k'];
     return CircleAvatar(
       radius: radius,
-      backgroundColor: Color(colors[k]),
-      child: Icon(avatars[k], color: Colors.white, size: radius * 1.05),
+      backgroundColor: mint,
+      backgroundImage: raw == null ? null : MemoryImage(base64Decode(raw)),
+      child: raw == null ? const Icon(Icons.person_outline) : null,
     );
   }
 
+  Widget roundList(RowData i) => Container(
+    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+    decoration: BoxDecoration(
+      color: const Color(0xffeff7f4),
+      borderRadius: BorderRadius.circular(14),
+    ),
+    child: Column(
+      children: [
+        for (final item in i['rounds'])
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 4),
+            child: Row(
+              children: [
+                const Icon(Icons.event_outlined, size: 16, color: accent),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    item[0],
+                    style: const TextStyle(
+                      color: ink,
+                      fontWeight: FontWeight.w700,
+                      fontSize: 13,
+                    ),
+                  ),
+                ),
+                Text(
+                  item[1],
+                  style: const TextStyle(color: accent, fontSize: 13),
+                ),
+              ],
+            ),
+          ),
+      ],
+    ),
+  );
   void storeIdentity() {
     final cache = html.window.localStorage;
     cache['displayName'] = displayName.trim();
@@ -1256,7 +1323,7 @@ class _Board extends State<Board> {
         spacing: 6,
         runSpacing: 6,
         children: [
-          for (int k = 0; k < avatars.length; k++)
+          for (int k = 0; k < labels.length; k++)
             Semantics(
               button: true,
               selected: avatar == k,
@@ -1508,7 +1575,9 @@ class _Board extends State<Board> {
         }
       }
     }
-    final dates = <List<String>>[];
+    final dates = <List<String>>[
+      for (final r in i['rounds'] ?? []) List<String>.from(r),
+    ];
     if (!publisher(i) && !['Stale', 'Review required'].contains(i['status'])) {
       for (final entry in const {
         'opens': 'Registration starts',
@@ -1790,6 +1859,8 @@ class _Board extends State<Board> {
               i['title'],
               caption(i),
               i['sector'],
+              if (i['rounds'] != null) i['rounds'].toString(),
+              if (i['name'] == 'SSC CHSL 2026') 'ghsl chsl tier 2 tier 1',
               if (i['state'] == 'Gujarat') 'Gujrat',
               i['name'],
               i['state'],
@@ -1814,6 +1885,8 @@ class _Board extends State<Board> {
     }).toList();
     int rank(RowData i) => active(i)
         ? 0
+        : i['rounds'] != null
+        ? 1
         : i['stage'] == 'Applications'
         ? 1
         : i['sourceType'] == 'guide'

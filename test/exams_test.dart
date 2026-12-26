@@ -72,6 +72,8 @@ void main() {
   check(!eligibleAudience(ug, 'Job seeker', 2, {}));
   check(!eligibleAudience(job, 'Student', 3, {}));
   check(eligibleAudience(pg, 'Student', 3, {'Medicine'}));
+  check(!eligibleAudience(pg, 'Student', 5, {}));
+  check(!eligibleAudience({...job,'level':4},'Job seeker',5,{}));
   check(!eligibleAudience(ug, 'Student', 3, {}));
   check(!selectedRegion(job, 'Central', 'Bihar'));
   check(selectedRegion(job, 'Both', 'Bihar'));
