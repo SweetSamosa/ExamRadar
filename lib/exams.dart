@@ -2,6 +2,8 @@ typedef Exam = Map<String, dynamic>;
 
 const tracks = ['Jobs', 'College entrance', 'Other'];
 String examTrack(Exam i) {
+  if (i['sourceType'] == 'guide' && i['category'] == 'Entrance')
+    return 'College entrance';
   final text = "${i['name']} ${i['title']}";
   bool has(String p) => RegExp(p, caseSensitive: false).hasMatch(text);
   if (has(

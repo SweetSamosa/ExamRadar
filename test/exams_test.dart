@@ -75,5 +75,20 @@ void main() {
   check(!eligibleAudience(ug, 'Student', 3, {}));
   check(!selectedRegion(job, 'Central', 'Bihar'));
   check(selectedRegion(job, 'Both', 'Bihar'));
+  check(
+    eligibleAudience(
+      {
+        'name': 'NCHMCT JEE',
+        'site': 'NTA',
+        'level': 2,
+        'category': 'Entrance',
+        'sourceType': 'guide',
+        'fields': ['Hospitality'],
+      },
+      'Student',
+      2,
+      {'Hospitality'},
+    ),
+  );
   print('Exam checks passed');
 }
