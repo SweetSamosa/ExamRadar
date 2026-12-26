@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T01:05:52+05:30",
+  "checked": "2026-12-27T01:12:46+05:30",
   "items": [
     {
       "title": "Facility to withdraw candidature with partial refund of application fee - JEE (Main) 2027-(Session 1) - reg.",
@@ -1345,24 +1345,6 @@
       "seen": "2026-12-27"
     },
     {
-      "id": "https://www.cbse.gov.in/cbsenew/documents/Detailed_Notification_17122026.pdf",
-      "title": "CBSE recruitment on deputation • 2026",
-      "url": "https://www.cbse.gov.in/cbsenew/documents/Detailed_Notification_17122026.pdf",
-      "site": "CBSE",
-      "state": "Central",
-      "name": "CBSE • Deputation",
-      "stage": "Applications",
-      "level": 3,
-      "category": "Jobs",
-      "status": "One official record • page 1",
-      "opens": "2026-12-18",
-      "close": "2027-02-02",
-      "apply": "https://www.cbse.gov.in/cbsenew/recruitment.html",
-      "detail": "Five posts across four roles. Online submission only. The initial deputation is three years.",
-      "eligibility": "For serving officers meeting the role-specific criteria. Maximum age 56 on the closing date. See pages 6–9 for service, qualification and experience requirements.",
-      "seen": "2026-12-27"
-    },
-    {
       "id": "https://www.cbse.gov.in/cbsenew/documents/DRQ2026_Tier-II_Result_notice_15052026.pdf",
       "title": "Result Notice for DRQ2026 (Tier-II) examination (358 KB) 15/05/2026",
       "url": "https://www.cbse.gov.in/cbsenew/documents/DRQ2026_Tier-II_Result_notice_15052026.pdf",
@@ -1551,6 +1533,19 @@
       "site": "CBSE",
       "state": "Central",
       "name": "CBSE • Press Release : KVS/NVS Recruitment Drive - 2025 (9th Phas",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-27"
+    },
+    {
+      "id": "https://www.cbse.gov.in/cbsenew/documents/Press_Note_8_KVS_NVS_2025_30082026.pdf",
+      "title": "Press Release : KVS/NVS Recruitment Drive - 2025 (8th Phase) (312 KB) 30/08/2026",
+      "url": "https://www.cbse.gov.in/cbsenew/documents/Press_Note_8_KVS_NVS_2025_30082026.pdf",
+      "site": "CBSE",
+      "state": "Central",
+      "name": "CBSE • Press Release : KVS/NVS Recruitment Drive - 2025 (8th Phas",
       "stage": "Notice",
       "level": 0,
       "category": "Jobs",
@@ -5871,7 +5866,7 @@
           "kind": "Official site"
         }
       ],
-      "linkChecked": "2026-12-25"
+      "linkChecked": "2026-12-27"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/upsc-advertisement-no-15-2026.html",
@@ -10379,8 +10374,8 @@
     }
   ],
   "health": {
-    "NTA": "2026-12-27T01:05:52+05:30",
-    "BPSC": "2026-12-27T01:05:52+05:30",
+    "NTA": "2026-12-27T01:12:46+05:30",
+    "BPSC": "2026-12-27T01:12:46+05:30",
     "Sarkari Result": null
   },
   "results": {
@@ -10505,7 +10500,7 @@
     "Tamil Nadu Medical Services Recruitment Board": "Unavailable",
     "Telangana EAPCET": "Unavailable",
     "Andhra Pradesh State Council of Higher Education": "Unavailable",
-    "Andhra Pradesh EAPCET": "No matching notices",
+    "Andhra Pradesh EAPCET": "Unavailable",
     "Andhra Pradesh Police": "Unavailable",
     "Odisha Staff Selection Commission": "Unavailable",
     "Odisha Sub-ordinate Staff Selection Commission": "No matching notices",
@@ -10609,7 +10604,7 @@
     "Ladakh Staff Selection Board": "Unavailable",
     "Gujarat High Court": "Notices found",
     "Gujarat High Court OJAS": "Unavailable",
-    "Rajasthan High Court": "Unavailable",
+    "Rajasthan High Court": "No matching notices",
     "Patna High Court": "Unavailable",
     "Madhya Pradesh High Court": "Unavailable",
     "Bombay High Court": "Unavailable",
