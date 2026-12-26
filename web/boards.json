@@ -1,1836 +1,2375 @@
 [
- {
-  "name": "UPSC",
-  "state": "Central",
-  "url": "https://upsc.gov.in/",
-  "kind": "Recruitment",
-  "tags": "UPSC IAS IPS NDA CDS CSE NDA and NA CDS"
- },
- {
-  "name": "UPSC Online",
-  "state": "Central",
-  "url": "https://upsconline.nic.in/",
-  "kind": "Recruitment",
-  "tags": "UPSC applications"
- },
- {
-  "name": "Staff Selection Commission",
-  "state": "Central",
-  "url": "https://ssc.gov.in/home/notice-board",
-  "kind": "Recruitment",
-  "tags": "SSC CGL; CHSL; MTS; GD; CPO; JE"
- },
- {
-  "name": "National Career Service",
-  "state": "Central",
-  "url": "https://www.ncs.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Employment; job listings"
- },
- {
-  "name": "Employment News",
-  "state": "Central",
-  "url": "https://employmentnews.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Recruitment advertisements"
- },
- {
-  "name": "Indian Railways",
-  "state": "Central",
-  "url": "https://indianrailways.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Railway recruitment"
- },
- {
-  "name": "Railway Recruitment Boards application portal",
-  "state": "Central",
-  "url": "https://www.rrbapply.gov.in/#/auth/landing",
-  "kind": "Recruitment",
-  "tags": "RRB railway NTPC Group D ALP"
- },
- {
-  "name": "Institute of Banking Personnel Selection",
-  "state": "Central",
-  "url": "https://www.ibps.in/",
-  "kind": "Recruitment",
-  "tags": "IBPS PO; Clerk; SO; RRB"
- },
- {
-  "name": "State Bank of India Careers",
-  "state": "Central",
-  "url": "https://sbi.co.in/web/careers",
-  "kind": "Recruitment",
-  "tags": "SBI PO; Clerk; specialist officers"
- },
- {
-  "name": "Reserve Bank of India",
-  "state": "Central",
-  "url": "https://www.rbi.org.in/",
-  "kind": "Recruitment",
-  "tags": "RBI Grade B; Assistant; recruitment"
- },
- {
-  "name": "RBI Opportunities",
-  "state": "Central",
-  "url": "https://opportunities.rbi.org.in/",
-  "kind": "Recruitment",
-  "tags": "RBI vacancies"
- },
- {
-  "name": "NABARD",
-  "state": "Central",
-  "url": "https://www.nabard.org/",
-  "kind": "Recruitment",
-  "tags": "NABARD Grade A; B; development banking"
- },
- {
-  "name": "SEBI",
-  "state": "Central",
-  "url": "https://www.sebi.gov.in/",
-  "kind": "Recruitment",
-  "tags": "SEBI Grade A; recruitment"
- },
- {
-  "name": "LIC Careers",
-  "state": "Central",
-  "url": "https://licindia.in/",
-  "kind": "Recruitment",
-  "tags": "LIC AAO; ADO; Assistant"
- },
- {
-  "name": "GIC Re",
-  "state": "Central",
-  "url": "https://www.gicre.in/",
-  "kind": "Recruitment",
-  "tags": "Insurance recruitment"
- },
- {
-  "name": "IRDAI",
-  "state": "Central",
-  "url": "https://irdai.gov.in/",
-  "kind": "Recruitment",
-  "tags": "IRDAI Assistant Manager; recruitment"
- },
- {
-  "name": "EPFO",
-  "state": "Central",
-  "url": "https://www.epfindia.gov.in/",
-  "kind": "Recruitment",
-  "tags": "EPFO recruitment"
- },
- {
-  "name": "ESIC",
-  "state": "Central",
-  "url": "https://www.esic.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Insurance and medical recruitment"
- },
- {
-  "name": "FCI",
-  "state": "Central",
-  "url": "https://fci.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Food Corporation recruitment"
- },
- {
-  "name": "ISRO Careers",
-  "state": "Central",
-  "url": "https://www.isro.gov.in/Careers.html",
-  "kind": "Recruitment",
-  "tags": "Scientist; technical; assistant"
- },
- {
-  "name": "DRDO Careers",
-  "state": "Central",
-  "url": "https://www.drdo.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Scientist; CEPTAM; technical"
- },
- {
-  "name": "CSIR",
-  "state": "Central",
-  "url": "https://www.csir.res.in/",
-  "kind": "Recruitment",
-  "tags": "Research; technical; administrative"
- },
- {
-  "name": "BARC",
-  "state": "Central",
-  "url": "https://www.barc.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Scientific officer; technical"
- },
- {
-  "name": "Department of Atomic Energy",
-  "state": "Central",
-  "url": "https://dae.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Atomic energy recruitment"
- },
- {
-  "name": "Indian Council of Agricultural Research",
-  "state": "Central",
-  "url": "https://icar.org.in/",
-  "kind": "Entrance",
-  "tags": "Agriculture research and recruitment ICAR admissions"
- },
- {
-  "name": "NIELIT",
-  "state": "Central",
-  "url": "https://www.nielit.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Scientific; technical; examination services"
- },
- {
-  "name": "AIIMS Exams",
-  "state": "Central",
-  "url": "https://www.aiimsexams.ac.in/",
-  "kind": "Entrance",
-  "tags": "INI-CET; nursing; institute recruitment AIIMS INI-CET"
- },
- {
-  "name": "Central Reserve Police Force Recruitment",
-  "state": "Central",
-  "url": "https://rect.crpf.gov.in/",
-  "kind": "Recruitment",
-  "tags": "CRPF recruitment"
- },
- {
-  "name": "Border Security Force",
-  "state": "Central",
-  "url": "https://rectt.bsf.gov.in/",
-  "kind": "Recruitment",
-  "tags": "BSF recruitment"
- },
- {
-  "name": "Indo-Tibetan Border Police",
-  "state": "Central",
-  "url": "https://recruitment.itbpolice.nic.in/",
-  "kind": "Recruitment",
-  "tags": "ITBP recruitment"
- },
- {
-  "name": "Central Industrial Security Force",
-  "state": "Central",
-  "url": "https://cisfrectt.cisf.gov.in/",
-  "kind": "Recruitment",
-  "tags": "CISF recruitment"
- },
- {
-  "name": "Sashastra Seema Bal",
-  "state": "Central",
-  "url": "https://ssb.gov.in/",
-  "kind": "Recruitment",
-  "tags": "SSB recruitment"
- },
- {
-  "name": "Assam Rifles",
-  "state": "Central",
-  "url": "https://www.assamrifles.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Assam Rifles recruitment"
- },
- {
-  "name": "Indian Army",
-  "state": "Central",
-  "url": "https://joinindianarmy.nic.in/",
-  "kind": "Recruitment",
-  "tags": "Army; Agniveer; officer entry"
- },
- {
-  "name": "Indian Navy",
-  "state": "Central",
-  "url": "https://www.joinindiannavy.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Navy; officer; Agniveer Indian Navy INET"
- },
- {
-  "name": "Indian Air Force Agniveervayu",
-  "state": "Central",
-  "url": "https://agnipathvayu.cdac.in/",
-  "kind": "Recruitment",
-  "tags": "Agniveervayu"
- },
- {
-  "name": "Indian Air Force",
-  "state": "Central",
-  "url": "https://indianairforce.nic.in/",
-  "kind": "Recruitment",
-  "tags": "Officer and air force recruitment"
- },
- {
-  "name": "Indian Coast Guard",
-  "state": "Central",
-  "url": "https://joinindiancoastguard.cdac.in/",
-  "kind": "Recruitment",
-  "tags": "Coast Guard recruitment"
- },
- {
-  "name": "National Investigation Agency",
-  "state": "Central",
-  "url": "https://nia.gov.in/",
-  "kind": "Recruitment",
-  "tags": "NIA vacancies"
- },
- {
-  "name": "Central Board of Direct Taxes",
-  "state": "Central",
-  "url": "https://incometaxindia.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Income tax department recruitment notices"
- },
- {
-  "name": "Central Board of Indirect Taxes and Customs",
-  "state": "Central",
-  "url": "https://www.cbic.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Customs and indirect tax recruitment"
- },
- {
-  "name": "Ministry of Home Affairs",
-  "state": "Central",
-  "url": "https://www.mha.gov.in/",
-  "kind": "Recruitment",
-  "tags": "MHA recruitment"
- },
- {
-  "name": "Cabinet Secretariat",
-  "state": "Central",
-  "url": "https://cabsec.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Cabinet Secretariat vacancies"
- },
- {
-  "name": "NITI Aayog",
-  "state": "Central",
-  "url": "https://www.niti.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Government recruitment"
- },
- {
-  "name": "Ministry of External Affairs",
-  "state": "Central",
-  "url": "https://www.mea.gov.in/",
-  "kind": "Recruitment",
-  "tags": "MEA recruitment"
- },
- {
-  "name": "Supreme Court of India",
-  "state": "Central",
-  "url": "https://www.sci.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Court recruitment"
- },
- {
-  "name": "National Legal Services Authority",
-  "state": "Central",
-  "url": "https://nalsa.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Legal services vacancies"
- },
- {
-  "name": "Indian Council of Medical Research",
-  "state": "Central",
-  "url": "https://www.icmr.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Medical research recruitment"
- },
- {
-  "name": "National Health Mission",
-  "state": "Central",
-  "url": "https://nhm.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Health programme recruitment"
- },
- {
-  "name": "Prasar Bharati",
-  "state": "Central",
-  "url": "https://prasarbharati.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Broadcasting recruitment"
- },
- {
-  "name": "National Highways Authority of India",
-  "state": "Central",
-  "url": "https://www.nhai.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Engineering; administration"
- },
- {
-  "name": "Central Public Works Department",
-  "state": "Central",
-  "url": "https://cpwd.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Engineering and technical recruitment"
- },
- {
-  "name": "Bureau of Indian Standards",
-  "state": "Central",
-  "url": "https://www.bis.gov.in/",
-  "kind": "Recruitment",
-  "tags": "BIS recruitment"
- },
- {
-  "name": "Food Safety and Standards Authority of India",
-  "state": "Central",
-  "url": "https://www.fssai.gov.in/",
-  "kind": "Recruitment",
-  "tags": "FSSAI recruitment"
- },
- {
-  "name": "National Testing Agency",
-  "state": "Central",
-  "url": "https://nta.ac.in/",
-  "kind": "Entrance",
-  "tags": "NTA CUET JEE NEET UGC NET CMAT"
- },
- {
-  "name": "National Institute of Open Schooling",
-  "state": "Central",
-  "url": "https://nios.ac.in/",
-  "kind": "School",
-  "tags": "Education and recruitment notices Class 10 12"
- },
- {
-  "name": "Indian Institute of Public Administration",
-  "state": "Central",
-  "url": "https://www.iipa.org.in/",
-  "kind": "Recruitment",
-  "tags": "Training and recruitment"
- },
- {
-  "name": "Indian Council of Forestry Research and Education",
-  "state": "Central",
-  "url": "https://icfre.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Forestry recruitment"
- },
- {
-  "name": "Indian Bureau of Mines",
-  "state": "Central",
-  "url": "https://ibm.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Mining recruitment"
- },
- {
-  "name": "Geological Survey of India",
-  "state": "Central",
-  "url": "https://www.gsi.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Geologist and technical recruitment"
- },
- {
-  "name": "Survey of India",
-  "state": "Central",
-  "url": "https://surveyofindia.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Survey and technical recruitment"
- },
- {
-  "name": "National Council of Educational Research and Training",
-  "state": "Central",
-  "url": "https://ncert.nic.in/",
-  "kind": "Recruitment",
-  "tags": "Education recruitment"
- },
- {
-  "name": "National Institute of Educational Planning and Administration",
-  "state": "Central",
-  "url": "https://niepa.ac.in/",
-  "kind": "Recruitment",
-  "tags": "Education research recruitment"
- },
- {
-  "name": "Staff Selection Commission Northern Region",
-  "state": "Central",
-  "url": "https://sscnr.nic.in/",
-  "kind": "Recruitment",
-  "tags": "SSC regional notices"
- },
- {
-  "name": "Staff Selection Commission Eastern Region",
-  "state": "Central",
-  "url": "https://sscer.org/",
-  "kind": "Recruitment",
-  "tags": "SSC regional notices"
- },
- {
-  "name": "Staff Selection Commission Western Region",
-  "state": "Central",
-  "url": "https://www.sscwr.net/",
-  "kind": "Recruitment",
-  "tags": "SSC regional notices"
- },
- {
-  "name": "Staff Selection Commission Southern Region",
-  "state": "Central",
-  "url": "https://www.sscsr.gov.in/",
-  "kind": "Recruitment",
-  "tags": "SSC regional notices"
- },
- {
-  "name": "Staff Selection Commission North Western Region",
-  "state": "Central",
-  "url": "https://www.sscnwr.org/",
-  "kind": "Recruitment",
-  "tags": "SSC regional notices"
- },
- {
-  "name": "Staff Selection Commission Central Region",
-  "state": "Central",
-  "url": "https://www.ssc-cr.org/",
-  "kind": "Recruitment",
-  "tags": "SSC regional notices"
- },
- {
-  "name": "Staff Selection Commission North Eastern Region",
-  "state": "Central",
-  "url": "https://www.sscner.org.in/",
-  "kind": "Recruitment",
-  "tags": "SSC regional notices"
- },
- {
-  "name": "Staff Selection Commission Madhya Pradesh Region",
-  "state": "Central",
-  "url": "https://www.sscmpr.org/",
-  "kind": "Recruitment",
-  "tags": "SSC regional notices"
- },
- {
-  "name": "Staff Selection Commission Karnataka Kerala Region",
-  "state": "Central",
-  "url": "https://www.ssckkr.kar.nic.in/",
-  "kind": "Recruitment",
-  "tags": "SSC regional notices"
- },
- {
-  "name": "Indian Institute of Banking and Finance",
-  "state": "Central",
-  "url": "https://www.iibf.org.in/",
-  "kind": "Professional",
-  "tags": "JAIIB; CAIIB; banking qualifications"
- },
- {
-  "name": "National Institute of Securities Markets",
-  "state": "Central",
-  "url": "https://www.nism.ac.in/",
-  "kind": "Professional",
-  "tags": "Securities certification"
- },
- {
-  "name": "Institute of Company Secretaries of India",
-  "state": "Central",
-  "url": "https://www.icsi.edu/",
-  "kind": "Professional",
-  "tags": "CS examinations"
- },
- {
-  "name": "Institute of Chartered Accountants of India",
-  "state": "Central",
-  "url": "https://www.icai.org/",
-  "kind": "Professional",
-  "tags": "CA examinations"
- },
- {
-  "name": "Institute of Cost Accountants of India",
-  "state": "Central",
-  "url": "https://icmai.in/",
-  "kind": "Professional",
-  "tags": "CMA examinations"
- },
- {
-  "name": "All India Bar Examination",
-  "state": "Central",
-  "url": "https://www.allindiabarexamination.com/",
-  "kind": "Professional",
-  "tags": "AIBE AIBE"
- },
- {
-  "name": "National Board of Examinations in Medical Sciences",
-  "state": "Central",
-  "url": "https://natboard.edu.in/",
-  "kind": "Entrance",
-  "tags": "NEET PG; NEET MDS; medical exams NEET PG NEET MDS"
- },
- {
-  "name": "National Institute of Fashion Technology",
-  "state": "Central",
-  "url": "https://www.nift.ac.in/",
-  "kind": "Entrance",
-  "tags": "Fashion entrance and recruitment NIFT Entrance"
- },
- {
-  "name": "National Institute of Design Admissions",
-  "state": "Central",
-  "url": "https://admissions.nid.edu/",
-  "kind": "Entrance",
-  "tags": "Design entrance NID DAT"
- },
- {
-  "name": "Indian Institute of Science Education and Research Admissions",
-  "state": "Central",
-  "url": "https://www.iiseradmission.in/",
-  "kind": "Entrance",
-  "tags": "IISER admissions IISER Admissions"
- },
- {
-  "name": "Andhra Pradesh Public Service Commission",
-  "state": "Andhra Pradesh",
-  "url": "https://psc.ap.gov.in/",
-  "kind": "Public service",
-  "tags": "APPSC PSC"
- },
- {
-  "name": "Arunachal Pradesh Public Service Commission",
-  "state": "Arunachal Pradesh",
-  "url": "https://appsc.gov.in/Index/institute_home/ins/RECINS001",
-  "kind": "Public service",
-  "tags": "APPSC PSC"
- },
- {
-  "name": "Assam Public Service Commission",
-  "state": "Assam",
-  "url": "https://apsc.nic.in/",
-  "kind": "Public service",
-  "tags": "APSC PSC"
- },
- {
-  "name": "Bihar Public Service Commission",
-  "state": "Bihar",
-  "url": "https://bpsc.bihar.gov.in/",
-  "kind": "Public service",
-  "tags": "BPSC PSC"
- },
- {
-  "name": "Chhattisgarh Public Service Commission",
-  "state": "Chhattisgarh",
-  "url": "https://psc.cg.gov.in/",
-  "kind": "Public service",
-  "tags": "CPSC PSC"
- },
- {
-  "name": "Goa Public Service Commission",
-  "state": "Goa",
-  "url": "https://gpsc.goa.gov.in/",
-  "kind": "Public service",
-  "tags": "GPSC PSC"
- },
- {
-  "name": "Gujarat Public Service Commission",
-  "state": "Gujarat",
-  "url": "https://gpsc.gujarat.gov.in/",
-  "kind": "Public service",
-  "tags": "GPSC PSC"
- },
- {
-  "name": "Haryana Public Service Commission",
-  "state": "Haryana",
-  "url": "https://hpsc.gov.in/en-us/",
-  "kind": "Public service",
-  "tags": "HPSC PSC"
- },
- {
-  "name": "Himachal Pradesh Public Service Commission",
-  "state": "Himachal Pradesh",
-  "url": "https://hppsc.hp.gov.in/",
-  "kind": "Public service",
-  "tags": "HPPSC PSC"
- },
- {
-  "name": "Jammu and Kashmir Public Service Commission",
-  "state": "Jammu and Kashmir",
-  "url": "https://jkpsc.nic.in/",
-  "kind": "Public service",
-  "tags": "JKPSC PSC"
- },
- {
-  "name": "Jharkhand Public Service Commission",
-  "state": "Jharkhand",
-  "url": "https://www.jpsc.gov.in/",
-  "kind": "Public service",
-  "tags": "JPSC PSC"
- },
- {
-  "name": "Karnataka Public Service Commission",
-  "state": "Karnataka",
-  "url": "https://kpsc.kar.nic.in/",
-  "kind": "Public service",
-  "tags": "KPSC PSC"
- },
- {
-  "name": "Kerala Public Service Commission",
-  "state": "Kerala",
-  "url": "https://www.keralapsc.gov.in/",
-  "kind": "Public service",
-  "tags": "KPSC PSC"
- },
- {
-  "name": "Madhya Pradesh Public Service Commission",
-  "state": "Madhya Pradesh",
-  "url": "https://mppsc.mp.gov.in/",
-  "kind": "Public service",
-  "tags": "MPPSC PSC"
- },
- {
-  "name": "Maharashtra Public Service Commission",
-  "state": "Maharashtra",
-  "url": "https://mpsc.gov.in/home",
-  "kind": "Public service",
-  "tags": "MPSC PSC"
- },
- {
-  "name": "Manipur Public Service Commission",
-  "state": "Manipur",
-  "url": "https://mpscmanipur.gov.in/",
-  "kind": "Public service",
-  "tags": "MPSC PSC"
- },
- {
-  "name": "Meghalaya Public Service Commission",
-  "state": "Meghalaya",
-  "url": "https://mpsc.meghalaya.gov.in/",
-  "kind": "Public service",
-  "tags": "MPSC PSC"
- },
- {
-  "name": "Mizoram Public Service Commission",
-  "state": "Mizoram",
-  "url": "https://mpsc.mizoram.gov.in/",
-  "kind": "Public service",
-  "tags": "MPSC PSC"
- },
- {
-  "name": "Nagaland Public Service Commission",
-  "state": "Nagaland",
-  "url": "https://npsc.nagaland.gov.in/",
-  "kind": "Public service",
-  "tags": "NPSC PSC"
- },
- {
-  "name": "Odisha Public Service Commission",
-  "state": "Odisha",
-  "url": "https://www.opsc.gov.in/Public/OPSC/Default.aspx",
-  "kind": "Public service",
-  "tags": "OPSC PSC"
- },
- {
-  "name": "Punjab Public Service Commission",
-  "state": "Punjab",
-  "url": "https://www.ppsc.gov.in/",
-  "kind": "Public service",
-  "tags": "PPSC PSC"
- },
- {
-  "name": "Rajasthan Public Service Commission",
-  "state": "Rajasthan",
-  "url": "https://rpsc.rajasthan.gov.in/",
-  "kind": "Public service",
-  "tags": "RPSC PSC"
- },
- {
-  "name": "Sikkim Public Service Commission",
-  "state": "Sikkim",
-  "url": "https://spsc.sikkim.gov.in/",
-  "kind": "Public service",
-  "tags": "SPSC PSC"
- },
- {
-  "name": "Tamil Nadu Public Service Commission",
-  "state": "Tamil Nadu",
-  "url": "https://www.tnpsc.gov.in/",
-  "kind": "Public service",
-  "tags": "TNPSC PSC"
- },
- {
-  "name": "Telangana Public Service Commission",
-  "state": "Telangana",
-  "url": "https://www.tgpsc.gov.in/",
-  "kind": "Public service",
-  "tags": "TPSC PSC"
- },
- {
-  "name": "Tripura Public Service Commission",
-  "state": "Tripura",
-  "url": "https://tpsc.tripura.gov.in/",
-  "kind": "Public service",
-  "tags": "TPSC PSC"
- },
- {
-  "name": "Uttar Pradesh Public Service Commission",
-  "state": "Uttar Pradesh",
-  "url": "https://uppsc.up.nic.in/",
-  "kind": "Public service",
-  "tags": "UPPSC PSC"
- },
- {
-  "name": "Uttarakhand Public Service Commission",
-  "state": "Uttarakhand",
-  "url": "https://psc.uk.gov.in/",
-  "kind": "Public service",
-  "tags": "UPSC PSC"
- },
- {
-  "name": "West Bengal Public Service Commission",
-  "state": "West Bengal",
-  "url": "https://psc.wb.gov.in/",
-  "kind": "Public service",
-  "tags": "WBPSC PSC"
- },
- {
-  "name": "Bihar Staff Selection Commission",
-  "state": "Bihar",
-  "url": "https://bssc.bihar.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Clerical; graduate; state recruitment"
- },
- {
-  "name": "Bihar Technical Service Commission",
-  "state": "Bihar",
-  "url": "https://btsc.bihar.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Technical; health recruitment"
- },
- {
-  "name": "Bihar Police Subordinate Services Commission",
-  "state": "Bihar",
-  "url": "https://bpssc.bihar.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Police SI and subordinate posts"
- },
- {
-  "name": "Bihar Central Selection Board of Constable",
-  "state": "Bihar",
-  "url": "https://csbc.bihar.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Police constable recruitment"
- },
- {
-  "name": "Bihar School Examination Board",
-  "state": "Bihar",
-  "url": "https://biharboardonline.bihar.gov.in/",
-  "kind": "School",
-  "tags": "Teacher eligibility and school examinations Class 10 12"
- },
- {
-  "name": "Bihar Combined Entrance Competitive Examination Board",
-  "state": "Bihar",
-  "url": "https://bceceboard.bihar.gov.in/",
-  "kind": "Entrance",
-  "tags": "BCECE; state entrance"
- },
- {
-  "name": "Uttar Pradesh Subordinate Services Selection Commission",
-  "state": "Uttar Pradesh",
-  "url": "https://upsssc.gov.in/",
-  "kind": "Recruitment",
-  "tags": "PET; subordinate recruitment"
- },
- {
-  "name": "Uttar Pradesh Police Recruitment and Promotion Board",
-  "state": "Uttar Pradesh",
-  "url": "https://uppbpb.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Police recruitment"
- },
- {
-  "name": "UP Joint Entrance Examination Council",
-  "state": "Uttar Pradesh",
-  "url": "https://jeecup.admissions.nic.in/",
-  "kind": "Entrance",
-  "tags": "Polytechnic entrance"
- },
- {
-  "name": "UP NEET counselling",
-  "state": "Uttar Pradesh",
-  "url": "https://upneet.gov.in/",
-  "kind": "Entrance",
-  "tags": "Medical counselling"
- },
- {
-  "name": "Rajasthan Staff Selection Board",
-  "state": "Rajasthan",
-  "url": "https://rssb.rajasthan.gov.in/",
-  "kind": "Recruitment",
-  "tags": "State subordinate recruitment"
- },
- {
-  "name": "Rajasthan Police",
-  "state": "Rajasthan",
-  "url": "https://police.rajasthan.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Police recruitment"
- },
- {
-  "name": "Rajasthan Board of Secondary Education",
-  "state": "Rajasthan",
-  "url": "https://rajeduboard.rajasthan.gov.in/",
-  "kind": "School",
-  "tags": "Education and eligibility notices Class 10 12"
- },
- {
-  "name": "Madhya Pradesh Employees Selection Board",
-  "state": "Madhya Pradesh",
-  "url": "https://esb.mp.gov.in/",
-  "kind": "Recruitment",
-  "tags": "State recruitment and entrance"
- },
- {
-  "name": "Madhya Pradesh Police",
-  "state": "Madhya Pradesh",
-  "url": "https://mppolice.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Police recruitment"
- },
- {
-  "name": "Haryana Staff Selection Commission",
-  "state": "Haryana",
-  "url": "https://hssc.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Group C/D recruitment"
- },
- {
-  "name": "Haryana CET portal",
-  "state": "Haryana",
-  "url": "https://onetimeregn.haryana.gov.in/",
-  "kind": "Recruitment",
-  "tags": "CET registration; verify current portal"
- },
- {
-  "name": "Punjab Subordinate Services Selection Board",
-  "state": "Punjab",
-  "url": "https://sssb.punjab.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Subordinate recruitment"
- },
- {
-  "name": "Punjab Police Recruitment",
-  "state": "Punjab",
-  "url": "https://www.punjabpolice.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Police recruitment"
- },
- {
-  "name": "Maharashtra State CET Cell",
-  "state": "Maharashtra",
-  "url": "https://cetcell.mahacet.org/",
-  "kind": "Entrance",
-  "tags": "MHT CET; professional admissions MHT CET MAH MBA CET"
- },
- {
-  "name": "Maharashtra Forest Department",
-  "state": "Maharashtra",
-  "url": "https://mahaforest.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Forest recruitment"
- },
- {
-  "name": "Maharashtra Police",
-  "state": "Maharashtra",
-  "url": "https://www.mahapolice.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Police recruitment"
- },
- {
-  "name": "Karnataka Examinations Authority",
-  "state": "Karnataka",
-  "url": "https://cetonline.karnataka.gov.in/kea/",
-  "kind": "Entrance",
-  "tags": "KCET; PGCET; admissions KCET"
- },
- {
-  "name": "Karnataka School Examination and Assessment Board",
-  "state": "Karnataka",
-  "url": "https://kseab.karnataka.gov.in/",
-  "kind": "School",
-  "tags": "Education exams Class 10 12"
- },
- {
-  "name": "Karnataka State Police",
-  "state": "Karnataka",
-  "url": "https://ksp.karnataka.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Police recruitment"
- },
- {
-  "name": "Kerala Commissioner for Entrance Examinations",
-  "state": "Kerala",
-  "url": "https://cee.kerala.gov.in/",
-  "kind": "Entrance",
-  "tags": "KEAM; medical and professional admissions KEAM"
- },
- {
-  "name": "Kerala Teacher Eligibility Test",
-  "state": "Kerala",
-  "url": "https://ktet.kerala.gov.in/",
-  "kind": "Recruitment",
-  "tags": "KTET"
- },
- {
-  "name": "Kerala High Court recruitment",
-  "state": "Kerala",
-  "url": "https://hckrecruitment.keralacourts.in/",
-  "kind": "Recruitment",
-  "tags": "Court recruitment; verify current portal"
- },
- {
-  "name": "Tamil Nadu Teachers Recruitment Board",
-  "state": "Tamil Nadu",
-  "url": "https://www.trb.tn.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Teacher recruitment"
- },
- {
-  "name": "Tamil Nadu Uniformed Services Recruitment Board",
-  "state": "Tamil Nadu",
-  "url": "https://www.tnusrb.tn.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Police and uniformed services"
- },
- {
-  "name": "Tamil Nadu Medical Services Recruitment Board",
-  "state": "Tamil Nadu",
-  "url": "https://www.mrb.tn.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Medical recruitment"
- },
- {
-  "name": "Telangana EAPCET",
-  "state": "Telangana",
-  "url": "https://eapcet.tgche.ac.in/",
-  "kind": "Entrance",
-  "tags": "Engineering and agriculture entrance; verify current portal TG EAPCET"
- },
- {
-  "name": "Andhra Pradesh State Council of Higher Education",
-  "state": "Andhra Pradesh",
-  "url": "https://www.apsche.ap.gov.in/",
-  "kind": "Entrance",
-  "tags": "State entrance tests"
- },
- {
-  "name": "Andhra Pradesh EAPCET",
-  "state": "Andhra Pradesh",
-  "url": "https://cets.apsche.ap.gov.in/",
-  "kind": "Entrance",
-  "tags": "Engineering and agriculture entrance AP EAPCET AP ICET"
- },
- {
-  "name": "Andhra Pradesh Police",
-  "state": "Andhra Pradesh",
-  "url": "https://appolice.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Police recruitment"
- },
- {
-  "name": "Odisha Staff Selection Commission",
-  "state": "Odisha",
-  "url": "https://www.ossc.gov.in/",
-  "kind": "Recruitment",
-  "tags": "State recruitment"
- },
- {
-  "name": "Odisha Sub-ordinate Staff Selection Commission",
-  "state": "Odisha",
-  "url": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx",
-  "kind": "Recruitment",
-  "tags": "Subordinate recruitment"
- },
- {
-  "name": "Odisha Joint Entrance Examination",
-  "state": "Odisha",
-  "url": "https://ojee.nic.in/",
-  "kind": "Entrance",
-  "tags": "OJEE entrance OJEE"
- },
- {
-  "name": "West Bengal College Service Commission",
-  "state": "West Bengal",
-  "url": "https://www.wbcsc.org.in/",
-  "kind": "Recruitment",
-  "tags": "Assistant professor and SET"
- },
- {
-  "name": "West Bengal Joint Entrance Examinations Board",
-  "state": "West Bengal",
-  "url": "https://wbjeeb.nic.in/",
-  "kind": "Entrance",
-  "tags": "WBJEE and entrance exams WBJEE"
- },
- {
-  "name": "Assam State School Education Board",
-  "state": "Assam",
-  "url": "https://asseb.in/",
-  "kind": "School",
-  "tags": "Education and eligibility exams Class 10 12"
- },
- {
-  "name": "Jharkhand Staff Selection Commission",
-  "state": "Jharkhand",
-  "url": "https://jssc.nic.in/",
-  "kind": "Recruitment",
-  "tags": "State recruitment"
- },
- {
-  "name": "Jharkhand Combined Entrance Competitive Examination Board",
-  "state": "Jharkhand",
-  "url": "https://jceceb.jharkhand.gov.in/",
-  "kind": "Entrance",
-  "tags": "State entrance tests"
- },
- {
-  "name": "Chhattisgarh Professional Examination Board",
-  "state": "Chhattisgarh",
-  "url": "https://vyapam.cgstate.gov.in/",
-  "kind": "Recruitment",
-  "tags": "CG Vyapam recruitment and entrance"
- },
- {
-  "name": "Chhattisgarh Police",
-  "state": "Chhattisgarh",
-  "url": "https://cgpolice.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Police recruitment"
- },
- {
-  "name": "Gujarat Subordinate Service Selection Board",
-  "state": "Gujarat",
-  "url": "https://gsssb.gujarat.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Subordinate recruitment"
- },
- {
-  "name": "Gujarat Admission Committee for Professional Courses",
-  "state": "Gujarat",
-  "url": "https://acpc.gujarat.gov.in/",
-  "kind": "Entrance",
-  "tags": "Professional course admissions"
- },
- {
-  "name": "Goa Staff Selection Commission",
-  "state": "Goa",
-  "url": "https://gssc.goa.gov.in/",
-  "kind": "Recruitment",
-  "tags": "State recruitment"
- },
- {
-  "name": "Uttarakhand Subordinate Service Selection Commission",
-  "state": "Uttarakhand",
-  "url": "https://sssc.uk.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Subordinate recruitment"
- },
- {
-  "name": "Uttarakhand Board of Technical Education",
-  "state": "Uttarakhand",
-  "url": "https://ubter.in/",
-  "kind": "Entrance",
-  "tags": "Technical and entrance examinations"
- },
- {
-  "name": "Jammu and Kashmir Services Selection Board",
-  "state": "Jammu and Kashmir",
-  "url": "https://jkssb.nic.in/",
-  "kind": "Recruitment",
-  "tags": "State recruitment"
- },
- {
-  "name": "Jammu and Kashmir Board of Professional Entrance Examinations",
-  "state": "Jammu and Kashmir",
-  "url": "https://jkbopee.gov.in/",
-  "kind": "Entrance",
-  "tags": "Professional entrance"
- },
- {
-  "name": "Delhi Subordinate Services Selection Board",
-  "state": "Delhi",
-  "url": "https://dsssb.delhi.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Delhi government recruitment"
- },
- {
-  "name": "Delhi Police",
-  "state": "Delhi",
-  "url": "https://delhipolice.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Police recruitment"
- },
- {
-  "name": "Delhi University Admissions",
-  "state": "Delhi",
-  "url": "https://admission.uod.ac.in/",
-  "kind": "Entrance",
-  "tags": "University admission"
- },
- {
-  "name": "Puducherry recruitment portal",
-  "state": "Puducherry",
-  "url": "https://recruitment.py.gov.in/",
-  "kind": "Recruitment",
-  "tags": "UT recruitment; verify current portal"
- },
- {
-  "name": "Tripura Teachers Recruitment Board",
-  "state": "Tripura",
-  "url": "https://trb.tripura.gov.in/",
-  "kind": "Recruitment",
-  "tags": "Teacher recruitment"
- },
- {
-  "name": "Arunachal Pradesh Staff Selection Board",
-  "state": "Arunachal Pradesh",
-  "url": "https://apssb.nic.in/",
-  "kind": "Recruitment",
-  "tags": "State subordinate recruitment"
- },
- {
-  "name": "Andaman and Nicobar Administration",
-  "state": "Andaman and Nicobar Islands",
-  "url": "https://andaman.gov.in/",
-  "kind": "Recruitment",
-  "tags": "UT recruitment"
- },
- {
-  "name": "Lakshadweep Administration",
-  "state": "Lakshadweep",
-  "url": "https://lakshadweep.gov.in/",
-  "kind": "Recruitment",
-  "tags": "UT recruitment"
- },
- {
-  "name": "Chandigarh Administration",
-  "state": "Chandigarh",
-  "url": "https://chandigarh.gov.in/",
-  "kind": "Recruitment",
-  "tags": "UT recruitment"
- },
- {
-  "name": "Dadra and Nagar Haveli and Daman and Diu Administration",
-  "state": "Dadra and Nagar Haveli and Daman and Diu",
-  "url": "https://ddd.gov.in/",
-  "kind": "Recruitment",
-  "tags": "UT recruitment"
- },
- {
-  "name": "Ladakh Administration",
-  "state": "Ladakh",
-  "url": "https://ladakh.nic.in/",
-  "kind": "Recruitment",
-  "tags": "UT recruitment"
- },
- {
-  "name": "JEE Main",
-  "state": "Central",
-  "url": "https://jeemain.nta.nic.in/",
-  "kind": "Entrance",
-  "tags": "Engineering entrance"
- },
- {
-  "name": "NEET UG",
-  "state": "Central",
-  "url": "https://neet.nta.nic.in/",
-  "kind": "Entrance",
-  "tags": "Medical entrance"
- },
- {
-  "name": "CUET UG",
-  "state": "Central",
-  "url": "https://cuet.nta.nic.in/",
-  "kind": "Entrance",
-  "tags": "Undergraduate university entrance"
- },
- {
-  "name": "CUET PG",
-  "state": "Central",
-  "url": "https://nta.gov.in/exams/cuet-pg/",
-  "kind": "Entrance",
-  "tags": "Postgraduate entrance; exam-specific landing page"
- },
- {
-  "name": "UGC NET",
-  "state": "Central",
-  "url": "https://ugcnet.nta.nic.in/",
-  "kind": "Entrance",
-  "tags": "Assistant professor and JRF"
- },
- {
-  "name": "CSIR UGC NET",
-  "state": "Central",
-  "url": "https://csirnet.nta.nic.in/",
-  "kind": "Entrance",
-  "tags": "Science research eligibility"
- },
- {
-  "name": "JEE Advanced",
-  "state": "Central",
-  "url": "https://jeeadv.ac.in/",
-  "kind": "Entrance",
-  "tags": "IIT entrance"
- },
- {
-  "name": "GATE",
-  "state": "Central",
-  "url": "https://gate.iitm.ac.in/",
-  "kind": "Entrance",
-  "tags": "Engineering postgraduate entrance; year-specific portal"
- },
- {
-  "name": "IIT JAM",
-  "state": "Central",
-  "url": "https://jam.iitkgp.ac.in/",
-  "kind": "Entrance",
-  "tags": "Science postgraduate entrance; year-specific portal"
- },
- {
-  "name": "CAT",
-  "state": "Central",
-  "url": "https://iimcat.ac.in/",
-  "kind": "Entrance",
-  "tags": "Management entrance"
- },
- {
-  "name": "CMAT",
-  "state": "Central",
-  "url": "https://nta.gov.in/exams/cmat/",
-  "kind": "Entrance",
-  "tags": "Management entrance; verify current cycle"
- },
- {
-  "name": "CLAT",
-  "state": "Central",
-  "url": "https://consortiumofnlus.ac.in/",
-  "kind": "Entrance",
-  "tags": "Law entrance"
- },
- {
-  "name": "AILET",
-  "state": "Central",
-  "url": "https://nationallawuniversitydelhi.in/",
-  "kind": "Entrance",
-  "tags": "Law entrance"
- },
- {
-  "name": "UCEED",
-  "state": "Central",
-  "url": "https://www.uceed.iitb.ac.in/",
-  "kind": "Entrance",
-  "tags": "Design undergraduate entrance"
- },
- {
-  "name": "CEED",
-  "state": "Central",
-  "url": "https://www.ceed.iitb.ac.in/",
-  "kind": "Entrance",
-  "tags": "Design postgraduate entrance"
- },
- {
-  "name": "NATA",
-  "state": "Central",
-  "url": "https://www.nata.in/",
-  "kind": "Entrance",
-  "tags": "Architecture aptitude test"
- },
- {
-  "name": "GUJCET",
-  "state": "Gujarat",
-  "url": "https://gujcet.gseb.org/",
-  "kind": "Entrance",
-  "tags": "State entrance"
- },
- {
-  "name": "TNEA",
-  "state": "Tamil Nadu",
-  "url": "https://www.tneaonline.org/",
-  "kind": "Entrance",
-  "tags": "Engineering admissions"
- },
- {
-  "name": "TANCET",
-  "state": "Tamil Nadu",
-  "url": "https://tancet.annauniv.edu/",
-  "kind": "Entrance",
-  "tags": "MBA and MCA entrance"
- },
- {
-  "name": "TS ICET",
-  "state": "Telangana",
-  "url": "https://icet.tgche.ac.in/",
-  "kind": "Entrance",
-  "tags": "MBA and MCA entrance; verify current URL"
- },
- {
-  "name": "NEST",
-  "state": "Central",
-  "url": "https://www.nestexam.in/",
-  "kind": "Entrance",
-  "tags": "Science undergraduate entrance"
- },
- {
-  "name": "CTET",
-  "state": "Central",
-  "url": "https://ctet.nic.in/",
-  "kind": "Entrance",
-  "tags": "CTET teacher eligibility"
- },
- {
-  "name": "AFCAT",
-  "state": "Central",
-  "url": "https://afcat.cdac.in/",
-  "kind": "Recruitment",
-  "tags": "Air Force officer entrance"
- },
- {
-  "name": "BHU Admissions",
-  "state": "Uttar Pradesh",
-  "url": "https://www.bhu.ac.in/",
-  "kind": "Entrance",
-  "tags": "University admissions Banaras Hindu University"
- },
- {
-  "name": "Jamia Millia Islamia Admissions",
-  "state": "Delhi",
-  "url": "https://www.jmi.ac.in/",
-  "kind": "Entrance",
-  "tags": "University admissions"
- },
- {
-  "name": "Aligarh Muslim University Admissions",
-  "state": "Uttar Pradesh",
-  "url": "https://www.amu.ac.in/",
-  "kind": "Entrance",
-  "tags": "University admissions"
- },
- {
-  "name": "University of Allahabad",
-  "state": "Uttar Pradesh",
-  "url": "https://www.allduniv.ac.in/",
-  "kind": "Entrance",
-  "tags": "University admissions"
- },
- {
-  "name": "JNU Admissions",
-  "state": "Delhi",
-  "url": "https://www.jnu.ac.in/",
-  "kind": "Entrance",
-  "tags": "University admissions"
- },
- {
-  "name": "TISS Admissions",
-  "state": "Central",
-  "url": "https://admissions.tiss.edu/",
-  "kind": "Entrance",
-  "tags": "University admissions"
- },
- {
-  "name": "IGNOU",
-  "state": "Central",
-  "url": "https://www.ignou.ac.in/",
-  "kind": "Entrance",
-  "tags": "Open university admissions"
- },
- {
-  "name": "IIM Bangalore Admissions",
-  "state": "Karnataka",
-  "url": "https://www.iimb.ac.in/",
-  "kind": "Entrance",
-  "tags": "Management admissions"
- },
- {
-  "name": "IIM Ahmedabad Admissions",
-  "state": "Gujarat",
-  "url": "https://www.iima.ac.in/",
-  "kind": "Entrance",
-  "tags": "Management admissions"
- },
- {
-  "name": "IIM Calcutta Admissions",
-  "state": "West Bengal",
-  "url": "https://www.iimcal.ac.in/",
-  "kind": "Entrance",
-  "tags": "Management admissions"
- },
- {
-  "name": "IIM Kozhikode Admissions",
-  "state": "Kerala",
-  "url": "https://www.iimk.ac.in/",
-  "kind": "Entrance",
-  "tags": "Management admissions"
- },
- {
-  "name": "IIM Lucknow Admissions",
-  "state": "Uttar Pradesh",
-  "url": "https://www.iiml.ac.in/",
-  "kind": "Entrance",
-  "tags": "Management admissions"
- },
- {
-  "name": "IIM Indore Admissions",
-  "state": "Madhya Pradesh",
-  "url": "https://www.iimidr.ac.in/",
-  "kind": "Entrance",
-  "tags": "Management admissions"
- },
- {
-  "name": "Central Board of Secondary Education",
-  "state": "Central",
-  "url": "https://www.cbse.gov.in/",
-  "kind": "School",
-  "tags": "CBSE Class 10 12"
- },
- {
-  "name": "Council for the Indian School Certificate Examinations",
-  "state": "Central",
-  "url": "https://cisce.org/",
-  "kind": "School",
-  "tags": "ICSE ISC CISCE Class 10 12"
- },
- {
-  "name": "Board of Secondary Education, Andhra Pradesh",
-  "state": "Andhra Pradesh",
-  "url": "https://bse.ap.gov.in/",
-  "kind": "School",
-  "tags": "BSEAP Class 10 12"
- },
- {
-  "name": "Board of Intermediate Education, Andhra Pradesh",
-  "state": "Andhra Pradesh",
-  "url": "https://bie.ap.gov.in/",
-  "kind": "School",
-  "tags": "BIEAP Class 10 12"
- },
- {
-  "name": "Chhattisgarh Board of Secondary Education",
-  "state": "Chhattisgarh",
-  "url": "https://cgbse.nic.in/",
-  "kind": "School",
-  "tags": "CGBSE Class 10 12"
- },
- {
-  "name": "Goa Board of Secondary and Higher Secondary Education",
-  "state": "Goa",
-  "url": "https://www.gbshse.in/",
-  "kind": "School",
-  "tags": "GBSHSE Class 10 12"
- },
- {
-  "name": "Gujarat Secondary and Higher Secondary Education Board",
-  "state": "Gujarat",
-  "url": "https://www.gseb.org/",
-  "kind": "School",
-  "tags": "GSEB Class 10 12"
- },
- {
-  "name": "Board of School Education Haryana",
-  "state": "Haryana",
-  "url": "https://bseh.org.in/",
-  "kind": "School",
-  "tags": "BSEH Class 10 12"
- },
- {
-  "name": "Himachal Pradesh Board of School Education",
-  "state": "Himachal Pradesh",
-  "url": "https://hpbose.org/",
-  "kind": "School",
-  "tags": "HPBOSE Class 10 12"
- },
- {
-  "name": "Jammu and Kashmir Board of School Education",
-  "state": "Jammu and Kashmir",
-  "url": "https://jkbose.nic.in/",
-  "kind": "School",
-  "tags": "JKBOSE Class 10 12"
- },
- {
-  "name": "Jharkhand Academic Council",
-  "state": "Jharkhand",
-  "url": "https://jac.jharkhand.gov.in/",
-  "kind": "School",
-  "tags": "JAC Class 10 12"
- },
- {
-  "name": "Kerala Pareeksha Bhavan",
-  "state": "Kerala",
-  "url": "https://pareekshabhavan.kerala.gov.in/",
-  "kind": "School",
-  "tags": "SSLC Class 10 12"
- },
- {
-  "name": "Directorate of Higher Secondary Education",
-  "state": "Kerala",
-  "url": "https://www.dhsekerala.gov.in/",
-  "kind": "School",
-  "tags": "DHSE Class 10 12"
- },
- {
-  "name": "Madhya Pradesh Board of Secondary Education",
-  "state": "Madhya Pradesh",
-  "url": "https://mpbse.nic.in/",
-  "kind": "School",
-  "tags": "MPBSE Class 10 12"
- },
- {
-  "name": "Maharashtra State Board of Secondary and Higher Secondary Education",
-  "state": "Maharashtra",
-  "url": "https://mahahsscboard.in/",
-  "kind": "School",
-  "tags": "MSBSHSE Class 10 12"
- },
- {
-  "name": "Board of Secondary Education Manipur",
-  "state": "Manipur",
-  "url": "https://bsem.nic.in/",
-  "kind": "School",
-  "tags": "BOSEM Class 10 12"
- },
- {
-  "name": "Council of Higher Secondary Education Manipur",
-  "state": "Manipur",
-  "url": "https://cohsem.nic.in/",
-  "kind": "School",
-  "tags": "COHSEM Class 10 12"
- },
- {
-  "name": "Meghalaya Board of School Education",
-  "state": "Meghalaya",
-  "url": "https://www.mbose.in/",
-  "kind": "School",
-  "tags": "MBOSE Class 10 12"
- },
- {
-  "name": "Mizoram Board of School Education",
-  "state": "Mizoram",
-  "url": "https://www.mbse.edu.in/",
-  "kind": "School",
-  "tags": "MBSE Class 10 12"
- },
- {
-  "name": "Nagaland Board of School Education",
-  "state": "Nagaland",
-  "url": "https://nbsenl.edu.in/",
-  "kind": "School",
-  "tags": "NBSE Class 10 12"
- },
- {
-  "name": "Board of Secondary Education Odisha",
-  "state": "Odisha",
-  "url": "https://www.bseodisha.ac.in/",
-  "kind": "School",
-  "tags": "BSE Class 10 12"
- },
- {
-  "name": "Council of Higher Secondary Education Odisha",
-  "state": "Odisha",
-  "url": "https://chseodisha.nic.in/",
-  "kind": "School",
-  "tags": "CHSE Class 10 12"
- },
- {
-  "name": "Punjab School Education Board",
-  "state": "Punjab",
-  "url": "https://www.pseb.ac.in/",
-  "kind": "School",
-  "tags": "PSEB Class 10 12"
- },
- {
-  "name": "Directorate of Government Examinations",
-  "state": "Tamil Nadu",
-  "url": "https://www.dge.tn.gov.in/",
-  "kind": "School",
-  "tags": "DGE Class 10 12"
- },
- {
-  "name": "Directorate of Government Examinations",
-  "state": "Telangana",
-  "url": "https://bse.telangana.gov.in/",
-  "kind": "School",
-  "tags": "SSC Class 10 12"
- },
- {
-  "name": "Telangana Board of Intermediate Education",
-  "state": "Telangana",
-  "url": "https://tgbie.cgg.gov.in/",
-  "kind": "School",
-  "tags": "TGBIE Class 10 12"
- },
- {
-  "name": "Tripura Board of Secondary Education",
-  "state": "Tripura",
-  "url": "https://tbse.tripura.gov.in/",
-  "kind": "School",
-  "tags": "TBSE Class 10 12"
- },
- {
-  "name": "Uttar Pradesh Madhyamik Shiksha Parishad",
-  "state": "Uttar Pradesh",
-  "url": "https://upmsp.edu.in/",
-  "kind": "School",
-  "tags": "UPMSP Class 10 12"
- },
- {
-  "name": "Uttarakhand Board of School Education",
-  "state": "Uttarakhand",
-  "url": "https://ubse.uk.gov.in/",
-  "kind": "School",
-  "tags": "UBSE Class 10 12"
- },
- {
-  "name": "West Bengal Board of Secondary Education",
-  "state": "West Bengal",
-  "url": "https://wbbse.wb.gov.in/",
-  "kind": "School",
-  "tags": "WBBSE Class 10 12"
- },
- {
-  "name": "West Bengal Council of Higher Secondary Education",
-  "state": "West Bengal",
-  "url": "https://wbchse.wb.gov.in/",
-  "kind": "School",
-  "tags": "WBCHSE Class 10 12"
- },
- {
-  "name": "Railway Recruitment Board • Ahmedabad",
-  "state": "Central",
-  "url": "https://www.rrbahmedabad.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Ajmer",
-  "state": "Central",
-  "url": "https://www.rrbajmer.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Bengaluru",
-  "state": "Central",
-  "url": "https://www.rrbbnc.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Bhopal",
-  "state": "Central",
-  "url": "https://www.rrbbhopal.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Bhubaneswar",
-  "state": "Central",
-  "url": "https://www.rrbbbs.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Bilaspur",
-  "state": "Central",
-  "url": "https://www.rrbbilaspur.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Chandigarh",
-  "state": "Central",
-  "url": "https://www.rrbcdg.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Chennai",
-  "state": "Central",
-  "url": "https://www.rrbchennai.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Gorakhpur",
-  "state": "Central",
-  "url": "https://www.rrbgkp.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Guwahati",
-  "state": "Central",
-  "url": "https://www.rrbguwahati.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Jammu-Srinagar",
-  "state": "Central",
-  "url": "https://www.rrbjammu.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Kolkata",
-  "state": "Central",
-  "url": "https://www.rrbkolkata.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Malda",
-  "state": "Central",
-  "url": "https://www.rrbmalda.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Mumbai",
-  "state": "Central",
-  "url": "https://www.rrbmumbai.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Muzaffarpur",
-  "state": "Central",
-  "url": "https://www.rrbmuzaffarpur.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Patna",
-  "state": "Central",
-  "url": "https://www.rrbpatna.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Prayagraj",
-  "state": "Central",
-  "url": "https://www.rrbald.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Ranchi",
-  "state": "Central",
-  "url": "https://www.rrbranchi.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Secunderabad",
-  "state": "Central",
-  "url": "https://www.rrbsecunderabad.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Siliguri",
-  "state": "Central",
-  "url": "https://www.rrbsiliguri.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- },
- {
-  "name": "Railway Recruitment Board • Thiruvananthapuram",
-  "state": "Central",
-  "url": "https://www.rrbthiruvananthapuram.gov.in/",
-  "kind": "Railways",
-  "tags": "RRB NTPC ALP"
- }
+  {
+    "name": "UPSC",
+    "state": "Central",
+    "url": "https://upsc.gov.in/",
+    "kind": "Recruitment",
+    "tags": "UPSC IAS IPS NDA CDS CSE NDA and NA CDS"
+  },
+  {
+    "name": "UPSC Online",
+    "state": "Central",
+    "url": "https://upsconline.nic.in/",
+    "kind": "Recruitment",
+    "tags": "UPSC applications"
+  },
+  {
+    "name": "Staff Selection Commission",
+    "state": "Central",
+    "url": "https://ssc.gov.in/home/notice-board",
+    "kind": "Recruitment",
+    "tags": "SSC CGL; CHSL; MTS; GD; CPO; JE"
+  },
+  {
+    "name": "National Career Service",
+    "state": "Central",
+    "url": "https://www.ncs.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Employment; job listings"
+  },
+  {
+    "name": "Employment News",
+    "state": "Central",
+    "url": "https://employmentnews.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Recruitment advertisements"
+  },
+  {
+    "name": "Indian Railways",
+    "state": "Central",
+    "url": "https://indianrailways.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Railway recruitment"
+  },
+  {
+    "name": "Railway Recruitment Boards application portal",
+    "state": "Central",
+    "url": "https://www.rrbapply.gov.in/#/auth/landing",
+    "kind": "Recruitment",
+    "tags": "RRB railway NTPC Group D ALP"
+  },
+  {
+    "name": "Institute of Banking Personnel Selection",
+    "state": "Central",
+    "url": "https://www.ibps.in/",
+    "kind": "Recruitment",
+    "tags": "IBPS PO; Clerk; SO; RRB"
+  },
+  {
+    "name": "State Bank of India Careers",
+    "state": "Central",
+    "url": "https://sbi.co.in/web/careers",
+    "kind": "Recruitment",
+    "tags": "SBI PO; Clerk; specialist officers"
+  },
+  {
+    "name": "Reserve Bank of India",
+    "state": "Central",
+    "url": "https://www.rbi.org.in/",
+    "kind": "Recruitment",
+    "tags": "RBI Grade B; Assistant; recruitment"
+  },
+  {
+    "name": "RBI Opportunities",
+    "state": "Central",
+    "url": "https://opportunities.rbi.org.in/",
+    "kind": "Recruitment",
+    "tags": "RBI vacancies"
+  },
+  {
+    "name": "NABARD",
+    "state": "Central",
+    "url": "https://www.nabard.org/",
+    "kind": "Recruitment",
+    "tags": "NABARD Grade A; B; development banking"
+  },
+  {
+    "name": "SEBI",
+    "state": "Central",
+    "url": "https://www.sebi.gov.in/",
+    "kind": "Recruitment",
+    "tags": "SEBI Grade A; recruitment"
+  },
+  {
+    "name": "LIC Careers",
+    "state": "Central",
+    "url": "https://licindia.in/",
+    "kind": "Recruitment",
+    "tags": "LIC AAO; ADO; Assistant"
+  },
+  {
+    "name": "GIC Re",
+    "state": "Central",
+    "url": "https://www.gicre.in/",
+    "kind": "Recruitment",
+    "tags": "Insurance recruitment"
+  },
+  {
+    "name": "IRDAI",
+    "state": "Central",
+    "url": "https://irdai.gov.in/",
+    "kind": "Recruitment",
+    "tags": "IRDAI Assistant Manager; recruitment"
+  },
+  {
+    "name": "EPFO",
+    "state": "Central",
+    "url": "https://www.epfindia.gov.in/",
+    "kind": "Recruitment",
+    "tags": "EPFO recruitment"
+  },
+  {
+    "name": "ESIC",
+    "state": "Central",
+    "url": "https://www.esic.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Insurance and medical recruitment"
+  },
+  {
+    "name": "FCI",
+    "state": "Central",
+    "url": "https://fci.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Food Corporation recruitment"
+  },
+  {
+    "name": "ISRO Careers",
+    "state": "Central",
+    "url": "https://www.isro.gov.in/Careers.html",
+    "kind": "Recruitment",
+    "tags": "Scientist; technical; assistant"
+  },
+  {
+    "name": "DRDO Careers",
+    "state": "Central",
+    "url": "https://www.drdo.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Scientist; CEPTAM; technical"
+  },
+  {
+    "name": "CSIR",
+    "state": "Central",
+    "url": "https://www.csir.res.in/",
+    "kind": "Recruitment",
+    "tags": "Research; technical; administrative"
+  },
+  {
+    "name": "BARC",
+    "state": "Central",
+    "url": "https://www.barc.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Scientific officer; technical"
+  },
+  {
+    "name": "Department of Atomic Energy",
+    "state": "Central",
+    "url": "https://dae.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Atomic energy recruitment"
+  },
+  {
+    "name": "Indian Council of Agricultural Research",
+    "state": "Central",
+    "url": "https://icar.org.in/",
+    "kind": "Entrance",
+    "tags": "Agriculture research and recruitment ICAR admissions"
+  },
+  {
+    "name": "NIELIT",
+    "state": "Central",
+    "url": "https://www.nielit.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Scientific; technical; examination services"
+  },
+  {
+    "name": "AIIMS Exams",
+    "state": "Central",
+    "url": "https://www.aiimsexams.ac.in/",
+    "kind": "Entrance",
+    "tags": "INI-CET; nursing; institute recruitment AIIMS INI-CET"
+  },
+  {
+    "name": "Central Reserve Police Force Recruitment",
+    "state": "Central",
+    "url": "https://rect.crpf.gov.in/",
+    "kind": "Recruitment",
+    "tags": "CRPF recruitment"
+  },
+  {
+    "name": "Border Security Force",
+    "state": "Central",
+    "url": "https://rectt.bsf.gov.in/",
+    "kind": "Recruitment",
+    "tags": "BSF recruitment"
+  },
+  {
+    "name": "Indo-Tibetan Border Police",
+    "state": "Central",
+    "url": "https://recruitment.itbpolice.nic.in/",
+    "kind": "Recruitment",
+    "tags": "ITBP recruitment"
+  },
+  {
+    "name": "Central Industrial Security Force",
+    "state": "Central",
+    "url": "https://cisfrectt.cisf.gov.in/",
+    "kind": "Recruitment",
+    "tags": "CISF recruitment"
+  },
+  {
+    "name": "Sashastra Seema Bal",
+    "state": "Central",
+    "url": "https://ssb.gov.in/",
+    "kind": "Recruitment",
+    "tags": "SSB recruitment"
+  },
+  {
+    "name": "Assam Rifles",
+    "state": "Central",
+    "url": "https://www.assamrifles.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Assam Rifles recruitment"
+  },
+  {
+    "name": "Indian Army",
+    "state": "Central",
+    "url": "https://joinindianarmy.nic.in/",
+    "kind": "Recruitment",
+    "tags": "Army; Agniveer; officer entry"
+  },
+  {
+    "name": "Indian Navy",
+    "state": "Central",
+    "url": "https://www.joinindiannavy.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Navy; officer; Agniveer Indian Navy INET"
+  },
+  {
+    "name": "Indian Air Force Agniveervayu",
+    "state": "Central",
+    "url": "https://agnipathvayu.cdac.in/",
+    "kind": "Recruitment",
+    "tags": "Agniveervayu"
+  },
+  {
+    "name": "Indian Air Force",
+    "state": "Central",
+    "url": "https://indianairforce.nic.in/",
+    "kind": "Recruitment",
+    "tags": "Officer and air force recruitment"
+  },
+  {
+    "name": "Indian Coast Guard",
+    "state": "Central",
+    "url": "https://joinindiancoastguard.cdac.in/",
+    "kind": "Recruitment",
+    "tags": "Coast Guard recruitment"
+  },
+  {
+    "name": "National Investigation Agency",
+    "state": "Central",
+    "url": "https://nia.gov.in/",
+    "kind": "Recruitment",
+    "tags": "NIA vacancies"
+  },
+  {
+    "name": "Central Board of Direct Taxes",
+    "state": "Central",
+    "url": "https://incometaxindia.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Income tax department recruitment notices"
+  },
+  {
+    "name": "Central Board of Indirect Taxes and Customs",
+    "state": "Central",
+    "url": "https://www.cbic.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Customs and indirect tax recruitment"
+  },
+  {
+    "name": "Ministry of Home Affairs",
+    "state": "Central",
+    "url": "https://www.mha.gov.in/",
+    "kind": "Recruitment",
+    "tags": "MHA recruitment"
+  },
+  {
+    "name": "Cabinet Secretariat",
+    "state": "Central",
+    "url": "https://cabsec.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Cabinet Secretariat vacancies"
+  },
+  {
+    "name": "NITI Aayog",
+    "state": "Central",
+    "url": "https://www.niti.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Government recruitment"
+  },
+  {
+    "name": "Ministry of External Affairs",
+    "state": "Central",
+    "url": "https://www.mea.gov.in/",
+    "kind": "Recruitment",
+    "tags": "MEA recruitment"
+  },
+  {
+    "name": "Supreme Court of India",
+    "state": "Central",
+    "url": "https://www.sci.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Court recruitment"
+  },
+  {
+    "name": "National Legal Services Authority",
+    "state": "Central",
+    "url": "https://nalsa.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Legal services vacancies"
+  },
+  {
+    "name": "Indian Council of Medical Research",
+    "state": "Central",
+    "url": "https://www.icmr.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Medical research recruitment"
+  },
+  {
+    "name": "National Health Mission",
+    "state": "Central",
+    "url": "https://nhm.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Health programme recruitment"
+  },
+  {
+    "name": "Prasar Bharati",
+    "state": "Central",
+    "url": "https://prasarbharati.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Broadcasting recruitment"
+  },
+  {
+    "name": "National Highways Authority of India",
+    "state": "Central",
+    "url": "https://www.nhai.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Engineering; administration"
+  },
+  {
+    "name": "Central Public Works Department",
+    "state": "Central",
+    "url": "https://cpwd.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Engineering and technical recruitment"
+  },
+  {
+    "name": "Bureau of Indian Standards",
+    "state": "Central",
+    "url": "https://www.bis.gov.in/",
+    "kind": "Recruitment",
+    "tags": "BIS recruitment"
+  },
+  {
+    "name": "Food Safety and Standards Authority of India",
+    "state": "Central",
+    "url": "https://www.fssai.gov.in/",
+    "kind": "Recruitment",
+    "tags": "FSSAI recruitment"
+  },
+  {
+    "name": "National Testing Agency",
+    "state": "Central",
+    "url": "https://nta.ac.in/",
+    "kind": "Entrance",
+    "tags": "NTA CUET JEE NEET UGC NET CMAT"
+  },
+  {
+    "name": "National Institute of Open Schooling",
+    "state": "Central",
+    "url": "https://nios.ac.in/",
+    "kind": "School",
+    "tags": "Education and recruitment notices Class 10 12"
+  },
+  {
+    "name": "Indian Institute of Public Administration",
+    "state": "Central",
+    "url": "https://www.iipa.org.in/",
+    "kind": "Recruitment",
+    "tags": "Training and recruitment"
+  },
+  {
+    "name": "Indian Council of Forestry Research and Education",
+    "state": "Central",
+    "url": "https://icfre.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Forestry recruitment"
+  },
+  {
+    "name": "Indian Bureau of Mines",
+    "state": "Central",
+    "url": "https://ibm.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Mining recruitment"
+  },
+  {
+    "name": "Geological Survey of India",
+    "state": "Central",
+    "url": "https://www.gsi.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Geologist and technical recruitment"
+  },
+  {
+    "name": "Survey of India",
+    "state": "Central",
+    "url": "https://surveyofindia.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Survey and technical recruitment"
+  },
+  {
+    "name": "National Council of Educational Research and Training",
+    "state": "Central",
+    "url": "https://ncert.nic.in/",
+    "kind": "Recruitment",
+    "tags": "Education recruitment"
+  },
+  {
+    "name": "National Institute of Educational Planning and Administration",
+    "state": "Central",
+    "url": "https://niepa.ac.in/",
+    "kind": "Recruitment",
+    "tags": "Education research recruitment"
+  },
+  {
+    "name": "Staff Selection Commission Northern Region",
+    "state": "Central",
+    "url": "https://sscnr.nic.in/",
+    "kind": "Recruitment",
+    "tags": "SSC regional notices"
+  },
+  {
+    "name": "Staff Selection Commission Eastern Region",
+    "state": "Central",
+    "url": "https://sscer.org/",
+    "kind": "Recruitment",
+    "tags": "SSC regional notices"
+  },
+  {
+    "name": "Staff Selection Commission Western Region",
+    "state": "Central",
+    "url": "https://www.sscwr.net/",
+    "kind": "Recruitment",
+    "tags": "SSC regional notices"
+  },
+  {
+    "name": "Staff Selection Commission Southern Region",
+    "state": "Central",
+    "url": "https://www.sscsr.gov.in/",
+    "kind": "Recruitment",
+    "tags": "SSC regional notices"
+  },
+  {
+    "name": "Staff Selection Commission North Western Region",
+    "state": "Central",
+    "url": "https://www.sscnwr.org/",
+    "kind": "Recruitment",
+    "tags": "SSC regional notices"
+  },
+  {
+    "name": "Staff Selection Commission Central Region",
+    "state": "Central",
+    "url": "https://www.ssc-cr.org/",
+    "kind": "Recruitment",
+    "tags": "SSC regional notices"
+  },
+  {
+    "name": "Staff Selection Commission North Eastern Region",
+    "state": "Central",
+    "url": "https://www.sscner.org.in/",
+    "kind": "Recruitment",
+    "tags": "SSC regional notices"
+  },
+  {
+    "name": "Staff Selection Commission Madhya Pradesh Region",
+    "state": "Central",
+    "url": "https://www.sscmpr.org/",
+    "kind": "Recruitment",
+    "tags": "SSC regional notices"
+  },
+  {
+    "name": "Staff Selection Commission Karnataka Kerala Region",
+    "state": "Central",
+    "url": "https://www.ssckkr.kar.nic.in/",
+    "kind": "Recruitment",
+    "tags": "SSC regional notices"
+  },
+  {
+    "name": "Indian Institute of Banking and Finance",
+    "state": "Central",
+    "url": "https://www.iibf.org.in/",
+    "kind": "Professional",
+    "tags": "JAIIB; CAIIB; banking qualifications"
+  },
+  {
+    "name": "National Institute of Securities Markets",
+    "state": "Central",
+    "url": "https://www.nism.ac.in/",
+    "kind": "Professional",
+    "tags": "Securities certification"
+  },
+  {
+    "name": "Institute of Company Secretaries of India",
+    "state": "Central",
+    "url": "https://www.icsi.edu/",
+    "kind": "Professional",
+    "tags": "CS examinations"
+  },
+  {
+    "name": "Institute of Chartered Accountants of India",
+    "state": "Central",
+    "url": "https://www.icai.org/",
+    "kind": "Professional",
+    "tags": "CA examinations"
+  },
+  {
+    "name": "Institute of Cost Accountants of India",
+    "state": "Central",
+    "url": "https://icmai.in/",
+    "kind": "Professional",
+    "tags": "CMA examinations"
+  },
+  {
+    "name": "All India Bar Examination",
+    "state": "Central",
+    "url": "https://www.allindiabarexamination.com/",
+    "kind": "Professional",
+    "tags": "AIBE AIBE"
+  },
+  {
+    "name": "National Board of Examinations in Medical Sciences",
+    "state": "Central",
+    "url": "https://natboard.edu.in/",
+    "kind": "Entrance",
+    "tags": "NEET PG; NEET MDS; medical exams NEET PG NEET MDS"
+  },
+  {
+    "name": "National Institute of Fashion Technology",
+    "state": "Central",
+    "url": "https://www.nift.ac.in/",
+    "kind": "Entrance",
+    "tags": "Fashion entrance and recruitment NIFT Entrance"
+  },
+  {
+    "name": "National Institute of Design Admissions",
+    "state": "Central",
+    "url": "https://admissions.nid.edu/",
+    "kind": "Entrance",
+    "tags": "Design entrance NID DAT"
+  },
+  {
+    "name": "Indian Institute of Science Education and Research Admissions",
+    "state": "Central",
+    "url": "https://www.iiseradmission.in/",
+    "kind": "Entrance",
+    "tags": "IISER admissions IISER Admissions"
+  },
+  {
+    "name": "Andhra Pradesh Public Service Commission",
+    "state": "Andhra Pradesh",
+    "url": "https://psc.ap.gov.in/",
+    "kind": "Public service",
+    "tags": "APPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Arunachal Pradesh Public Service Commission",
+    "state": "Arunachal Pradesh",
+    "url": "https://appsc.gov.in/Index/institute_home/ins/RECINS001",
+    "kind": "Public service",
+    "tags": "APPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Assam Public Service Commission",
+    "state": "Assam",
+    "url": "https://apsc.nic.in/",
+    "kind": "Public service",
+    "tags": "APSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Bihar Public Service Commission",
+    "state": "Bihar",
+    "url": "https://bpsc.bihar.gov.in/",
+    "kind": "Public service",
+    "tags": "BPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Chhattisgarh Public Service Commission",
+    "state": "Chhattisgarh",
+    "url": "https://psc.cg.gov.in/",
+    "kind": "Public service",
+    "tags": "CPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Goa Public Service Commission",
+    "state": "Goa",
+    "url": "https://gpsc.goa.gov.in/",
+    "kind": "Public service",
+    "tags": "GPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Gujarat Public Service Commission",
+    "state": "Gujarat",
+    "url": "https://gpsc.gujarat.gov.in/",
+    "kind": "Public service",
+    "tags": "GPSC PSC State PCS Civil Services Gujarat Administrative Service Class 1 2"
+  },
+  {
+    "name": "Haryana Public Service Commission",
+    "state": "Haryana",
+    "url": "https://hpsc.gov.in/en-us/",
+    "kind": "Public service",
+    "tags": "HPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Himachal Pradesh Public Service Commission",
+    "state": "Himachal Pradesh",
+    "url": "https://hppsc.hp.gov.in/",
+    "kind": "Public service",
+    "tags": "HPPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Jammu and Kashmir Public Service Commission",
+    "state": "Jammu and Kashmir",
+    "url": "https://jkpsc.nic.in/",
+    "kind": "Public service",
+    "tags": "JKPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Jharkhand Public Service Commission",
+    "state": "Jharkhand",
+    "url": "https://www.jpsc.gov.in/",
+    "kind": "Public service",
+    "tags": "JPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Karnataka Public Service Commission",
+    "state": "Karnataka",
+    "url": "https://kpsc.kar.nic.in/",
+    "kind": "Public service",
+    "tags": "KPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Kerala Public Service Commission",
+    "state": "Kerala",
+    "url": "https://www.keralapsc.gov.in/",
+    "kind": "Public service",
+    "tags": "KPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Madhya Pradesh Public Service Commission",
+    "state": "Madhya Pradesh",
+    "url": "https://mppsc.mp.gov.in/",
+    "kind": "Public service",
+    "tags": "MPPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Maharashtra Public Service Commission",
+    "state": "Maharashtra",
+    "url": "https://mpsc.gov.in/home",
+    "kind": "Public service",
+    "tags": "MPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Manipur Public Service Commission",
+    "state": "Manipur",
+    "url": "https://mpscmanipur.gov.in/",
+    "kind": "Public service",
+    "tags": "MPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Meghalaya Public Service Commission",
+    "state": "Meghalaya",
+    "url": "https://mpsc.meghalaya.gov.in/",
+    "kind": "Public service",
+    "tags": "MPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Mizoram Public Service Commission",
+    "state": "Mizoram",
+    "url": "https://mpsc.mizoram.gov.in/",
+    "kind": "Public service",
+    "tags": "MPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Nagaland Public Service Commission",
+    "state": "Nagaland",
+    "url": "https://npsc.nagaland.gov.in/",
+    "kind": "Public service",
+    "tags": "NPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Odisha Public Service Commission",
+    "state": "Odisha",
+    "url": "https://www.opsc.gov.in/Public/OPSC/Default.aspx",
+    "kind": "Public service",
+    "tags": "OPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Punjab Public Service Commission",
+    "state": "Punjab",
+    "url": "https://www.ppsc.gov.in/",
+    "kind": "Public service",
+    "tags": "PPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Rajasthan Public Service Commission",
+    "state": "Rajasthan",
+    "url": "https://rpsc.rajasthan.gov.in/",
+    "kind": "Public service",
+    "tags": "RPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Sikkim Public Service Commission",
+    "state": "Sikkim",
+    "url": "https://spsc.sikkim.gov.in/",
+    "kind": "Public service",
+    "tags": "SPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Tamil Nadu Public Service Commission",
+    "state": "Tamil Nadu",
+    "url": "https://www.tnpsc.gov.in/",
+    "kind": "Public service",
+    "tags": "TNPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Telangana Public Service Commission",
+    "state": "Telangana",
+    "url": "https://www.tgpsc.gov.in/",
+    "kind": "Public service",
+    "tags": "TPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Tripura Public Service Commission",
+    "state": "Tripura",
+    "url": "https://tpsc.tripura.gov.in/",
+    "kind": "Public service",
+    "tags": "TPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Uttar Pradesh Public Service Commission",
+    "state": "Uttar Pradesh",
+    "url": "https://uppsc.up.nic.in/",
+    "kind": "Public service",
+    "tags": "UPPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Uttarakhand Public Service Commission",
+    "state": "Uttarakhand",
+    "url": "https://psc.uk.gov.in/",
+    "kind": "Public service",
+    "tags": "UKPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "West Bengal Public Service Commission",
+    "state": "West Bengal",
+    "url": "https://psc.wb.gov.in/",
+    "kind": "Public service",
+    "tags": "WBPSC PSC State PCS Civil Services"
+  },
+  {
+    "name": "Bihar Staff Selection Commission",
+    "state": "Bihar",
+    "url": "https://bssc.bihar.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Clerical; graduate; state recruitment BSSC Staff selection subordinate services"
+  },
+  {
+    "name": "Bihar Technical Service Commission",
+    "state": "Bihar",
+    "url": "https://btsc.bihar.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Technical; health recruitment"
+  },
+  {
+    "name": "Bihar Police Subordinate Services Commission",
+    "state": "Bihar",
+    "url": "https://bpssc.bihar.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Police SI and subordinate posts"
+  },
+  {
+    "name": "Bihar Central Selection Board of Constable",
+    "state": "Bihar",
+    "url": "https://csbc.bihar.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Police constable recruitment"
+  },
+  {
+    "name": "Bihar School Examination Board",
+    "state": "Bihar",
+    "url": "https://biharboardonline.bihar.gov.in/",
+    "kind": "School",
+    "tags": "Teacher eligibility and school examinations Class 10 12"
+  },
+  {
+    "name": "Bihar Combined Entrance Competitive Examination Board",
+    "state": "Bihar",
+    "url": "https://bceceboard.bihar.gov.in/",
+    "kind": "Entrance",
+    "tags": "BCECE; state entrance"
+  },
+  {
+    "name": "Uttar Pradesh Subordinate Services Selection Commission",
+    "state": "Uttar Pradesh",
+    "url": "https://upsssc.gov.in/",
+    "kind": "Recruitment",
+    "tags": "PET; subordinate recruitment UPSSSC Staff selection subordinate services"
+  },
+  {
+    "name": "Uttar Pradesh Police Recruitment and Promotion Board",
+    "state": "Uttar Pradesh",
+    "url": "https://uppbpb.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Police recruitment"
+  },
+  {
+    "name": "UP Joint Entrance Examination Council",
+    "state": "Uttar Pradesh",
+    "url": "https://jeecup.admissions.nic.in/",
+    "kind": "Entrance",
+    "tags": "Polytechnic entrance"
+  },
+  {
+    "name": "UP NEET counselling",
+    "state": "Uttar Pradesh",
+    "url": "https://upneet.gov.in/",
+    "kind": "Entrance",
+    "tags": "Medical counselling"
+  },
+  {
+    "name": "Rajasthan Staff Selection Board",
+    "state": "Rajasthan",
+    "url": "https://rssb.rajasthan.gov.in/",
+    "kind": "Recruitment",
+    "tags": "State subordinate recruitment RSSB Staff selection subordinate services"
+  },
+  {
+    "name": "Rajasthan Police",
+    "state": "Rajasthan",
+    "url": "https://police.rajasthan.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Police recruitment"
+  },
+  {
+    "name": "Rajasthan Board of Secondary Education",
+    "state": "Rajasthan",
+    "url": "https://rajeduboard.rajasthan.gov.in/",
+    "kind": "School",
+    "tags": "Education and eligibility notices Class 10 12"
+  },
+  {
+    "name": "Madhya Pradesh Employees Selection Board",
+    "state": "Madhya Pradesh",
+    "url": "https://esb.mp.gov.in/",
+    "kind": "Recruitment",
+    "tags": "State recruitment and entrance ESB Staff selection subordinate services"
+  },
+  {
+    "name": "Madhya Pradesh Police",
+    "state": "Madhya Pradesh",
+    "url": "https://mppolice.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Police recruitment"
+  },
+  {
+    "name": "Haryana Staff Selection Commission",
+    "state": "Haryana",
+    "url": "https://hssc.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Group C/D recruitment HSSC Staff selection subordinate services"
+  },
+  {
+    "name": "Haryana CET portal",
+    "state": "Haryana",
+    "url": "https://onetimeregn.haryana.gov.in/",
+    "kind": "Recruitment",
+    "tags": "CET registration; verify current portal"
+  },
+  {
+    "name": "Punjab Subordinate Services Selection Board",
+    "state": "Punjab",
+    "url": "https://sssb.punjab.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Subordinate recruitment SSSB Staff selection subordinate services"
+  },
+  {
+    "name": "Punjab Police Recruitment",
+    "state": "Punjab",
+    "url": "https://www.punjabpolice.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Police recruitment"
+  },
+  {
+    "name": "Maharashtra State CET Cell",
+    "state": "Maharashtra",
+    "url": "https://cetcell.mahacet.org/",
+    "kind": "Entrance",
+    "tags": "MHT CET; professional admissions MHT CET MAH MBA CET"
+  },
+  {
+    "name": "Maharashtra Forest Department",
+    "state": "Maharashtra",
+    "url": "https://mahaforest.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Forest recruitment"
+  },
+  {
+    "name": "Maharashtra Police",
+    "state": "Maharashtra",
+    "url": "https://www.mahapolice.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Police recruitment"
+  },
+  {
+    "name": "Karnataka Examinations Authority",
+    "state": "Karnataka",
+    "url": "https://cetonline.karnataka.gov.in/kea/",
+    "kind": "Recruitment",
+    "tags": "Recruitment Staff selection subordinate services"
+  },
+  {
+    "name": "Karnataka School Examination and Assessment Board",
+    "state": "Karnataka",
+    "url": "https://kseab.karnataka.gov.in/",
+    "kind": "School",
+    "tags": "Education exams Class 10 12"
+  },
+  {
+    "name": "Karnataka State Police",
+    "state": "Karnataka",
+    "url": "https://ksp.karnataka.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Police recruitment"
+  },
+  {
+    "name": "Kerala Commissioner for Entrance Examinations",
+    "state": "Kerala",
+    "url": "https://cee.kerala.gov.in/",
+    "kind": "Entrance",
+    "tags": "KEAM; medical and professional admissions KEAM"
+  },
+  {
+    "name": "Kerala Teacher Eligibility Test",
+    "state": "Kerala",
+    "url": "https://ktet.kerala.gov.in/",
+    "kind": "Recruitment",
+    "tags": "KTET"
+  },
+  {
+    "name": "Kerala High Court",
+    "state": "Kerala",
+    "url": "https://hckrecruitment.keralacourts.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Tamil Nadu Teachers Recruitment Board",
+    "state": "Tamil Nadu",
+    "url": "https://www.trb.tn.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Teacher recruitment"
+  },
+  {
+    "name": "Tamil Nadu Uniformed Services Recruitment Board",
+    "state": "Tamil Nadu",
+    "url": "https://www.tnusrb.tn.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Police and uniformed services"
+  },
+  {
+    "name": "Tamil Nadu Medical Services Recruitment Board",
+    "state": "Tamil Nadu",
+    "url": "https://www.mrb.tn.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Medical recruitment"
+  },
+  {
+    "name": "Telangana EAPCET",
+    "state": "Telangana",
+    "url": "https://eapcet.tgche.ac.in/",
+    "kind": "Entrance",
+    "tags": "Engineering and agriculture entrance; verify current portal TG EAPCET"
+  },
+  {
+    "name": "Andhra Pradesh State Council of Higher Education",
+    "state": "Andhra Pradesh",
+    "url": "https://www.apsche.ap.gov.in/",
+    "kind": "Entrance",
+    "tags": "State entrance tests"
+  },
+  {
+    "name": "Andhra Pradesh EAPCET",
+    "state": "Andhra Pradesh",
+    "url": "https://cets.apsche.ap.gov.in/",
+    "kind": "Entrance",
+    "tags": "Engineering and agriculture entrance AP EAPCET AP ICET"
+  },
+  {
+    "name": "Andhra Pradesh Police",
+    "state": "Andhra Pradesh",
+    "url": "https://appolice.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Police recruitment"
+  },
+  {
+    "name": "Odisha Staff Selection Commission",
+    "state": "Odisha",
+    "url": "https://www.ossc.gov.in/",
+    "kind": "Recruitment",
+    "tags": "State recruitment OSSC Staff selection subordinate services"
+  },
+  {
+    "name": "Odisha Sub-ordinate Staff Selection Commission",
+    "state": "Odisha",
+    "url": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx",
+    "kind": "Recruitment",
+    "tags": "Subordinate recruitment OSSSC Staff selection subordinate services"
+  },
+  {
+    "name": "Odisha Joint Entrance Examination",
+    "state": "Odisha",
+    "url": "https://ojee.nic.in/",
+    "kind": "Entrance",
+    "tags": "OJEE entrance OJEE"
+  },
+  {
+    "name": "West Bengal College Service Commission",
+    "state": "West Bengal",
+    "url": "https://www.wbcsc.org.in/",
+    "kind": "Recruitment",
+    "tags": "Assistant professor and SET"
+  },
+  {
+    "name": "West Bengal Joint Entrance Examinations Board",
+    "state": "West Bengal",
+    "url": "https://wbjeeb.nic.in/",
+    "kind": "Entrance",
+    "tags": "WBJEE and entrance exams WBJEE"
+  },
+  {
+    "name": "Assam State School Education Board",
+    "state": "Assam",
+    "url": "https://asseb.in/",
+    "kind": "School",
+    "tags": "Education and eligibility exams Class 10 12"
+  },
+  {
+    "name": "Jharkhand Staff Selection Commission",
+    "state": "Jharkhand",
+    "url": "https://jssc.nic.in/",
+    "kind": "Recruitment",
+    "tags": "State recruitment JSSC Staff selection subordinate services"
+  },
+  {
+    "name": "Jharkhand Combined Entrance Competitive Examination Board",
+    "state": "Jharkhand",
+    "url": "https://jceceb.jharkhand.gov.in/",
+    "kind": "Entrance",
+    "tags": "State entrance tests"
+  },
+  {
+    "name": "Chhattisgarh Professional Examination Board",
+    "state": "Chhattisgarh",
+    "url": "https://vyapam.cgstate.gov.in/",
+    "kind": "Recruitment",
+    "tags": "CG Vyapam recruitment and entrance VYAPAM Staff selection subordinate services"
+  },
+  {
+    "name": "Chhattisgarh Police",
+    "state": "Chhattisgarh",
+    "url": "https://cgpolice.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Police recruitment"
+  },
+  {
+    "name": "Gujarat Subordinate Service Selection Board",
+    "state": "Gujarat",
+    "url": "https://gsssb.gujarat.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Subordinate recruitment GSSSB Staff selection subordinate services GSSSB"
+  },
+  {
+    "name": "Gujarat Admission Committee for Professional Courses",
+    "state": "Gujarat",
+    "url": "https://acpc.gujarat.gov.in/",
+    "kind": "Entrance",
+    "tags": "Professional course admissions"
+  },
+  {
+    "name": "Goa Staff Selection Commission",
+    "state": "Goa",
+    "url": "https://gssc.goa.gov.in/",
+    "kind": "Recruitment",
+    "tags": "State recruitment GSSC Staff selection subordinate services"
+  },
+  {
+    "name": "Uttarakhand Subordinate Service Selection Commission",
+    "state": "Uttarakhand",
+    "url": "https://sssc.uk.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Subordinate recruitment SSSC Staff selection subordinate services"
+  },
+  {
+    "name": "Uttarakhand Board of Technical Education",
+    "state": "Uttarakhand",
+    "url": "https://ubter.in/",
+    "kind": "Entrance",
+    "tags": "Technical and entrance examinations"
+  },
+  {
+    "name": "Jammu and Kashmir Services Selection Board",
+    "state": "Jammu and Kashmir",
+    "url": "https://jkssb.nic.in/",
+    "kind": "Recruitment",
+    "tags": "State recruitment JKSSB Staff selection subordinate services"
+  },
+  {
+    "name": "Jammu and Kashmir Board of Professional Entrance Examinations",
+    "state": "Jammu and Kashmir",
+    "url": "https://jkbopee.gov.in/",
+    "kind": "Entrance",
+    "tags": "Professional entrance"
+  },
+  {
+    "name": "Delhi Subordinate Services Selection Board",
+    "state": "Delhi",
+    "url": "https://dsssb.delhi.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Delhi government recruitment DSSSB Staff selection subordinate services"
+  },
+  {
+    "name": "Delhi Police",
+    "state": "Delhi",
+    "url": "https://delhipolice.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Police recruitment"
+  },
+  {
+    "name": "Delhi University Admissions",
+    "state": "Delhi",
+    "url": "https://admission.uod.ac.in/",
+    "kind": "Entrance",
+    "tags": "University admission"
+  },
+  {
+    "name": "Puducherry recruitment portal",
+    "state": "Puducherry",
+    "url": "https://recruitment.py.gov.in/",
+    "kind": "Recruitment",
+    "tags": "UT recruitment; verify current portal"
+  },
+  {
+    "name": "Tripura Teachers Recruitment Board",
+    "state": "Tripura",
+    "url": "https://trb.tripura.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Teacher recruitment"
+  },
+  {
+    "name": "Arunachal Pradesh Staff Selection Board",
+    "state": "Arunachal Pradesh",
+    "url": "https://apssb.nic.in/",
+    "kind": "Recruitment",
+    "tags": "State subordinate recruitment APSSB Staff selection subordinate services"
+  },
+  {
+    "name": "Andaman and Nicobar Administration",
+    "state": "Andaman and Nicobar Islands",
+    "url": "https://andaman.gov.in/",
+    "kind": "Recruitment",
+    "tags": "UT recruitment"
+  },
+  {
+    "name": "Lakshadweep Administration",
+    "state": "Lakshadweep",
+    "url": "https://lakshadweep.gov.in/",
+    "kind": "Recruitment",
+    "tags": "UT recruitment"
+  },
+  {
+    "name": "Chandigarh Administration",
+    "state": "Chandigarh",
+    "url": "https://chandigarh.gov.in/",
+    "kind": "Recruitment",
+    "tags": "UT recruitment"
+  },
+  {
+    "name": "Dadra and Nagar Haveli and Daman and Diu Administration",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "url": "https://ddd.gov.in/",
+    "kind": "Recruitment",
+    "tags": "UT recruitment"
+  },
+  {
+    "name": "Ladakh Administration",
+    "state": "Ladakh",
+    "url": "https://ladakh.nic.in/",
+    "kind": "Recruitment",
+    "tags": "UT recruitment"
+  },
+  {
+    "name": "JEE Main",
+    "state": "Central",
+    "url": "https://jeemain.nta.nic.in/",
+    "kind": "Entrance",
+    "tags": "Engineering entrance"
+  },
+  {
+    "name": "NEET UG",
+    "state": "Central",
+    "url": "https://neet.nta.nic.in/",
+    "kind": "Entrance",
+    "tags": "Medical entrance"
+  },
+  {
+    "name": "CUET UG",
+    "state": "Central",
+    "url": "https://cuet.nta.nic.in/",
+    "kind": "Entrance",
+    "tags": "Undergraduate university entrance"
+  },
+  {
+    "name": "CUET PG",
+    "state": "Central",
+    "url": "https://nta.gov.in/exams/cuet-pg/",
+    "kind": "Entrance",
+    "tags": "Postgraduate entrance; exam-specific landing page"
+  },
+  {
+    "name": "UGC NET",
+    "state": "Central",
+    "url": "https://ugcnet.nta.nic.in/",
+    "kind": "Entrance",
+    "tags": "Assistant professor and JRF"
+  },
+  {
+    "name": "CSIR UGC NET",
+    "state": "Central",
+    "url": "https://csirnet.nta.nic.in/",
+    "kind": "Entrance",
+    "tags": "Science research eligibility"
+  },
+  {
+    "name": "JEE Advanced",
+    "state": "Central",
+    "url": "https://jeeadv.ac.in/",
+    "kind": "Entrance",
+    "tags": "IIT entrance"
+  },
+  {
+    "name": "GATE",
+    "state": "Central",
+    "url": "https://gate.iitm.ac.in/",
+    "kind": "Entrance",
+    "tags": "Engineering postgraduate entrance; year-specific portal"
+  },
+  {
+    "name": "IIT JAM",
+    "state": "Central",
+    "url": "https://jam.iitkgp.ac.in/",
+    "kind": "Entrance",
+    "tags": "Science postgraduate entrance; year-specific portal"
+  },
+  {
+    "name": "CAT",
+    "state": "Central",
+    "url": "https://iimcat.ac.in/",
+    "kind": "Entrance",
+    "tags": "Management entrance"
+  },
+  {
+    "name": "CMAT",
+    "state": "Central",
+    "url": "https://nta.gov.in/exams/cmat/",
+    "kind": "Entrance",
+    "tags": "Management entrance; verify current cycle"
+  },
+  {
+    "name": "CLAT",
+    "state": "Central",
+    "url": "https://consortiumofnlus.ac.in/",
+    "kind": "Entrance",
+    "tags": "Law entrance"
+  },
+  {
+    "name": "AILET",
+    "state": "Central",
+    "url": "https://nationallawuniversitydelhi.in/",
+    "kind": "Entrance",
+    "tags": "Law entrance"
+  },
+  {
+    "name": "UCEED",
+    "state": "Central",
+    "url": "https://www.uceed.iitb.ac.in/",
+    "kind": "Entrance",
+    "tags": "Design undergraduate entrance"
+  },
+  {
+    "name": "CEED",
+    "state": "Central",
+    "url": "https://www.ceed.iitb.ac.in/",
+    "kind": "Entrance",
+    "tags": "Design postgraduate entrance"
+  },
+  {
+    "name": "NATA",
+    "state": "Central",
+    "url": "https://www.nata.in/",
+    "kind": "Entrance",
+    "tags": "Architecture aptitude test"
+  },
+  {
+    "name": "GUJCET",
+    "state": "Gujarat",
+    "url": "https://gujcet.gseb.org/",
+    "kind": "Entrance",
+    "tags": "State entrance"
+  },
+  {
+    "name": "TNEA",
+    "state": "Tamil Nadu",
+    "url": "https://www.tneaonline.org/",
+    "kind": "Entrance",
+    "tags": "Engineering admissions"
+  },
+  {
+    "name": "TANCET",
+    "state": "Tamil Nadu",
+    "url": "https://tancet.annauniv.edu/",
+    "kind": "Entrance",
+    "tags": "MBA and MCA entrance"
+  },
+  {
+    "name": "TS ICET",
+    "state": "Telangana",
+    "url": "https://icet.tgche.ac.in/",
+    "kind": "Entrance",
+    "tags": "MBA and MCA entrance; verify current URL"
+  },
+  {
+    "name": "NEST",
+    "state": "Central",
+    "url": "https://www.nestexam.in/",
+    "kind": "Entrance",
+    "tags": "Science undergraduate entrance"
+  },
+  {
+    "name": "CTET",
+    "state": "Central",
+    "url": "https://ctet.nic.in/",
+    "kind": "Entrance",
+    "tags": "CTET teacher eligibility"
+  },
+  {
+    "name": "AFCAT",
+    "state": "Central",
+    "url": "https://afcat.cdac.in/",
+    "kind": "Recruitment",
+    "tags": "Air Force officer entrance"
+  },
+  {
+    "name": "BHU Admissions",
+    "state": "Uttar Pradesh",
+    "url": "https://www.bhu.ac.in/",
+    "kind": "Entrance",
+    "tags": "University admissions Banaras Hindu University"
+  },
+  {
+    "name": "Jamia Millia Islamia Admissions",
+    "state": "Delhi",
+    "url": "https://www.jmi.ac.in/",
+    "kind": "Entrance",
+    "tags": "University admissions"
+  },
+  {
+    "name": "Aligarh Muslim University Admissions",
+    "state": "Uttar Pradesh",
+    "url": "https://www.amu.ac.in/",
+    "kind": "Entrance",
+    "tags": "University admissions"
+  },
+  {
+    "name": "University of Allahabad",
+    "state": "Uttar Pradesh",
+    "url": "https://www.allduniv.ac.in/",
+    "kind": "Entrance",
+    "tags": "University admissions"
+  },
+  {
+    "name": "JNU Admissions",
+    "state": "Delhi",
+    "url": "https://www.jnu.ac.in/",
+    "kind": "Entrance",
+    "tags": "University admissions"
+  },
+  {
+    "name": "TISS Admissions",
+    "state": "Central",
+    "url": "https://admissions.tiss.edu/",
+    "kind": "Entrance",
+    "tags": "University admissions"
+  },
+  {
+    "name": "IGNOU",
+    "state": "Central",
+    "url": "https://www.ignou.ac.in/",
+    "kind": "Entrance",
+    "tags": "Open university admissions"
+  },
+  {
+    "name": "IIM Bangalore Admissions",
+    "state": "Karnataka",
+    "url": "https://www.iimb.ac.in/",
+    "kind": "Entrance",
+    "tags": "Management admissions"
+  },
+  {
+    "name": "IIM Ahmedabad Admissions",
+    "state": "Gujarat",
+    "url": "https://www.iima.ac.in/",
+    "kind": "Entrance",
+    "tags": "Management admissions"
+  },
+  {
+    "name": "IIM Calcutta Admissions",
+    "state": "West Bengal",
+    "url": "https://www.iimcal.ac.in/",
+    "kind": "Entrance",
+    "tags": "Management admissions"
+  },
+  {
+    "name": "IIM Kozhikode Admissions",
+    "state": "Kerala",
+    "url": "https://www.iimk.ac.in/",
+    "kind": "Entrance",
+    "tags": "Management admissions"
+  },
+  {
+    "name": "IIM Lucknow Admissions",
+    "state": "Uttar Pradesh",
+    "url": "https://www.iiml.ac.in/",
+    "kind": "Entrance",
+    "tags": "Management admissions"
+  },
+  {
+    "name": "IIM Indore Admissions",
+    "state": "Madhya Pradesh",
+    "url": "https://www.iimidr.ac.in/",
+    "kind": "Entrance",
+    "tags": "Management admissions"
+  },
+  {
+    "name": "Central Board of Secondary Education",
+    "state": "Central",
+    "url": "https://www.cbse.gov.in/",
+    "kind": "School",
+    "tags": "CBSE Class 10 12"
+  },
+  {
+    "name": "Council for the Indian School Certificate Examinations",
+    "state": "Central",
+    "url": "https://cisce.org/",
+    "kind": "School",
+    "tags": "ICSE ISC CISCE Class 10 12"
+  },
+  {
+    "name": "Board of Secondary Education, Andhra Pradesh",
+    "state": "Andhra Pradesh",
+    "url": "https://bse.ap.gov.in/",
+    "kind": "School",
+    "tags": "BSEAP Class 10 12"
+  },
+  {
+    "name": "Board of Intermediate Education, Andhra Pradesh",
+    "state": "Andhra Pradesh",
+    "url": "https://bie.ap.gov.in/",
+    "kind": "School",
+    "tags": "BIEAP Class 10 12"
+  },
+  {
+    "name": "Chhattisgarh Board of Secondary Education",
+    "state": "Chhattisgarh",
+    "url": "https://cgbse.nic.in/",
+    "kind": "School",
+    "tags": "CGBSE Class 10 12"
+  },
+  {
+    "name": "Goa Board of Secondary and Higher Secondary Education",
+    "state": "Goa",
+    "url": "https://www.gbshse.in/",
+    "kind": "School",
+    "tags": "GBSHSE Class 10 12"
+  },
+  {
+    "name": "Gujarat Secondary and Higher Secondary Education Board",
+    "state": "Gujarat",
+    "url": "https://www.gseb.org/",
+    "kind": "School",
+    "tags": "GSEB Class 10 12"
+  },
+  {
+    "name": "Board of School Education Haryana",
+    "state": "Haryana",
+    "url": "https://bseh.org.in/",
+    "kind": "School",
+    "tags": "BSEH Class 10 12"
+  },
+  {
+    "name": "Himachal Pradesh Board of School Education",
+    "state": "Himachal Pradesh",
+    "url": "https://hpbose.org/",
+    "kind": "School",
+    "tags": "HPBOSE Class 10 12"
+  },
+  {
+    "name": "Jammu and Kashmir Board of School Education",
+    "state": "Jammu and Kashmir",
+    "url": "https://jkbose.nic.in/",
+    "kind": "School",
+    "tags": "JKBOSE Class 10 12"
+  },
+  {
+    "name": "Jharkhand Academic Council",
+    "state": "Jharkhand",
+    "url": "https://jac.jharkhand.gov.in/",
+    "kind": "School",
+    "tags": "JAC Class 10 12"
+  },
+  {
+    "name": "Kerala Pareeksha Bhavan",
+    "state": "Kerala",
+    "url": "https://pareekshabhavan.kerala.gov.in/",
+    "kind": "School",
+    "tags": "SSLC Class 10 12"
+  },
+  {
+    "name": "Directorate of Higher Secondary Education",
+    "state": "Kerala",
+    "url": "https://www.dhsekerala.gov.in/",
+    "kind": "School",
+    "tags": "DHSE Class 10 12"
+  },
+  {
+    "name": "Madhya Pradesh Board of Secondary Education",
+    "state": "Madhya Pradesh",
+    "url": "https://mpbse.nic.in/",
+    "kind": "School",
+    "tags": "MPBSE Class 10 12"
+  },
+  {
+    "name": "Maharashtra State Board of Secondary and Higher Secondary Education",
+    "state": "Maharashtra",
+    "url": "https://mahahsscboard.in/",
+    "kind": "School",
+    "tags": "MSBSHSE Class 10 12"
+  },
+  {
+    "name": "Board of Secondary Education Manipur",
+    "state": "Manipur",
+    "url": "https://bsem.nic.in/",
+    "kind": "School",
+    "tags": "BOSEM Class 10 12"
+  },
+  {
+    "name": "Council of Higher Secondary Education Manipur",
+    "state": "Manipur",
+    "url": "https://cohsem.nic.in/",
+    "kind": "School",
+    "tags": "COHSEM Class 10 12"
+  },
+  {
+    "name": "Meghalaya Board of School Education",
+    "state": "Meghalaya",
+    "url": "https://www.mbose.in/",
+    "kind": "School",
+    "tags": "MBOSE Class 10 12"
+  },
+  {
+    "name": "Mizoram Board of School Education",
+    "state": "Mizoram",
+    "url": "https://www.mbse.edu.in/",
+    "kind": "School",
+    "tags": "MBSE Class 10 12"
+  },
+  {
+    "name": "Nagaland Board of School Education",
+    "state": "Nagaland",
+    "url": "https://nbsenl.edu.in/",
+    "kind": "School",
+    "tags": "NBSE Class 10 12"
+  },
+  {
+    "name": "Board of Secondary Education Odisha",
+    "state": "Odisha",
+    "url": "https://www.bseodisha.ac.in/",
+    "kind": "School",
+    "tags": "BSE Class 10 12"
+  },
+  {
+    "name": "Council of Higher Secondary Education Odisha",
+    "state": "Odisha",
+    "url": "https://chseodisha.nic.in/",
+    "kind": "School",
+    "tags": "CHSE Class 10 12"
+  },
+  {
+    "name": "Punjab School Education Board",
+    "state": "Punjab",
+    "url": "https://www.pseb.ac.in/",
+    "kind": "School",
+    "tags": "PSEB Class 10 12"
+  },
+  {
+    "name": "Directorate of Government Examinations",
+    "state": "Tamil Nadu",
+    "url": "https://www.dge.tn.gov.in/",
+    "kind": "School",
+    "tags": "DGE Class 10 12"
+  },
+  {
+    "name": "Directorate of Government Examinations",
+    "state": "Telangana",
+    "url": "https://bse.telangana.gov.in/",
+    "kind": "School",
+    "tags": "SSC Class 10 12"
+  },
+  {
+    "name": "Telangana Board of Intermediate Education",
+    "state": "Telangana",
+    "url": "https://tgbie.cgg.gov.in/",
+    "kind": "School",
+    "tags": "TGBIE Class 10 12"
+  },
+  {
+    "name": "Tripura Board of Secondary Education",
+    "state": "Tripura",
+    "url": "https://tbse.tripura.gov.in/",
+    "kind": "School",
+    "tags": "TBSE Class 10 12"
+  },
+  {
+    "name": "Uttar Pradesh Madhyamik Shiksha Parishad",
+    "state": "Uttar Pradesh",
+    "url": "https://upmsp.edu.in/",
+    "kind": "School",
+    "tags": "UPMSP Class 10 12"
+  },
+  {
+    "name": "Uttarakhand Board of School Education",
+    "state": "Uttarakhand",
+    "url": "https://ubse.uk.gov.in/",
+    "kind": "School",
+    "tags": "UBSE Class 10 12"
+  },
+  {
+    "name": "West Bengal Board of Secondary Education",
+    "state": "West Bengal",
+    "url": "https://wbbse.wb.gov.in/",
+    "kind": "School",
+    "tags": "WBBSE Class 10 12"
+  },
+  {
+    "name": "West Bengal Council of Higher Secondary Education",
+    "state": "West Bengal",
+    "url": "https://wbchse.wb.gov.in/",
+    "kind": "School",
+    "tags": "WBCHSE Class 10 12"
+  },
+  {
+    "name": "Railway Recruitment Board • Ahmedabad",
+    "state": "Central",
+    "url": "https://www.rrbahmedabad.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Ajmer",
+    "state": "Central",
+    "url": "https://www.rrbajmer.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Bengaluru",
+    "state": "Central",
+    "url": "https://www.rrbbnc.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Bhopal",
+    "state": "Central",
+    "url": "https://www.rrbbhopal.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Bhubaneswar",
+    "state": "Central",
+    "url": "https://www.rrbbbs.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Bilaspur",
+    "state": "Central",
+    "url": "https://www.rrbbilaspur.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Chandigarh",
+    "state": "Central",
+    "url": "https://www.rrbcdg.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Chennai",
+    "state": "Central",
+    "url": "https://www.rrbchennai.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Gorakhpur",
+    "state": "Central",
+    "url": "https://www.rrbgkp.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Guwahati",
+    "state": "Central",
+    "url": "https://www.rrbguwahati.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Jammu-Srinagar",
+    "state": "Central",
+    "url": "https://www.rrbjammu.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Kolkata",
+    "state": "Central",
+    "url": "https://www.rrbkolkata.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Malda",
+    "state": "Central",
+    "url": "https://www.rrbmalda.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Mumbai",
+    "state": "Central",
+    "url": "https://www.rrbmumbai.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Muzaffarpur",
+    "state": "Central",
+    "url": "https://www.rrbmuzaffarpur.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Patna",
+    "state": "Central",
+    "url": "https://www.rrbpatna.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Prayagraj",
+    "state": "Central",
+    "url": "https://www.rrbald.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Ranchi",
+    "state": "Central",
+    "url": "https://www.rrbranchi.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Secunderabad",
+    "state": "Central",
+    "url": "https://www.rrbsecunderabad.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Siliguri",
+    "state": "Central",
+    "url": "https://www.rrbsiliguri.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "Railway Recruitment Board • Thiruvananthapuram",
+    "state": "Central",
+    "url": "https://www.rrbthiruvananthapuram.gov.in/",
+    "kind": "Railways",
+    "tags": "RRB NTPC ALP"
+  },
+  {
+    "name": "OJAS Gujarat",
+    "state": "Gujarat",
+    "url": "https://ojas.gujarat.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Recruitment Staff selection subordinate services"
+  },
+  {
+    "name": "Himachal Pradesh Rajya Chayan Aayog HPRCA",
+    "state": "Himachal Pradesh",
+    "url": "https://hprca.hp.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Recruitment Staff selection subordinate services"
+  },
+  {
+    "name": "West Bengal School Service Commission",
+    "state": "West Bengal",
+    "url": "https://www.westbengalssc.com/",
+    "kind": "Recruitment",
+    "tags": "Recruitment Staff selection subordinate services"
+  },
+  {
+    "name": "Meghalaya Recruitment",
+    "state": "Meghalaya",
+    "url": "https://meghalaya.gov.in/recruitment",
+    "kind": "Recruitment",
+    "tags": "Recruitment Staff selection subordinate services"
+  },
+  {
+    "name": "Nagaland Staff Selection Board NSSB",
+    "state": "Nagaland",
+    "url": "https://nssb.nagaland.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Recruitment Staff selection subordinate services"
+  },
+  {
+    "name": "Ladakh Staff Selection Board",
+    "state": "Ladakh",
+    "url": "https://lssssb.ladakh.gov.in/",
+    "kind": "Recruitment",
+    "tags": "Recruitment Staff selection subordinate services"
+  },
+  {
+    "name": "Gujarat High Court",
+    "state": "Gujarat",
+    "url": "https://gujarathighcourt.nic.in/currentopenings",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Gujarat High Court OJAS",
+    "state": "Gujarat",
+    "url": "https://hc-ojas.gujarat.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Court staff recruitment OJAS"
+  },
+  {
+    "name": "Rajasthan High Court",
+    "state": "Rajasthan",
+    "url": "https://hcraj.nic.in/hcraj/recruitment.php",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Allahabad High Court",
+    "state": "Uttar Pradesh",
+    "url": "https://www.allahabadhighcourt.in/calendar/job.html",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Patna High Court",
+    "state": "Bihar",
+    "url": "https://patnahighcourt.gov.in/Recruitments.aspx",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Madhya Pradesh High Court",
+    "state": "Madhya Pradesh",
+    "url": "https://mphc.gov.in/recruitment-result",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Bombay High Court",
+    "state": "Maharashtra",
+    "url": "https://bombayhighcourt.nic.in/recruitment.php",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Bombay High Court",
+    "state": "Goa",
+    "url": "https://bombayhighcourt.nic.in/recruitment.php",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Bombay High Court",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "url": "https://bombayhighcourt.nic.in/recruitment.php",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Orissa High Court",
+    "state": "Odisha",
+    "url": "https://www.orissahighcourt.nic.in/recruitment/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Punjab and Haryana High Court",
+    "state": "Punjab",
+    "url": "https://highcourtchd.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Punjab and Haryana High Court",
+    "state": "Haryana",
+    "url": "https://highcourtchd.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Punjab and Haryana High Court",
+    "state": "Chandigarh",
+    "url": "https://highcourtchd.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Calcutta High Court",
+    "state": "West Bengal",
+    "url": "https://www.calcuttahighcourt.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Calcutta High Court",
+    "state": "Andaman and Nicobar Islands",
+    "url": "https://www.calcuttahighcourt.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Delhi High Court",
+    "state": "Delhi",
+    "url": "https://delhihighcourt.nic.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Madras High Court",
+    "state": "Tamil Nadu",
+    "url": "https://www.mhc.tn.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Madras High Court",
+    "state": "Puducherry",
+    "url": "https://www.mhc.tn.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Kerala High Court",
+    "state": "Lakshadweep",
+    "url": "https://hckrecruitment.keralacourts.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Uttarakhand High Court",
+    "state": "Uttarakhand",
+    "url": "https://highcourtofuttarakhand.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Karnataka High Court",
+    "state": "Karnataka",
+    "url": "https://judiciary.karnataka.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Andhra Pradesh High Court",
+    "state": "Andhra Pradesh",
+    "url": "https://aphc.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Telangana High Court",
+    "state": "Telangana",
+    "url": "https://tshc.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Jharkhand High Court",
+    "state": "Jharkhand",
+    "url": "https://jharkhandhighcourt.nic.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Chhattisgarh High Court",
+    "state": "Chhattisgarh",
+    "url": "https://highcourt.cg.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Gauhati High Court",
+    "state": "Assam",
+    "url": "https://ghconline.gov.in/index.php/recruitment/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Gauhati High Court",
+    "state": "Nagaland",
+    "url": "https://ghconline.gov.in/index.php/recruitment/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Gauhati High Court",
+    "state": "Mizoram",
+    "url": "https://ghconline.gov.in/index.php/recruitment/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Gauhati High Court",
+    "state": "Arunachal Pradesh",
+    "url": "https://ghconline.gov.in/index.php/recruitment/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Meghalaya High Court",
+    "state": "Meghalaya",
+    "url": "https://meghalayahighcourt.nic.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Tripura High Court",
+    "state": "Tripura",
+    "url": "https://thc.nic.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Manipur High Court",
+    "state": "Manipur",
+    "url": "https://hcmimphal.nic.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Sikkim High Court",
+    "state": "Sikkim",
+    "url": "https://hcs.gov.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "Himachal Pradesh High Court",
+    "state": "Himachal Pradesh",
+    "url": "https://hphighcourt.nic.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "J&K and Ladakh High Court",
+    "state": "Jammu and Kashmir",
+    "url": "https://jkhighcourt.nic.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "J&K and Ladakh High Court",
+    "state": "Ladakh",
+    "url": "https://jkhighcourt.nic.in/",
+    "kind": "Judiciary",
+    "tags": "Judiciary Civil Judge Judicial Services District Judge High Court"
+  },
+  {
+    "name": "GSECL",
+    "state": "Gujarat",
+    "url": "https://www.gsecl.in/career/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "GETCO",
+    "state": "Gujarat",
+    "url": "https://www.getcogujarat.com/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "GUVNL",
+    "state": "Gujarat",
+    "url": "https://www.guvnl.com/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "Gujarat Mineral Development Corporation GMDC",
+    "state": "Gujarat",
+    "url": "https://www.gmdcltd.com/careers/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "Punjab State Power Corporation PSPCL",
+    "state": "Punjab",
+    "url": "https://www.pspcl.in/Recruitment",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "MSEDCL",
+    "state": "Maharashtra",
+    "url": "https://www.mahadiscom.in/en/career/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "MAHATRANSCO",
+    "state": "Maharashtra",
+    "url": "https://www.mahatransco.in/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "UPPCL",
+    "state": "Uttar Pradesh",
+    "url": "https://www.uppcl.org/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "BSPHCL",
+    "state": "Bihar",
+    "url": "https://www.bsphcl.co.in/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "WBSEDCL",
+    "state": "West Bengal",
+    "url": "https://www.wbsedcl.in/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "KPTCL",
+    "state": "Karnataka",
+    "url": "https://kptcl.karnataka.gov.in/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "OPTCL",
+    "state": "Odisha",
+    "url": "https://optcl.co.in/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "APDCL",
+    "state": "Assam",
+    "url": "https://www.apdcl.org/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "KSEB",
+    "state": "Kerala",
+    "url": "https://kseb.in/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "HVPNL",
+    "state": "Haryana",
+    "url": "https://hvpn.org.in/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "MPPGCL",
+    "state": "Madhya Pradesh",
+    "url": "https://www.mppgcl.mp.gov.in/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "Singareni Collieries SCCL",
+    "state": "Telangana",
+    "url": "https://scclmines.com/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "Rajasthan Power Companies",
+    "state": "Rajasthan",
+    "url": "https://energy.rajasthan.gov.in/",
+    "kind": "State PSU",
+    "tags": "State PSU Public sector recruitment"
+  },
+  {
+    "name": "NTPC Limited",
+    "state": "Central",
+    "url": "https://careers.ntpc.co.in/",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "NHPC",
+    "state": "Central",
+    "url": "https://www.nhpcindia.com/",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "BHEL",
+    "state": "Central",
+    "url": "https://careers.bhel.in/",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "BEL",
+    "state": "Central",
+    "url": "https://bel-india.in/job-notifications/",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "ONGC",
+    "state": "Central",
+    "url": "https://ongcindia.com/web/eng/career/recruitment-notice",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "Power Grid PGCIL",
+    "state": "Central",
+    "url": "https://www.powergrid.in/job-opportunities",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "IOCL",
+    "state": "Central",
+    "url": "https://iocl.com/latest-job-opening",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "GAIL",
+    "state": "Central",
+    "url": "https://gailonline.com/CRApplyingGail.html",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "SAIL",
+    "state": "Central",
+    "url": "https://sailcareers.com/",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "Coal India",
+    "state": "Central",
+    "url": "https://www.coalindia.in/career-cil/jobs-coal-india/",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "NLC India",
+    "state": "Central",
+    "url": "https://www.nlcindia.in/",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "HAL",
+    "state": "Central",
+    "url": "https://hal-india.co.in/",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "BPCL",
+    "state": "Central",
+    "url": "https://www.bharatpetroleum.in/careers/job-openings.aspx",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "HPCL",
+    "state": "Central",
+    "url": "https://www.hindustanpetroleum.com/job-openings",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "Oil India",
+    "state": "Central",
+    "url": "https://www.oil-india.com/current-openings",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "RITES",
+    "state": "Central",
+    "url": "https://www.rites.com/Career",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  },
+  {
+    "name": "ECIL",
+    "state": "Central",
+    "url": "https://www.ecil.co.in/jobs.html",
+    "kind": "Central PSU",
+    "tags": "Central PSU Public sector recruitment"
+  }
 ]

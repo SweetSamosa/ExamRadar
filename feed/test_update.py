@@ -105,8 +105,22 @@ class Checks(unittest.TestCase):
         boards=json.loads(DIRECTORY.read_text(encoding="utf8"))
         self.assertEqual(len({r['state'] for r in boards}-{'Central'}),36)
         self.assertEqual(sum(r['kind']=='Public service' for r in boards),29)
-        self.assertEqual(len(boards),len({r['url'] for r in boards}))
+        self.assertEqual(len(boards),len({(r['state'],r['url']) for r in boards}))
         self.assertTrue(all(r['url'].startswith('https://') for r in boards))
+
+        for u in {r['url'] for r in boards}:
+            shared=[b for b in boards if b['url']==u]
+            if len(shared)>1:self.assertTrue(all(b['kind']=='Judiciary' for b in shared))
+        self.assertEqual(len({r['state'] for r in boards if r['kind']=='Judiciary'}-{'Central'}),36)
+
+    def test_recruitment(self):
+        from recruitment import notices
+        b=dict(name='GSECL',state='Gujarat',kind='State PSU',tags='',url='https://www.gsecl.in/career/')
+        html='<a href="/jobs2026.pdf">Recruitment of Trainee Engineers</a>'
+        rows=notices(b,html+html.replace('/jobs','https://example.org/jobs'),2026)
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]['stage'],'Notice')
+        self.assertEqual(rows[0]['sector'],'State PSU')
 
     def test_compressed_feed(self):
         self.assertEqual(decode(gzip.compress(b'Official notice'),8),b'Official')

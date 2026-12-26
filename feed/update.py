@@ -110,6 +110,8 @@ def main():
     discover(result,old)
     supplement(result,json.loads((ROOT/'feed/official_cache.json').read_text(encoding='utf8')))
     enrich_links(result,old)
+    from recruitment import extend
+    extend(result,old)
     append_entrances(result)
     enrich_guides(result,old)
     print(len(result['items']),result['health'],issues)
