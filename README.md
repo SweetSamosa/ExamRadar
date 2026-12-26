@@ -9,6 +9,7 @@ A Flutter web pilot for Indian entrance and recruitment exams. No paid API or Fi
 python -m pip install -r feed/requirements.txt
 python feed/test_update.py
 dart test/status_test.dart
+dart test/exams_test.dart
 python feed/update.py
 flutter pub get
 flutter run -d chrome
@@ -16,7 +17,7 @@ flutter run -d chrome
 
 ## Firebase data flow
 
-The web client reads the public notices and boards documents in the default Firestore database of examradar-686ed. Firebase Hosting has not been deployed. To build a separate local copy, run `flutter build web` and serve build/web over HTTP. No cloud credential is required for readers. The preview's local server serves only the app, assets and fallback files. It never runs the collectors on a user's device.
+The web client reads the public notices and boards documents in the default Firestore database of examradar-686ed. The [public app](https://examradar-686ed.web.app/) uses Firebase Hosting. To build a separate local copy, run `flutter build web` and serve build/web over HTTP. No cloud credential is required for readers. The preview's local server serves only the app, assets and fallback files. It never runs the collectors on a user's device.
 
 The client checks the notice version every 15 minutes while running. It downloads the full snapshot only when the version changes. Boards are checked at startup and on manual refresh. If a request fails, the app uses its cached snapshot or packaged data. LIVE badges disappear after 12 hours without fresh data. Profiles and saved notices remain in browser storage. Reminders are calendar exports and must be reimported after a deadline change.
 
@@ -26,17 +27,19 @@ The project is on the Firebase free tier. Monitor [usage](https://console.fireba
 
 ## Using the app
 
-Choose student or job seeker, education level and geographic preferences. Exams opens on All, with Central, each state and union territory, and category filters. For you applies the saved profile to open applications. Select Live for confirmed open application windows and Notices for other updates. Boards lists 262 portals, including the [UPSC state commissions directory](https://cms.upsc.gov.in/state-public-service-commissions/). Home searches all notices and boards.
+Exams opens on For you with the saved qualification and region. Students start on College entrance, or Other for below Class 10. Job seekers start on Jobs. Switch tracks to explore a different category. Enable Include unspecified qualifications to see notices with missing education requirements. All, Live and Notices use the manual region selector. Home searches across categories.
+
+Cards show registration, exam date announcement, admit card release and result milestones. Green segments mark recorded updates. Missing evidence stays gray. Remind me downloads a calendar event with a display alarm. Import it on the device where you want the alert.
 
 LIVE refers to applications, not the date of the written exam. Timing uses IST. If an exact cutoff is unavailable, the closing day displays Check closing time. Fees can be due before or after the application closes. Always confirm corrections, eligibility, fees and the actual application status on the official portal.
 
 ## Coverage and limitations
 
-The collectors use the NTA archive, Bihar PSC, state PSC pages, central recruitment and entrance portals, district recruitment tables, and additional authority-specific parsers. Publisher listings from Sarkari Result, IndGovtJobs, SarkariExam and GovExamTracker are separately labelled. A reported date does not qualify for LIVE. Coverage varies when authorities publish through JavaScript, documents change, sites are unavailable, or dates require manual review. A portal in Boards does not guarantee a currently open application. A notice is not necessarily a separate exam. Similar notices from different sources can overlap.
+The collectors use the NTA archive, Bihar PSC, state PSC pages, central recruitment and entrance portals, district recruitment tables, and additional authority-specific parsers. Discovery sources are retained in the public feed for auditing. The interface displays only authority links and indicates unconfirmed reports. A reported date does not qualify for LIVE. Coverage varies when authorities publish through JavaScript, documents change, sites are unavailable, or dates require manual review. A portal in Boards does not guarantee a currently open application. A notice is not necessarily a separate exam. Similar notices from different sources can overlap.
 
 ### Railway, SSC, IBPS and Army
 
-Search for Railway RRB, SSC, IBPS or Indian Army. Use All or Notices to see updates that lack confirmed application dates. The supporting link on reports from SarkariExam and GovExamTracker goes to the authority’s portal for manual confirmation. Website reports can describe the same exam or an older cycle. Their presence does not confirm that registration is open.
+Search for Railway RRB, SSC, IBPS or Indian Army. Use All or Notices to see updates that lack confirmed application dates. Details shows official documents and portal links when available. A pending link means no recognised official destination was found. Website reports can describe the same exam or an older cycle. Their presence does not confirm that registration is open.
 
 The scheduled collector uses Playwright with installed Google Chrome for the public SSC notice board and RRB Apply landing page. A local collector needs Chrome and the packages in feed/requirements.txt for those two sources. The preview needs neither Chrome nor Playwright to read Firebase. When the runner cannot read these official pages, feed/official_cache.json can supply manually checked SSC and IBPS notices for up to three days from the recorded check. These copies cannot trigger LIVE. SSC links open the board with a text fragment. Railway updates are skipped when the portal says no advertisement is live. IBPS recruitment pages are discovered from the home page. Publisher coverage includes Army recruiting news. Short Service Commission and Staff Selection Commission are separate, as are IBPS regional rural banks and Railway Recruitment Boards.
 

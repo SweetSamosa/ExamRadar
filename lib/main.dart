@@ -3,6 +3,7 @@
 import 'dart:async';
 
 import 'status.dart';
+import 'exams.dart';
 
 import 'dart:convert';
 import 'dart:html' as html;
@@ -43,7 +44,7 @@ class _Board extends State<Board> {
   List<RowData> directory = [];
   String filterState = 'All regions', kind = 'All types', term = '';
   bool directoryError = false;
-  String area = 'All regions', track = 'All categories';
+  String area = 'All regions', track = 'Jobs';
   int limit = 24;
   bool online = false;
   static const cloud =
@@ -206,6 +207,7 @@ class _Board extends State<Board> {
         level = p[1];
         scope = p[2];
         region = p[3];
+        applyProfile();
         ready = true;
       }
       if (cache['feed'] != null) data = jsonDecode(cache['feed']!);
@@ -302,6 +304,8 @@ class _Board extends State<Board> {
             .first
             .replaceAll(RegExp('[-:]'), '') +
         'Z';
+    final links = officialLinks(i, authorityHosts);
+    final subject = headline(i).replaceAll(RegExp(r'[\\\r\n;,]'), ' ');
     final event = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
@@ -311,9 +315,9 @@ class _Board extends State<Board> {
       'DTSTAMP:${stamp(DateTime.now())}',
       'DTSTART:${stamp(time)}',
       'DTEND:${stamp(time.add(const Duration(minutes: 15)))}',
-      'SUMMARY:Check ${i['site']} notice - ${i['stage']}',
+      'SUMMARY:ExamRadar - $subject',
       'DESCRIPTION:Review the official notice before applying.',
-      'URL:${i['url']}',
+      if (links.isNotEmpty) 'URL:${links.keys.first}',
       'BEGIN:VALARM',
       'ACTION:DISPLAY',
       'DESCRIPTION:Check exam notice',
@@ -327,7 +331,7 @@ class _Board extends State<Board> {
       html.Blob([utf8.encode(event)], 'text/calendar;charset=utf-8'),
     );
     html.AnchorElement(href: url)
-      ..download = 'ExamRadar-${i['site']}.ics'
+      ..download = 'ExamRadar-reminder.ics'
       ..click();
     Timer(const Duration(seconds: 10), () => html.Url.revokeObjectUrl(url));
     ScaffoldMessenger.of(context).showSnackBar(
@@ -339,155 +343,288 @@ class _Board extends State<Board> {
     );
   }
 
+  Set<String> get authorityHosts =>
+      directory.map((b) => Uri.parse(b['url']).host).toSet();
+  String caption(RowData i) {
+    if (!publisher(i)) return i['site'];
+    final parts = i['name'].toString().split(' • ');
+    if (parts.length > 1) return parts.first;
+    final urls = officialLinks(i, authorityHosts);
+    return urls.isEmpty
+        ? examTrack(i)
+        : Uri.parse(urls.keys.first).host.replaceFirst('www.', '');
+  }
+
+  String headline(RowData i) {
+    final n = i['name'].toString();
+    final parts = n.split(' • ');
+    final name = parts.length > 1 && parts.first == caption(i)
+        ? parts.skip(1).join(' • ')
+        : n;
+    return name
+        .replaceAll(RegExp(r'\s*[–-]?\s*Apply Here$', caseSensitive: false), '')
+        .trim();
+  }
+
+  String dateLabel(dynamic value) {
+    final d = DateTime.tryParse('$value');
+    return d == null ? '$value' : nice(d);
+  }
+
+  List<String?> progress(RowData i) {
+    final values = milestones(i, now);
+    final id = i['id'];
+    if (id is String && !id.startsWith('http') && !publisher(i)) {
+      for (final other in data?['items'] ?? []) {
+        if (other['site'] != i['site'] || other['id'] != id) continue;
+        final updates = milestones(other, now);
+        for (int k = 0; k < 4; k++) {
+          values[k] ??= updates[k];
+        }
+      }
+    }
+    if (data?['results']?[id] != null) values[3] = data!['results'][id];
+    return values;
+  }
+
+  Widget timeline(RowData i) {
+    final values = progress(i);
+    return Row(
+      children: [
+        for (int k = 0; k < 4; k++)
+          Expanded(
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 2),
+              child: Column(
+                children: [
+                  Container(
+                    height: 5,
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(5),
+                      color: values[k] == null
+                          ? const Color(0xffe0e9e6)
+                          : accent,
+                    ),
+                  ),
+                  const SizedBox(height: 7),
+                  FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Text(
+                      stages[k],
+                      style: TextStyle(
+                        fontSize: 11,
+                        fontWeight: FontWeight.w600,
+                        color: values[k] == null
+                            ? const Color(0xff647773)
+                            : accent,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+      ],
+    );
+  }
+
+  Future<void> chooseReminder(RowData i) async {
+    final local = DateTime.now();
+    final end =
+        DateTime.tryParse("${i['deadline'] ?? ''}")?.toLocal() ??
+        DateTime.tryParse("${i['close']}T23:59:00+05:30")?.toLocal();
+    final before = end?.subtract(const Duration(days: 1));
+    final tomorrow = DateTime(local.year, local.month, local.day + 1, 9);
+    final task = await showModalBottomSheet<String>(
+      context: context,
+      showDragHandle: true,
+      isScrollControlled: true,
+      builder: (c) => SafeArea(
+        child: SingleChildScrollView(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(22, 0, 22, 22),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                heading('Add a reminder'),
+                const SizedBox(height: 8),
+                Text(headline(i), maxLines: 2, overflow: TextOverflow.ellipsis),
+                const SizedBox(height: 12),
+                if (before != null && before.isAfter(local) && active(i))
+                  ListTile(
+                    leading: const Icon(Icons.event_available),
+                    title: const Text('One day before closing'),
+                    subtitle: Text(
+                      '${nice(before)} · ${TimeOfDay.fromDateTime(before).format(c)}',
+                    ),
+                    onTap: () => Navigator.pop(c, 'before'),
+                  ),
+                ListTile(
+                  leading: const Icon(Icons.wb_sunny_outlined),
+                  title: const Text('Tomorrow at 9 AM'),
+                  subtitle: Text(nice(tomorrow)),
+                  onTap: () => Navigator.pop(c, 'tomorrow'),
+                ),
+                ListTile(
+                  leading: const Icon(Icons.edit_calendar_outlined),
+                  title: const Text('Pick a date and time'),
+                  onTap: () => Navigator.pop(c, 'custom'),
+                ),
+                const Text(
+                  'Times use your device clock. Import the downloaded calendar file to activate the alert.',
+                  style: TextStyle(color: Colors.black54, fontSize: 13),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+    if (task == null || !mounted) return;
+    DateTime when = task == 'before' ? before! : tomorrow;
+    if (task == 'custom') {
+      final day = await showDatePicker(
+        context: context,
+        initialDate: tomorrow,
+        firstDate: local,
+        lastDate: DateTime(local.year + 5),
+      );
+      if (day == null || !mounted) return;
+      final time = await showTimePicker(
+        context: context,
+        initialTime: const TimeOfDay(hour: 9, minute: 0),
+      );
+      if (time == null || !mounted) return;
+      when = DateTime(day.year, day.month, day.day, time.hour, time.minute);
+    }
+    if (!when.isAfter(DateTime.now())) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Choose a time in the future.')),
+      );
+      return;
+    }
+    remind(i, when);
+  }
+
   Future<void> details(RowData i) async {
+    final links = officialLinks(i, authorityHosts);
+    final values = progress(i);
+    final end = DateTime.tryParse('${i['deadline']}')
+        ?.toUtc()
+        .add(const Duration(minutes: 330));
     await showDialog<void>(
       context: context,
       builder: (c) => AlertDialog(
-        backgroundColor: Colors.white,
+        insetPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 28),
         scrollable: true,
+        backgroundColor: Colors.white,
         title: Text(
-          '${i['site']}  /  ${i['stage']}',
-          style: const TextStyle(color: accent, fontSize: 17),
+          '${caption(i)} · ${i['state']}',
+          style: const TextStyle(color: accent, fontSize: 15),
         ),
         content: SizedBox(
-          width: 490,
+          width: 475,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
                 i['title'],
                 style: const TextStyle(
-                  fontSize: 20,
-                  height: 1.3,
-                  fontWeight: FontWeight.bold,
                   color: ink,
+                  fontWeight: FontWeight.w700,
+                  fontSize: 18,
+                  height: 1.3,
                 ),
               ),
-              const SizedBox(height: 16),
-              if (i['stage'] == 'Applications')
+              const SizedBox(height: 14),
+              if (publisher(i))
+                const Text(
+                  'Unconfirmed update. Check the official notice for dates and eligibility.',
+                ),
+              if (!publisher(i))
                 Text(
-                  active(i) ? 'LIVE  •  Applications open' : status(i),
+                  status(i),
                   style: const TextStyle(
-                    fontWeight: FontWeight.bold,
                     color: accent,
-                  ),
-                ),
-              Text(i['status'] ?? 'Official listing • Dates not reviewed'),
-              if (i['reportedClose'] != null)
-                Text(
-                  "Reported deadline • ${nice(DateTime.parse(i['reportedClose']))}",
-                ),
-              if (i['close'] != null) ...[
-                const SizedBox(height: 12),
-                Text(
-                  "Applications  ${i['opens']} – ${i['close']}\nPayment deadline  ${i['pay'] ?? 'See official notice'}\nExam  ${i['exam'] ?? 'Check the official schedule'}",
-                  style: const TextStyle(
-                    height: 1.6,
                     fontWeight: FontWeight.w600,
                   ),
                 ),
-                if (i['deadline'] == null)
-                  Text(i['detail'], style: const TextStyle(height: 1.5)),
-                const SizedBox(height: 10),
-                Text(i['eligibility'] ?? ''),
-                if (i['apply'] != null)
-                  TextButton(
-                    onPressed: () =>
-                        html.window.open(i['apply'], '_blank', 'noopener'),
-                    child: const Text('Official application portal ↗'),
-                  ),
-              ],
-              if (i['secondary'] != null)
-                TextButton(
-                  onPressed: () =>
-                      html.window.open(i['secondary'], '_blank', 'noopener'),
-                  child: const Text('Compare on Sarkari Result ↗'),
-                ),
-              if (i['deadline'] != null) ...[
-                const SizedBox(height: 12),
+              if (i['status'] == 'Stale' ||
+                  (i['status'] ?? '').toString().startsWith('Cached'))
+                const Text('Saved copy. Check for changes.'),
+              if (i['reportedClose'] != null)
+                Text("Unconfirmed deadline · ${dateLabel(i['reportedClose'])}"),
+              if (i['opens'] != null)
+                Text("Registration opens · ${dateLabel(i['opens'])}"),
+              if (i['close'] != null)
                 Text(
-                  'Regular deadline · ${nice(DateTime.parse(i['deadline']).add(const Duration(minutes: 330)))} · ${DateTime.parse(i['deadline']).toUtc().add(const Duration(minutes: 330)).toIso8601String().substring(11, 16)} IST',
-                  style: const TextStyle(fontWeight: FontWeight.bold),
+                  "Apply by · ${dateLabel(i['close'])}${end == null ? '' : ' · ${end.toIso8601String().substring(11, 16)} IST'}",
                 ),
-                const SizedBox(height: 8),
-                Text(i['detail'], style: const TextStyle(height: 1.5)),
-              ],
-              const Divider(height: 32),
-              const Text(
-                'Calendar reminder',
-                style: TextStyle(fontWeight: FontWeight.bold),
-              ),
-              const Text(
-                'Import the downloaded event. Later date changes require a new import.',
-              ),
-              Wrap(
-                spacing: 8,
-                children: [
-                  if (active(i) && i['deadline'] != null)
-                    for (final n in [7, 1])
-                      if (DateTime.parse(i['deadline'])
-                          .subtract(Duration(days: n))
-                          .isAfter(DateTime.now()))
-                        ActionChip(
-                          label: Text(
-                            n == 1 ? '1 day before' : '7 days before',
-                          ),
-                          onPressed: () => remind(
-                            i,
-                            DateTime.parse(i['deadline'])
-                                .subtract(Duration(days: n)),
-                          ),
-                        ),
-                  ActionChip(
-                    label: const Text('Choose date'),
-                    onPressed: () async {
-                      final day = await showDatePicker(
-                        context: c,
-                        firstDate: DateTime.now(),
-                        lastDate: DateTime.now().add(
-                          const Duration(days: 1095),
-                        ),
-                      );
-                      if (day == null || !c.mounted) return;
-                      final time = await showTimePicker(
-                        context: c,
-                        initialTime: const TimeOfDay(hour: 9, minute: 0),
-                      );
-                      if (time == null || !mounted) return;
-                      final dt = DateTime(
-                        day.year,
-                        day.month,
-                        day.day,
-                        time.hour,
-                        time.minute,
-                      );
-                      if (dt.isAfter(DateTime.now())) {
-                        remind(i, dt);
-                      } else if (c.mounted) {
-                        showDialog<void>(
-                          context: c,
-                          builder: (ctx) => AlertDialog(
-                            content: const Text('Choose a future time.'),
-                            actions: [
-                              TextButton(
-                                onPressed: () => Navigator.pop(ctx),
-                                child: const Text('OK'),
-                              ),
-                            ],
-                          ),
-                        );
-                      }
-                    },
+              if (i['pay'] != null)
+                Text("Fee payment · ${dateLabel(i['pay'])}"),
+              for (final field in ['exam', 'detail', 'eligibility'])
+                if (i[field] != null && !publisher(i))
+                  Padding(
+                    padding: const EdgeInsets.only(top: 8),
+                    child: Text(i[field], style: const TextStyle(height: 1.4)),
                   ),
-                ],
-              ),
-              for (final url in i['sources'] ?? [])
-                if (url != i['url'])
-                  TextButton(
-                    onPressed: () =>
-                        html.window.open(url, '_blank', 'noopener'),
-                    child: const Text('Supporting source'),
+              const Divider(height: 30),
+              for (int k = 0; k < 4; k++)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 8),
+                  child: Row(
+                    children: [
+                      Icon(
+                        values[k] == null
+                            ? Icons.radio_button_unchecked
+                            : Icons.check_circle,
+                        size: 17,
+                        color: values[k] == null ? Colors.black38 : accent,
+                      ),
+                      const SizedBox(width: 7),
+                      Text(stages[k]),
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: Text(
+                          values[k] == null
+                              ? 'Unconfirmed'
+                              : dateLabel(values[k]),
+                          textAlign: TextAlign.end,
+                          style: const TextStyle(fontSize: 13),
+                        ),
+                      ),
+                    ],
                   ),
+                ),
+              const Divider(height: 28),
+              if (links.isEmpty)
+                const Text(
+                  'Official link pending. Check the Boards tab for the organising body.',
+                ),
+              for (final entry in links.entries)
+                ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  dense: true,
+                  title: Text(
+                    entry.value,
+                    style: const TextStyle(
+                      color: accent,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  subtitle: Text(
+                    entry.key.split('://').last.split('#').first,
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                  ),
+                  trailing: const Icon(Icons.open_in_new, size: 18),
+                  onTap: () => html.window.open(
+                    entry.key,
+                    '_blank',
+                    'noopener,noreferrer',
+                  ),
+                ),
             ],
           ),
         ),
@@ -497,22 +634,160 @@ class _Board extends State<Board> {
             child: const Text('Close'),
           ),
           FilledButton.icon(
-            onPressed: () => html.window.open(i['url'], '_blank', 'noopener'),
-            icon: const Icon(Icons.open_in_new, size: 16),
-            label: Text(
-              i['sourceType'] == 'publisher'
-                  ? 'Publisher listing'
-                  : 'Official notice',
-            ),
+            icon: const Icon(Icons.notifications_none, size: 18),
+            label: const Text('Remind me'),
+            onPressed: () {
+              Navigator.pop(c);
+              chooseReminder(i);
+            },
           ),
         ],
       ),
     );
   }
 
+  Widget tile(RowData i) {
+    final live = active(i);
+    final bookmarked = saved.containsKey(i['url']);
+    final label = live
+        ? 'LIVE'
+        : publisher(i)
+        ? 'Check dates'
+        : status(i);
+    final subtitle =
+        i['close'] != null &&
+            !stale &&
+            status(i) != 'Closed' &&
+            status(i) != 'Check updates'
+        ? "Closes ${dateLabel(i['close'])}"
+        : examTrack(i);
+    return Material(
+      color: Colors.white,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(20),
+        side: const BorderSide(color: Color(0xffdfeae6)),
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: () => details(i),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 8, 12, 6),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  if (['NTA', 'BPSC'].contains(i['site'])) ...[
+                    Image.network(
+                      "${i['site'].toLowerCase()}.png",
+                      width: 26,
+                      height: 26,
+                      errorBuilder: (_, __, ___) => const SizedBox.shrink(),
+                    ),
+                    const SizedBox(width: 8),
+                  ],
+                  Expanded(
+                    child: Text(
+                      "${caption(i)}  ·  ${i['state']}",
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        color: accent,
+                        fontWeight: FontWeight.w600,
+                        fontSize: 12,
+                      ),
+                    ),
+                  ),
+                  IconButton(
+                    tooltip: bookmarked ? 'Remove bookmark' : 'Save exam',
+                    onPressed: () => toggle(i),
+                    icon: Icon(
+                      bookmarked ? Icons.bookmark : Icons.bookmark_border,
+                      color: accent,
+                      size: 21,
+                    ),
+                  ),
+                ],
+              ),
+              SizedBox(
+                height: 48,
+                child: Text(
+                  headline(i),
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                    color: ink,
+                    fontSize: 18,
+                    height: 1.25,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ),
+              const SizedBox(height: 7),
+              Row(
+                children: [
+                  Flexible(
+                    child: Container(
+                      decoration: BoxDecoration(
+                        color: live ? accent : mint,
+                        borderRadius: BorderRadius.circular(7),
+                      ),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 8,
+                        vertical: 4,
+                      ),
+                      child: Text(
+                        label,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          fontSize: 11,
+                          fontWeight: FontWeight.w700,
+                          color: live ? Colors.white : ink,
+                        ),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 10),
+                  Text(
+                    subtitle,
+                    style: const TextStyle(
+                      fontSize: 12,
+                      color: ink,
+                      fontWeight: FontWeight.w500,
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 18),
+              timeline(i),
+              const SizedBox(height: 8),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  TextButton.icon(
+                    onPressed: () => chooseReminder(i),
+                    icon: const Icon(Icons.notifications_none, size: 18),
+                    label: const Text('Remind me'),
+                  ),
+                  TextButton(
+                    onPressed: () => details(i),
+                    child: const Text('Details  ↗'),
+                  ),
+                ],
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
   final searchKey = GlobalKey();
   int page = 1, step = 0, level = -1;
-  String role = '', scope = '', region = '', mode = 'All';
+  String role = '', scope = '', region = '', mode = 'For you';
+  bool unknown = false;
+  List<dynamic>? original;
   bool ready = false;
   final levels = [
     'Below Class 10',
@@ -538,19 +813,23 @@ class _Board extends State<Board> {
     setState(() {
       ready = true;
       page = 1;
-      mode = 'All';
+      applyProfile();
     });
   }
 
+  void applyProfile() {
+    mode = 'For you';
+    track = role == 'Student'
+        ? (level == 0 ? 'Other' : 'College entrance')
+        : 'Jobs';
+    area = 'All regions';
+    unknown = false;
+    limit = 24;
+  }
+
   bool matches(RowData i) =>
-      (role == 'Student'
-          ? i['category'] == 'Entrance'
-          : i['category'] == 'Jobs') &&
-      level >= (i['level'] ?? 0) &&
-      (i['state'] == 'Central'
-          ? scope != 'State'
-          : scope != 'Central' &&
-                (region == 'All states' || region == i['state']));
+      profileMatch(i, level, scope, region, unknown: unknown);
+
   bool expired(RowData i) {
     final result = data?['results']?[i['id']] ?? i['resultDate'];
     return result != null &&
@@ -636,7 +915,14 @@ class _Board extends State<Board> {
                   const Spacer(),
                   if (ready)
                     IconButton(
-                      onPressed: () => setState(() => page = 1),
+                      onPressed: () => setState(() {
+                        final p = original!;
+                        role = p[0];
+                        level = p[1];
+                        scope = p[2];
+                        region = p[3];
+                        page = 1;
+                      }),
                       icon: const Icon(Icons.close),
                     ),
                 ],
@@ -731,7 +1017,7 @@ class _Board extends State<Board> {
                   ),
                 const SizedBox(height: 12),
                 const Text(
-                  'All shows nationwide listings. For you uses your preferences. Live shows confirmed application windows.',
+                  'Your exams will open with these filters. You can browse other exams anytime.',
                   style: TextStyle(color: Colors.black54),
                 ),
               ],
@@ -773,167 +1059,6 @@ class _Board extends State<Board> {
     );
   }
 
-  Widget tile(RowData i) {
-    final open = active(i);
-    final savedHere = saved.containsKey(i['url']);
-    return Material(
-      color: Colors.white,
-      borderRadius: BorderRadius.circular(20),
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(
-        onTap: () => details(i),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(18, 12, 14, 16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
-                children: [
-                  if (['NTA', 'BPSC'].contains(i['site']))
-                    Flexible(
-                      child: Image.network(
-                        "${i['site'].toLowerCase()}.png",
-                        width: i['site'] == 'NTA' ? 120 : 45,
-                        height: 44,
-                        fit: BoxFit.contain,
-                        alignment: Alignment.centerLeft,
-                        errorBuilder: (_, a, b) => Text(i['site']),
-                      ),
-                    )
-                  else
-                    Expanded(
-                      child: Text(
-                        i['site'],
-                        style: const TextStyle(
-                          color: ink,
-                          fontWeight: FontWeight.bold,
-                        ),
-                      ),
-                    ),
-                  if (['NTA', 'BPSC'].contains(i['site']))
-                    const SizedBox(width: 8),
-                  if (open)
-                    Tooltip(
-                      message: 'Applications are open',
-                      child: Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 9,
-                          vertical: 5,
-                        ),
-                        decoration: BoxDecoration(
-                          color: const Color(0xff067445),
-                          borderRadius: BorderRadius.circular(24),
-                        ),
-                        child: const Row(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            Icon(Icons.circle, size: 7, color: Colors.white),
-                            SizedBox(width: 5),
-                            Text(
-                              'LIVE',
-                              style: TextStyle(
-                                color: Colors.white,
-                                letterSpacing: 1,
-                                fontWeight: FontWeight.w800,
-                                fontSize: 11,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                    ),
-                  const SizedBox(width: 4),
-                  IconButton(
-                    tooltip: savedHere ? 'Remove from saved' : 'Add to saved',
-                    icon: Icon(
-                      savedHere ? Icons.bookmark : Icons.bookmark_add_outlined,
-                      color: accent,
-                    ),
-                    onPressed: () => toggle(i),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 9),
-              Text(
-                "${i['state']}   /   ${i['category']}",
-                style: const TextStyle(
-                  fontSize: 12,
-                  color: accent,
-                  fontWeight: FontWeight.w600,
-                ),
-              ),
-              const SizedBox(height: 5),
-              Text(
-                i['name'] ?? i['site'],
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(
-                  fontSize: 21,
-                  fontWeight: FontWeight.bold,
-                  color: ink,
-                  height: 1.15,
-                ),
-              ),
-              const SizedBox(height: 5),
-              Text(
-                i['title'],
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(fontSize: 13, color: Colors.black54),
-              ),
-              const SizedBox(height: 12),
-              if (i['reportedClose'] != null)
-                Text(
-                  "Reported deadline • ${nice(DateTime.parse(i['reportedClose']))}",
-                  style: const TextStyle(
-                    color: Color(0xff915826),
-                    fontSize: 13,
-                  ),
-                ),
-              if (open && i['pay'] != null && i['pay'] != i['close'])
-                Text(
-                  "Pay by ${nice(DateTime.parse(i['pay']))}",
-                  style: const TextStyle(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w600,
-                    color: Color(0xff92572a),
-                  ),
-                ),
-              Row(
-                children: [
-                  Flexible(
-                    child: Container(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 10,
-                        vertical: 5,
-                      ),
-                      decoration: BoxDecoration(
-                        color: open ? mint : bg,
-                        borderRadius: BorderRadius.circular(10),
-                      ),
-                      child: Text(
-                        open
-                            ? "Apply by ${nice(DateTime.parse(i['close']))}"
-                            : status(i),
-                        style: const TextStyle(
-                          color: ink,
-                          fontWeight: FontWeight.w600,
-                          fontSize: 13,
-                        ),
-                      ),
-                    ),
-                  ),
-                  const SizedBox(width: 10),
-                  const Icon(Icons.arrow_outward, size: 19, color: accent),
-                ],
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-
   @override
   Widget build(BuildContext context) {
     if (!ready || page == 4) return Scaffold(body: SafeArea(child: setup()));
@@ -954,20 +1079,20 @@ class _Board extends State<Board> {
                           ? q != '' &&
                                 [
                                   i['title'],
-                                  i['site'],
+                                  caption(i),
                                   i['name'],
                                   i['state'],
                                   i['category'],
                                 ].join(' ').toLowerCase().contains(q)
-                          : mode == 'For you'
-                          ? active(i) && matches(i)
-                          : (area == 'All regions' || i['state'] == area) &&
-                                (track == 'All categories' ||
-                                    i['category'] == track) &&
-                                (mode == 'All' ||
-                                    (mode == 'Live'
-                                        ? active(i)
-                                        : !active(i))))),
+                          : examTrack(i) == track &&
+                                (mode == 'For you'
+                                    ? matches(i) && status(i) != 'Closed'
+                                    : (area == 'All regions' ||
+                                              i['state'] == area) &&
+                                          (mode == 'All' ||
+                                              (mode == 'Live'
+                                                  ? active(i)
+                                                  : !active(i)))))),
             )
             .toList();
     int rank(RowData i) => active(i)
@@ -1011,7 +1136,10 @@ class _Board extends State<Board> {
     final form = TextField(
       key: searchKey,
       controller: search,
-      onChanged: (v) => setState(() => q = v.trim().toLowerCase()),
+      onChanged: (v) => setState(() {
+        q = v.trim().toLowerCase();
+        limit = 24;
+      }),
       decoration: InputDecoration(
         prefixIcon: const Icon(Icons.search),
         hintText: 'Search exams and organising bodies',
@@ -1032,18 +1160,13 @@ class _Board extends State<Board> {
               ),
       ),
     );
-    final unavailable =
-        (data?['health'] as Map?)?.entries
-            .where((e) => e.value == null)
-            .map((e) => e.key)
-            .join(', ') ??
-        '';
     return Scaffold(
       bottomNavigationBar: NavigationBar(
         backgroundColor: Colors.white,
         indicatorColor: mint,
         selectedIndex: page,
         onDestinationSelected: (v) => setState(() {
+          if (v == 4) original = [role, level, scope, region];
           page = v;
           limit = 24;
           step = 0;
@@ -1172,32 +1295,46 @@ class _Board extends State<Board> {
                         ),
                       ],
                       if (page == 1) ...[
-                        const SizedBox(height: 10),
-                        Text(
-                          '${results.length} listings   •   ${results.where(active).length} live   •   ${online ? "Firebase" : "Saved snapshot"}',
-                          style: const TextStyle(
-                            color: accent,
-                            fontWeight: FontWeight.w600,
+                        const SizedBox(height: 14),
+                        SegmentedButton<String>(
+                          style: SegmentedButton.styleFrom(
+                            selectedBackgroundColor: ink,
+                            selectedForegroundColor: Colors.white,
+                            padding: const EdgeInsets.symmetric(horizontal: 6),
+                            textStyle: const TextStyle(
+                              fontSize: 13,
+                              fontWeight: FontWeight.w600,
+                            ),
                           ),
+                          showSelectedIcon: false,
+                          segments: [
+                            for (final name in tracks)
+                              ButtonSegment(
+                                value: name,
+                                label: Text(name, textAlign: TextAlign.center),
+                              ),
+                          ],
+                          selected: {track},
+                          onSelectionChanged: (v) => setState(() {
+                            track = v.first;
+                            limit = 24;
+                          }),
                         ),
-                        const SizedBox(height: 8),
+                        const SizedBox(height: 10),
                         Wrap(
-                          spacing: 7,
+                          spacing: 6,
                           children: [
                             for (final s in [
-                              'All',
                               'For you',
+                              'All',
                               'Live',
                               'Notices',
                             ])
                               ChoiceChip(
                                 showCheckmark: false,
-                                selectedColor: ink,
-                                labelStyle: TextStyle(
-                                  color: mode == s ? Colors.white : ink,
-                                ),
-                                label: Text(s),
                                 selected: mode == s,
+                                label: Text(s),
+                                selectedColor: mint,
                                 onSelected: (_) => setState(() {
                                   mode = s;
                                   limit = 24;
@@ -1205,70 +1342,103 @@ class _Board extends State<Board> {
                               ),
                           ],
                         ),
-                      ],
-                      const SizedBox(height: 12),
-                      if (page == 1 && mode != 'For you') ...[
-                        Row(
-                          children: [
-                            Expanded(
-                              child: selectFilter(
-                                area,
-                                [
-                                  'All regions',
-                                  'Central',
-                                  ...regions.skip(1),
-                                  'Other',
+                        if (mode == 'For you') ...[
+                          Row(
+                            children: [
+                              Expanded(
+                                child: Text(
+                                  "${levels[level]}  ·  ${scope == 'Central'
+                                      ? 'Central'
+                                      : scope == 'State'
+                                      ? region
+                                      : 'Central + $region'}",
+                                  style: const TextStyle(
+                                    color: ink,
+                                    fontWeight: FontWeight.w500,
+                                  ),
+                                ),
+                              ),
+                              TextButton(
+                                onPressed: () => setState(() {
+                                  original = [role, level, scope, region];
+                                  page = 4;
+                                  step = 0;
+                                }),
+                                child: const Text('Edit'),
+                              ),
+                            ],
+                          ),
+                          if (all.any(
+                            (i) =>
+                                examTrack(i) == track &&
+                                (i['level'] ?? 0) == 0 &&
+                                profileMatch(
+                                  i,
+                                  level,
+                                  scope,
+                                  region,
+                                  unknown: true,
+                                ),
+                          ))
+                            InkWell(
+                              onTap: () => setState(() {
+                                unknown = !unknown;
+                                limit = 24;
+                              }),
+                              child: Row(
+                                children: [
+                                  Icon(
+                                    unknown
+                                        ? Icons.check_box
+                                        : Icons.check_box_outline_blank,
+                                    size: 20,
+                                    color: accent,
+                                  ),
+                                  const SizedBox(width: 8),
+                                  const Expanded(
+                                    child: Text(
+                                      'Include unspecified qualifications',
+                                      style: TextStyle(
+                                        fontSize: 13,
+                                        color: ink,
+                                      ),
+                                    ),
+                                  ),
                                 ],
-                                (v) {
-                                  area = v;
-                                  limit = 24;
-                                },
                               ),
                             ),
-                            const SizedBox(width: 10),
-                            Expanded(
-                              child: selectFilter(
-                                track,
-                                ['All categories', 'Jobs', 'Entrance'],
-                                (v) {
-                                  track = v;
-                                  limit = 24;
-                                },
-                              ),
-                            ),
-                          ],
-                        ),
-                        const SizedBox(height: 10),
+                        ] else ...[
+                          const SizedBox(height: 8),
+                          selectFilter(
+                            area,
+                            [
+                              'All regions',
+                              'Central',
+                              ...regions.skip(1),
+                              'Other',
+                            ],
+                            (s) {
+                              area = s;
+                              limit = 24;
+                            },
+                          ),
+                        ],
+                        const SizedBox(height: 14),
                         Text(
-                          mode == 'Live' ? 'LIVE means applications are open.' : 'Check dates means the listing needs official confirmation.',
+                          "${results.length} listings  ·  ${results.where(active).length} live",
                           style: const TextStyle(
-                            color: Colors.black54,
+                            color: accent,
+                            fontWeight: FontWeight.w600,
                             fontSize: 13,
                           ),
                         ),
-                        if (area != 'All regions' && area != 'Other')
-                          TextButton.icon(
-                            onPressed: () => setState(() {
-                              page = 3;
-                              filterState = area;
-                              kind = 'All types';
-                              term = '';
-                            }),
-                            icon: const Icon(Icons.account_balance_outlined),
-                            label: Text('Browse $area portals'),
-                          ),
                       ],
-                      if (message != '' || stale || unavailable != '')
+                      if (message != '' || stale && !busy)
                         Text(
-                          "$message ${stale ? 'Refresh needed. Open dates hidden.' : ''} ${unavailable.isEmpty ? '' : 'Unavailable: $unavailable'}",
+                          "$message ${stale && !busy ? 'Refresh needed. Open dates hidden.' : ''}",
                           style: const TextStyle(color: Colors.deepOrange),
                         ),
-                      if (page == 1 && mode == 'For you')
-                        const Text(
-                          'LIVE means applications are open. Matches use your education level. Check subject, age and experience rules before applying.',
-                          style: TextStyle(color: Colors.black54, fontSize: 13),
-                        ),
-                      const SizedBox(height: 16),
+                      const SizedBox(height: 14),
                       if (results.isEmpty && boards.isEmpty && !busy)
                         Padding(
                           padding: const EdgeInsets.symmetric(vertical: 44),
@@ -1285,7 +1455,7 @@ class _Board extends State<Board> {
                                     ? 'Tap the bookmark on a card to save it.'
                                     : page == 0 || page == 3
                                     ? 'No matches found.'
-                                    : 'No confirmed openings match this view.',
+                                    : 'No matching exams yet. Try another region or check for updates later.',
                                 textAlign: TextAlign.center,
                               ),
                               if (page == 1)
@@ -1293,34 +1463,45 @@ class _Board extends State<Board> {
                                   onPressed: () => setState(() {
                                     mode = 'All';
                                     area = 'All regions';
-                                    track = 'All categories';
+                                    limit = 24;
                                   }),
-                                  child: const Text('Browse all notices'),
+                                  child: const Text('Browse all regions'),
                                 ),
                             ],
                           ),
                         ),
-                      LayoutBuilder(
-                        builder: (c, b) {
-                          final count = b.maxWidth > 850
-                              ? 3
-                              : b.maxWidth > 590
-                              ? 2
-                              : 1;
-                          return Wrap(
-                            spacing: 14,
-                            runSpacing: 14,
-                            children: [
-                              for (final i in visible)
-                                SizedBox(
-                                  width:
-                                      (b.maxWidth - 14 * (count - 1)) / count,
-                                  child: tile(i),
-                                ),
-                            ],
-                          );
-                        },
-                      ),
+                      for (final group in (page == 1 ? [track] : tracks))
+                        if (visible.any((i) => examTrack(i) == group)) ...[
+                          if (page != 1)
+                            Padding(
+                              padding: const EdgeInsets.symmetric(vertical: 10),
+                              child: heading(group),
+                            ),
+                          LayoutBuilder(
+                            builder: (c, b) {
+                              final count = b.maxWidth > 850
+                                  ? 3
+                                  : b.maxWidth > 590
+                                  ? 2
+                                  : 1;
+                              return Wrap(
+                                spacing: 14,
+                                runSpacing: 14,
+                                children: [
+                                  for (final i in visible.where(
+                                    (r) => examTrack(r) == group,
+                                  ))
+                                    SizedBox(
+                                      width:
+                                          (b.maxWidth - 14 * (count - 1)) /
+                                          count,
+                                      child: tile(i),
+                                    ),
+                                ],
+                              );
+                            },
+                          ),
+                        ],
                       const SizedBox(height: 18),
                       if (results.length > limit)
                         OutlinedButton(
