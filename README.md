@@ -10,6 +10,7 @@ python -m pip install -r feed/requirements.txt
 python feed/test_update.py
 dart test/status_test.dart
 dart test/exams_test.dart
+dart test/groups_test.dart
 python feed/update.py
 flutter pub get
 flutter run -d chrome
@@ -34,6 +35,14 @@ Entrance exam discovery reads public indexes from Shiksha, Collegedunia and Agla
 Cards show registration, exam date announcement, admit card release and result milestones. Green segments mark recorded updates. Missing evidence stays gray. Remind me downloads a calendar event with a display alarm. Import it on the device where you want the alert.
 
 LIVE refers to applications, not the date of the written exam. Timing uses IST. If an exact cutoff is unavailable, the closing day displays Check closing time. Fees can be due before or after the application closes. Always confirm corrections, eligibility, fees and the actual application status on the official portal.
+
+## Exam cards and following updates
+
+Save a card to follow the exam on this browser. On startup, on manual refresh and every 15 minutes while the app is running, the client compares the latest feed with saved exams. New notices and changes to tracked dates appear as a badge on Saved. Opening the card marks its updates read. Device notifications are separate calendar imports. Saved exams stay local to this browser.
+
+Each entrance guide has an identifier for the exam and programme. The app combines matching authority notices and application records with that guide. Separate UG and PG routes retain distinct identifiers. Recruitment notices are grouped when they share an exam cycle or an identifiable recruitment number. A record without a reliable match can remain separate. Raw feed rows are inputs, so feed row counts are higher than the number of cards.
+
+The scheduled collector checks the authority pages in feed/entrances.json and the dedicated pages in feed/guide_updates.py. Reviewed documents and dates are stored in feed/guide_notes.json. The dated snapshot in feed/guide_snapshot.json covers intermittent outages. Saved copies of notices remain available for up to 60 days from their last sighting. Publication of a form, correction link or old result on a portal alone does not open registration. Always confirm exact dates in the linked document.
 
 ## Coverage and limitations
 

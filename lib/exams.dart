@@ -57,6 +57,9 @@ Map<String, String> officialLinks(Exam i, Set<String> hosts) {
         !(hosts.contains(u.host) ||
             const {
               'www.ibps.in',
+              'www.admissions.nid.edu',
+              'www.natboard.edu.in',
+              'webmail.natboard.edu.in',
               'ibpsreg.ibps.in',
               'ibps.in',
               'www.pspcl.in',

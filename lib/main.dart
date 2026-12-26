@@ -4,6 +4,7 @@ import 'dart:async';
 
 import 'status.dart';
 import 'exams.dart';
+import 'groups.dart';
 
 import 'dart:convert';
 import 'dart:html' as html;
@@ -194,6 +195,7 @@ class _Board extends State<Board> {
     );
   }
 
+  List<RowData> cards = [];
   final saved = <String, RowData>{};
   final search = TextEditingController();
   @override
@@ -211,10 +213,17 @@ class _Board extends State<Board> {
         applyProfile();
         ready = true;
       }
-      if (cache['feed'] != null) data = jsonDecode(cache['feed']!);
-      for (final i in jsonDecode(cache['saved'] ?? '[]')) {
-        saved[recordKey(i)] = i;
+      if (cache['feed'] != null) {
+        data = jsonDecode(cache['feed']!);
+        cards = groupCards(
+          List<RowData>.from(data!['items']),
+          data!['results'] ?? {},
+        );
       }
+      for (final i in jsonDecode(cache['saved'] ?? '[]')) {
+        saved[examKey(i)] = i;
+      }
+      if (cards.isNotEmpty) refreshSaved(saved, cards, now);
     } catch (_) {
       message = 'Browser storage is unavailable.';
     }
@@ -259,13 +268,8 @@ class _Board extends State<Board> {
       }
       final RowData d = jsonDecode(raw);
       if (!mounted) return;
-      for (final i in d['items']) {
-        if (saved.containsKey(recordKey(i))) saved[recordKey(i)] = i;
-      }
-      for (final i in saved.values) {
-        if (!d['items'].any((r) => recordKey(r) == recordKey(i)))
-          i['status'] = 'Stale';
-      }
+      cards = groupCards(List<RowData>.from(d['items']), d['results'] ?? {});
+      refreshSaved(saved, cards, now);
       data = d;
       saved.removeWhere((k, i) => expired(i));
       message = online ? '' : 'Offline copy • Firebase unavailable';
@@ -290,10 +294,10 @@ class _Board extends State<Board> {
   String status(RowData i) => windowStatus(i, DateTime.now(), fresh: !stale);
   bool active(RowData i) => status(i) == 'LIVE';
   void toggle(RowData i) => setState(() {
-    if (saved.containsKey(recordKey(i))) {
-      saved.remove(recordKey(i));
+    if (saved.containsKey(examKey(i))) {
+      saved.remove(examKey(i));
     } else {
-      saved[recordKey(i)] = i;
+      saved[examKey(i)] = {...i, 'readVersion': revision(i)};
     }
     persist();
   });
@@ -375,17 +379,34 @@ class _Board extends State<Board> {
 
   List<String?> progress(RowData i) {
     final values = milestones(i, now);
-    final id = i['id'];
-    if (id is String && !id.startsWith('http') && !publisher(i)) {
-      for (final other in data?['items'] ?? []) {
-        if (other['site'] != i['site'] || other['id'] != id) continue;
-        final updates = milestones(other, now);
-        for (int k = 0; k < 4; k++) {
-          values[k] ??= updates[k];
-        }
+    final nextCycle = now.month >= 9 ? now.year + 1 : now.year;
+    for (final n in noticesOf(i)) {
+      if (n['unverified'] == true ||
+          n['archive'] == true ||
+          n['cached'] == true)
+        continue;
+      final t = n['title'].toString();
+      if (i['sourceType'] == 'guide' && !t.contains(nextCycle.toString()))
+        continue;
+      if (RegExp(
+        r'inviting online application|extension of (?:the )?(?:registration|last date.*application)|re-opening of correction window',
+        caseSensitive: false,
+      ).hasMatch(t)) {
+        values[0] ??= 'Announced';
       }
+      final next = milestones(n, now);
+      for (int k = 0; k < 4; k++) {
+        values[k] ??= next[k];
+      }
+      if (n['stage'] == 'Result' &&
+          RegExp(
+            r'declaration of (?:the )?result|result(?:s)? (?:announced|declared)|declares the result',
+            caseSensitive: false,
+          ).hasMatch(t))
+        values[3] ??= 'Declared';
     }
-    if (data?['results']?[id] != null) values[3] = data!['results'][id];
+    if (data?['results']?[i['id']] != null)
+      values[3] = data!['results'][i['id']];
     return values;
   }
 
@@ -510,8 +531,47 @@ class _Board extends State<Board> {
   }
 
   Future<void> details(RowData i) async {
+    final item = saved[examKey(i)];
+    final unread = Set<String>.from(item?['readVersion'] ?? revision(i));
+    if (item != null) {
+      setState(() {
+        item['readVersion'] = revision(item);
+        persist();
+      });
+    }
     final links = officialLinks(i, authorityHosts);
     final values = progress(i);
+    final notes = noticesOf(i);
+
+    final hosts = authorityHosts;
+    final showHistory = i['sourceType'] == 'guide' || notes.length > 1;
+    final portal = i['sourceType'] == 'guide' && links.containsKey(i['url'])
+        ? i['url'] as String
+        : null;
+    if (portal != null) links.remove(portal);
+    if (showHistory && i['sourceType'] != 'guide') links.remove(i['url']);
+    int order(RowData n) => n['archive'] == true
+        ? 5
+        : !unread.contains(noticeCode(n))
+        ? 0
+        : [
+            'Correction',
+            'Extension',
+            'Admit card',
+            'Schedule',
+            'Result',
+            'Exam city',
+          ].contains(n['stage'])
+        ? 1
+        : n['stage'] == 'Information'
+        ? 4
+        : 2;
+    notes.sort((a, b) {
+      final cmp = order(a).compareTo(order(b));
+      return cmp != 0
+          ? cmp
+          : (b['seen'] ?? '').toString().compareTo(a['seen'] ?? '');
+    });
     final end = DateTime.tryParse('${i['deadline']}')
         ?.toUtc()
         .add(const Duration(minutes: 330));
@@ -546,7 +606,7 @@ class _Board extends State<Board> {
                 ),
               if (!publisher(i))
                 Text(
-                  status(i),
+                  i['examDate'] != null ? 'Exam scheduled' : status(i),
                   style: const TextStyle(
                     color: accent,
                     fontWeight: FontWeight.w600,
@@ -572,36 +632,91 @@ class _Board extends State<Board> {
                     child: Text(i[field], style: const TextStyle(height: 1.4)),
                   ),
               const Divider(height: 30),
-              if (i['sourceType'] != 'guide')
-                for (int k = 0; k < 4; k++)
-                  Padding(
-                    padding: const EdgeInsets.only(bottom: 8),
-                    child: Row(
-                      children: [
-                        Icon(
+              for (int k = 0; k < 4; k++)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 8),
+                  child: Row(
+                    children: [
+                      Icon(
+                        values[k] == null
+                            ? Icons.radio_button_unchecked
+                            : Icons.check_circle,
+                        size: 17,
+                        color: values[k] == null ? Colors.black38 : accent,
+                      ),
+                      const SizedBox(width: 7),
+                      Text(stages[k]),
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: Text(
                           values[k] == null
-                              ? Icons.radio_button_unchecked
-                              : Icons.check_circle,
-                          size: 17,
-                          color: values[k] == null ? Colors.black38 : accent,
+                              ? 'Unconfirmed'
+                              : dateLabel(values[k]),
+                          textAlign: TextAlign.end,
+                          style: const TextStyle(fontSize: 13),
                         ),
-                        const SizedBox(width: 7),
-                        Text(stages[k]),
-                        const SizedBox(width: 8),
-                        Expanded(
-                          child: Text(
-                            values[k] == null
-                                ? 'Unconfirmed'
-                                : dateLabel(values[k]),
-                            textAlign: TextAlign.end,
-                            style: const TextStyle(fontSize: 13),
-                          ),
-                        ),
-                      ],
-                    ),
+                      ),
+                    ],
                   ),
+                ),
               const Divider(height: 28),
-              if (links.isEmpty)
+              if (portal != null)
+                TextButton.icon(
+                  onPressed: () =>
+                      html.window.open(portal, '_blank', 'noopener,noreferrer'),
+                  icon: const Icon(Icons.open_in_new, size: 16),
+                  label: const Text('Official exam portal'),
+                ),
+              if (showHistory) ...[
+                Text(
+                  'Exam notices (${notes.length})',
+                  style: const TextStyle(
+                    fontSize: 17,
+                    fontWeight: FontWeight.bold,
+                    color: ink,
+                  ),
+                ),
+                if (notes.isEmpty)
+                  const Text('No official notices have been matched yet.'),
+                if (i['sourceType'] == 'guide' && i['portalCheck'] == null)
+                  const Text(
+                    'Showing previously checked references. Check the portal for changes.',
+                    style: TextStyle(fontSize: 12, color: Colors.black54),
+                  ),
+                for (final n in notes)
+                  if (officialLinks({'url': n['url']}, hosts).isNotEmpty)
+                    ListTile(
+                      contentPadding: EdgeInsets.zero,
+                      title: Text(
+                        "${n['archive'] == true
+                            ? 'Earlier cycle · '
+                            : !unread.contains(noticeCode(n))
+                            ? 'NEW · '
+                            : ''}${n['stage'] ?? 'Notice'}${n['cached'] == true ? ' · Saved copy' : ''}",
+                        style: const TextStyle(
+                          fontSize: 13,
+                          color: accent,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                      subtitle: Text(
+                        n['title'],
+                        style: const TextStyle(
+                          color: ink,
+                          fontSize: 14,
+                          height: 1.4,
+                        ),
+                      ),
+                      trailing: const Icon(Icons.open_in_new, size: 17),
+                      onTap: () => html.window.open(
+                        n['url'],
+                        '_blank',
+                        'noopener,noreferrer',
+                      ),
+                    ),
+                const Divider(height: 22),
+              ],
+              if (links.isEmpty && !showHistory)
                 const Text(
                   'Official link pending. Check the Boards tab for the organising body.',
                 ),
@@ -651,9 +766,16 @@ class _Board extends State<Board> {
 
   Widget tile(RowData i) {
     final live = active(i);
-    final bookmarked = saved.containsKey(recordKey(i));
+    final bookmarked = saved.containsKey(examKey(i));
+    final unread = bookmarked && hasUpdates(saved[examKey(i)]!);
+    final count = noticesOf(i).length;
+    final grouped = i['sourceType'] == 'guide' || count > 1;
     final label = live
         ? 'LIVE'
+        : i['resultDate'] != null
+        ? 'Result declared'
+        : i['examDate'] != null
+        ? 'Scheduled'
         : publisher(i)
         ? 'Check dates'
         : status(i);
@@ -664,7 +786,13 @@ class _Board extends State<Board> {
             status(i) != 'Check updates'
         ? "Closes ${dateLabel(i['close'])}"
         : i['sourceType'] == 'guide'
-        ? (i['level'] == 2 ? 'Undergraduate' : 'Postgraduate')
+        ? (i['examDate'] != null
+              ? 'Exam · ${dateLabel(i['examDate'])}'
+              : i['level'] == 1
+              ? 'Diploma'
+              : i['level'] == 2
+              ? 'Undergraduate'
+              : 'Postgraduate')
         : examTrack(i);
     return Material(
       color: Colors.white,
@@ -703,6 +831,15 @@ class _Board extends State<Board> {
                       ),
                     ),
                   ),
+                  if (unread)
+                    const Text(
+                      'NEW',
+                      style: TextStyle(
+                        fontWeight: FontWeight.bold,
+                        color: accent,
+                        fontSize: 11,
+                      ),
+                    ),
                   IconButton(
                     tooltip: bookmarked ? 'Remove bookmark' : 'Save exam',
                     onPressed: () => toggle(i),
@@ -765,15 +902,7 @@ class _Board extends State<Board> {
                 ],
               ),
               const SizedBox(height: 18),
-              if (i['sourceType'] == 'guide')
-                Text(
-                  fieldsFor(i).join(' · '),
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(color: accent, fontSize: 13),
-                )
-              else
-                timeline(i),
+              timeline(i),
               const SizedBox(height: 8),
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -785,7 +914,11 @@ class _Board extends State<Board> {
                   ),
                   TextButton(
                     onPressed: () => details(i),
-                    child: const Text('Details  ↗'),
+                    child: Text(
+                      grouped && count > 0
+                          ? '$count notice${count == 1 ? '' : 's'}'
+                          : 'Details',
+                    ),
                   ),
                 ],
               ),
@@ -1131,27 +1264,26 @@ class _Board extends State<Board> {
   @override
   Widget build(BuildContext context) {
     if (!ready || page == 4) return Scaffold(body: SafeArea(child: setup()));
-    final all = List<RowData>.from(data?['items'] ?? [])
-        .where((i) => !expired(i))
-        .toList();
+    final all = cards.where((i) => !expired(i)).toList();
     final candidates = page == 3
         ? <RowData>[]
         : page == 2
         ? saved.values
         : all;
-    final results = candidates.where((i) {
+    final results = candidates.map((i) => saved[examKey(i)] ?? i).where((i) {
       if (expired(i) ||
           !eligibleAudience(
             i,
             role,
             level,
             interests,
-            unknown: page == 1 && mode != 'For you' && unknown,
+            unknown: page == 2 || (page == 1 && mode != 'For you' && unknown),
           ))
         return false;
       if (page == 2) return true;
       if (page == 0 || mode == 'For you') {
-        if (!matches(i) || status(i) == 'Closed') return false;
+        if (!matches(i) || (status(i) == 'Closed' && noticesOf(i).length < 2))
+          return false;
         if (page == 0 &&
             q.isNotEmpty &&
             ![
@@ -1160,13 +1292,14 @@ class _Board extends State<Board> {
               i['name'],
               i['state'],
               ...fieldsFor(i),
+              ...noticesOf(i).map((n) => n['title']),
             ].join(' ').toLowerCase().contains(q))
           return false;
         return true;
       }
       if (area != 'All regions' && i['state'] != area) return false;
       if (mode == 'Live') return active(i);
-      if (mode == 'Notices') return !active(i) && i['sourceType'] != 'guide';
+      if (mode == 'Notices') return noticesOf(i).isNotEmpty;
       if (mode == 'Guides') return i['sourceType'] == 'guide';
       return true;
     }).toList();
@@ -1190,6 +1323,8 @@ class _Board extends State<Board> {
     }
 
     results.sort((a, b) {
+      if (page == 2 && hasUpdates(a) != hasUpdates(b))
+        return hasUpdates(a) ? -1 : 1;
       final match = relevance(a).compareTo(relevance(b));
       if (match != 0) return match;
       final order = rank(a).compareTo(rank(b));
@@ -1253,14 +1388,17 @@ class _Board extends State<Board> {
           limit = 24;
           step = 0;
         }),
-        destinations: const [
+        destinations: [
           NavigationDestination(icon: Icon(Icons.home_outlined), label: 'Home'),
           NavigationDestination(
             icon: Icon(Icons.grid_view_outlined),
             label: 'Exams',
           ),
           NavigationDestination(
-            icon: Icon(Icons.bookmark_outline),
+            icon: Badge(
+              isLabelVisible: saved.values.any(hasUpdates),
+              child: const Icon(Icons.bookmark_outline),
+            ),
             label: 'Saved',
           ),
           NavigationDestination(
@@ -1301,7 +1439,7 @@ class _Board extends State<Board> {
                       : page == 1
                       ? 'Explore exams'
                       : page == 2
-                      ? 'Saved notices'
+                      ? 'Saved exams'
                       : q.isEmpty
                       ? 'Curated for you'
                       : 'Search results',
@@ -1379,7 +1517,7 @@ class _Board extends State<Board> {
                   ),
                   if (page == 0 && student)
                     const Text(
-                      'Exam guides link to official portals. LIVE means registration is open.',
+                      'Save an exam to follow updates. LIVE means registration is open.',
                       style: TextStyle(fontSize: 12, color: Colors.black54),
                     ),
                 ],
@@ -1455,7 +1593,7 @@ class _Board extends State<Board> {
                         const SizedBox(height: 12),
                         Text(
                           page == 2
-                              ? 'Tap the bookmark on a card to save it.'
+                              ? 'Save an exam to follow its notices and date changes here.'
                               : page == 0 && q.isEmpty
                               ? 'No matching exams right now. Edit your preferences to change what you see.'
                               : page == 0 || page == 3
