@@ -37,7 +37,8 @@ def append_entrances(result,fetch=collect):
         names.update(found)
     for entry in CATALOG['programmes']:
         exam=entry['exam']
-        if exam not in names or not allowed(entry['url']):
+        # A rotating public index must not remove a saved guide.
+        if not allowed(entry['url']):
             continue
         course=entry['course']
         name=exam+(' · '+course if course else '')

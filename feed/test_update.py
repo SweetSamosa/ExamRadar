@@ -10,6 +10,15 @@ from catalog import compare,retire,identify
 from central import reports, dynamic, authority
 
 class Checks(unittest.TestCase):
+    def test_guide_sources(self):
+        from guide_updates import extract
+        page='<title>Board</title><a href="/fix.pdf">Correction in UGCET 2027 application form</a><a href="/pg.pdf">PGCET 2027 admit card</a><a href="https://example.com/x">UGCET result 2027</a>'
+        rows=extract('https://cetonline.karnataka.gov.in/',page,'KCET',2,2026)
+        self.assertEqual([r['stage'] for r in rows],['Correction'])
+        self.assertEqual(rows[0]['url'],'https://cetonline.karnataka.gov.in/fix.pdf')
+        self.assertEqual(extract('https://cetonline.karnataka.gov.in/',page,'Karnataka PGCET',3,2026)[0]['stage'],'Admit card')
+
+
     def test_entrance_index(self):
         from entrances import index_names,append_entrances
         self.assertEqual(index_names('<a href="/a">NEET UG</a><a href="/b">KCET College predictor</a>'),{'NEET UG','KCET'})

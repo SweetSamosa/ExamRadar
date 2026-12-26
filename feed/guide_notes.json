@@ -1,0 +1,326 @@
+{
+ "JEE Main": {
+  "detail": "Use the session number on each NTA notice to check which application, correction or examination window applies.",
+  "links": []
+ },
+ "JEE Advanced": {
+  "detail": "IIT Delhi is organising the 2027 exam. Check the eligibility criteria before registering.",
+  "links": [
+   {
+    "title": "JEE Advanced 2027 • Exam scheduled for 23 May 2027",
+    "url": "https://jeeadv.ac.in/",
+    "stage": "Schedule"
+   }
+  ],
+  "examDate": "2027-05-23"
+ },
+ "NEST": {
+  "detail": "The 2027 eligibility page includes Class XII candidates passing in 2025 or 2026 and those appearing in 2027. Check all subject, marks and merit requirements.",
+  "links": [
+   {
+    "title": "NEST 2027 eligibility criteria",
+    "url": "https://www.nestexam.in/?id=20",
+    "stage": "Eligibility"
+   }
+  ]
+ },
+ "NATA": {
+  "detail": "The Council of Architecture portal lists the 2027 aptitude test. A scorecard or registration link for a previous year does not confirm a new application window.",
+  "links": [
+   {
+    "title": "NATA 2027 registration updates",
+    "url": "https://www.nata.in/",
+    "stage": "Information"
+   }
+  ]
+ },
+ "AIIMS Nursing": {
+  "detail": "Check the BSc (Hons) Nursing entry in the AIIMS examination calendar. Post-basic nursing has a separate admission route.",
+  "links": [
+   {
+    "title": "AIIMS examination calendar • BSc Nursing",
+    "url": "https://aiimsexams.ac.in/landingpage/key-dates",
+    "stage": "Information"
+   }
+  ]
+ },
+ "AIIMS M.Sc Nursing": {
+  "detail": "Use the MSc Nursing entry in the AIIMS calendar and check speciality requirements in the prospectus.",
+  "links": [
+   {
+    "title": "AIIMS examination calendar • MSc Nursing",
+    "url": "https://aiimsexams.ac.in/landingpage/key-dates",
+    "stage": "Information"
+   }
+  ]
+ },
+ "UCEED": {
+  "detail": "IIT Bombay lists the examination on 17 January 2027 and the planned result date as 6 March 2027. Admission applications are separate.",
+  "links": [
+   {
+    "title": "UCEED 2027 examination and BDes admission timeline",
+    "url": "https://www.uceed.iitb.ac.in/2027/",
+    "stage": "Schedule"
+   }
+  ],
+  "examDate": "2027-01-17"
+ },
+ "CEED": {
+  "detail": "The exam is scheduled for 17 January 2027, 9 AM to noon. Admit card download is scheduled from 1 January 2027 at 1 PM.",
+  "links": [
+   {
+    "title": "CEED 2027 key dates and answer key timeline",
+    "url": "https://www.ceed.iitb.ac.in/2027/",
+    "stage": "Schedule"
+   }
+  ],
+  "examDate": "2027-01-17"
+ },
+ "NID Entrance Exam · BDes": {
+  "detail": "The 2027 BDes registration page marks applications closed. Check the institute portal for the next DAT stage.",
+  "links": [
+   {
+    "title": "NID BDes 2027 • Application status",
+    "url": "https://www.admissions.nid.edu/NIDA2027/Registration.aspx?Program=BDES",
+    "stage": "Registration"
+   }
+  ]
+ },
+ "NID Entrance Exam · MDes": {
+  "detail": "The MDes handbook lists a separate category certificate correction window for 15–31 January 2027. Check the handbook for the permitted changes.",
+  "links": [
+   {
+    "title": "NID MDes 2027 • Admission handbook and edit window",
+    "url": "https://www.admissions.nid.edu/NIDA2027/download/MDES_AdmissionsHandbook2027-28.pdf",
+    "stage": "Correction"
+   }
+  ]
+ },
+ "AILET · BA LLB": {
+  "detail": "NLU Delhi declared the 2027 BA LLB entrance result on 17 December 2026. Counselling invitations are issued separately.",
+  "links": [
+   {
+    "title": "AILET 2027 result and counselling invitations",
+    "url": "https://nationallawuniversitydelhi.in/notification/Counselling_Invitees_AILET_2027.pdf",
+    "stage": "Result"
+   }
+  ],
+  "resultDate": "2026-12-17"
+ },
+ "AILET · LLM": {
+  "detail": "Use the LLM answer keys for the postgraduate programme. The undergraduate paper has a separate key.",
+  "links": [
+   {
+    "title": "AILET 2027 • LLM final answer keys",
+    "url": "https://nationallawuniversitydelhi.in/llm/answer-key.html",
+    "stage": "Answer key"
+   }
+  ]
+ },
+ "KCET": {
+  "detail": "Karnataka Examinations Authority lists this exam as UGCET. Use the undergraduate exam portal.",
+  "links": [
+   {
+    "title": "UGCET 2027 official candidate information",
+    "url": "https://cetonline.karnataka.gov.in/kea/ugcet2027",
+    "stage": "Information"
+   }
+  ]
+ },
+ "Karnataka PGCET": {
+  "detail": "The postgraduate portal covers MBA, MCA, MTech and MArch routes. Verify the cycle and course before applying.",
+  "links": [
+   {
+    "title": "PGCET 2026 • Course and candidate information",
+    "url": "https://cetonline.karnataka.gov.in/kea/pgcet2026",
+    "stage": "Information"
+   }
+  ]
+ },
+ "IIT JAM": {
+  "detail": "IIT Kharagpur lists 14 February 2027 for the exam and 18 March 2027 for the expected results. The extended registration deadline was 24 October 2026.",
+  "links": [
+   {
+    "title": "JAM 2027 • Official calendar",
+    "url": "https://www.jam.iitkgp.ac.in/",
+    "stage": "Schedule"
+   }
+  ],
+  "examDate": "2027-02-14"
+ },
+ "GATE": {
+  "detail": "Check your paper code in the IIT Madras schedule. Tentative dates can change.",
+  "links": []
+ },
+ "IISER IAT": {
+  "detail": "IISER lists a computer-based exam with 60 questions across biology, chemistry, mathematics and physics.",
+  "links": [
+   {
+    "title": "IAT 2027 • Exam scheduled for 6 June 2027",
+    "url": "https://www.iiseradmission.in/",
+    "stage": "Schedule"
+   }
+  ],
+  "examDate": "2027-06-06"
+ },
+ "NEET PG": {
+  "detail": "Check the medical bulletin for internship and degree requirements. Counselling notices are separate from registration.",
+  "links": [
+   {
+    "title": "NBEMS NEET PG 2026 • Joining advisory for counselling",
+    "url": "https://webmail.natboard.edu.in/natboard-data/publicnotice/Notice_202610243281.pdf",
+    "stage": "Counselling"
+   }
+  ]
+ },
+ "GPAT": {
+  "detail": "NBEMS publishes the graduate pharmacy test application notice and bulletin. Check the year before using an earlier notice.",
+  "links": [
+   {
+    "title": "GPAT 2026 • Application notice",
+    "url": "https://www.natboard.edu.in/viewNotice.php?NBE=VG0rZVdaOWJ4OExQV2hnWk9INm41Zz09",
+    "stage": "Registration"
+   }
+  ]
+ },
+ "TANCET": {
+  "detail": "Anna University lists exam and scorecard information for MBA and MCA. CEETA-PG is a separate examination.",
+  "links": [
+   {
+    "title": "Anna University • TANCET 2026 and scorecard information",
+    "url": "https://tancet.annauniv.edu/tancet/",
+    "stage": "Information"
+   }
+  ]
+ },
+ "JCECE": {
+  "detail": "The Jharkhand board publishes a separate information bulletin for agriculture and allied programmes.",
+  "links": [
+   {
+    "title": "JCECE 2026 • Agriculture and allied courses bulletin",
+    "url": "https://jceceb.jharkhand.gov.in/download/2033.pdf",
+    "stage": "Information"
+   }
+  ]
+ },
+ "BCECE": {
+  "detail": "Check your subject group before using the rank card or counselling link.",
+  "links": [
+   {
+    "title": "BCECE 2026 prospectus",
+    "url": "https://bceceboard.bihar.gov.in/pdf_Pros/PROS_BC26.pdf",
+    "stage": "Information"
+   }
+  ]
+ },
+ "CAT": {
+  "detail": "Use the IIM candidate portal for the relevant CAT cycle. Check the registration and scorecard sections separately.",
+  "links": [
+   {
+    "title": "IIM CAT 2026 • Official candidate portal",
+    "url": "https://iimcat.ac.in/",
+    "stage": "Information"
+   }
+  ]
+ },
+ "MHCET Law": {
+  "detail": "Use the five-year law syllabus for the integrated degree after Class 12.",
+  "links": [
+   {
+    "title": "MAH LLB • Syllabus and marking scheme",
+    "url": "https://cetcell.mahacet.org/syllabus-and-marking-scheme/",
+    "stage": "Information"
+   }
+  ]
+ },
+ "Kerala LLB 3 Year": {
+  "detail": "The three-year LLB is a separate graduate-entry route. Check candidate notices on the CEE site.",
+  "links": [
+   {
+    "title": "Kerala three-year LLB • 2026 candidate portal",
+    "url": "https://cee.kerala.gov.in/llb32026/",
+    "stage": "Information"
+   }
+  ]
+ },
+ "Kerala LLB 5 Year": {
+  "detail": "Use the integrated five-year LLB portal for undergraduate admissions.",
+  "links": [
+   {
+    "title": "Kerala five-year LLB • 2026 candidate portal",
+    "url": "https://cee.kerala.gov.in/llb52026/",
+    "stage": "Information"
+   }
+  ]
+ },
+ "MHT CET": {
+  "detail": "The State CET Cell publishes the MHT CET test pattern on page 1 of the combined 2027 syllabus.",
+  "links": [
+   {
+    "title": "MHT CET 2027 • Syllabus and marking scheme",
+    "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf#page=1",
+    "stage": "Information"
+   }
+  ]
+ },
+ "MAH MCA CET": {
+  "detail": "The State CET Cell publishes the MAH MCA CET test pattern on page 3 of the combined 2027 syllabus.",
+  "links": [
+   {
+    "title": "MAH MCA CET 2027 • Syllabus and marking scheme",
+    "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf#page=3",
+    "stage": "Information"
+   }
+  ]
+ },
+ "MAH MHMCT CET": {
+  "detail": "The State CET Cell publishes the MAH MHMCT CET test pattern on page 4 of the combined 2027 syllabus.",
+  "links": [
+   {
+    "title": "MAH MHMCT CET 2027 • Syllabus and marking scheme",
+    "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf#page=4",
+    "stage": "Information"
+   }
+  ]
+ },
+ "MAH BHMCT CET": {
+  "detail": "The State CET Cell publishes the MAH BHMCT CET test pattern on page 7 of the combined 2027 syllabus.",
+  "links": [
+   {
+    "title": "MAH BHMCT CET 2027 • Syllabus and marking scheme",
+    "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf#page=7",
+    "stage": "Information"
+   }
+  ]
+ },
+ "AP EAPCET": {
+  "detail": "APSCHE maintains a separate AP EAPCET schedule. Check the academic year before following registration instructions.",
+  "links": [
+   {
+    "title": "AP EAPCET • 2026 important dates",
+    "url": "https://cets.apsche.ap.gov.in/EAPCET/EapcetHomepages/ImportantDates.aspx",
+    "stage": "Schedule"
+   }
+  ]
+ },
+ "AP EdCET": {
+  "detail": "APSCHE maintains a separate AP EdCET schedule. Check the academic year before following registration instructions.",
+  "links": [
+   {
+    "title": "AP EdCET • 2026 important dates",
+    "url": "https://cets.apsche.ap.gov.in/EDCET/EDCETHomePages/ImportantDates",
+    "stage": "Schedule"
+   }
+  ]
+ },
+ "AP ICET": {
+  "detail": "APSCHE maintains a separate AP ICET schedule. Check the academic year before following registration instructions.",
+  "links": [
+   {
+    "title": "AP ICET • 2026 important dates",
+    "url": "https://cets.apsche.ap.gov.in/ICET/ICETHomePages/ImportantDates.aspx",
+    "stage": "Schedule"
+   }
+  ]
+ }
+}

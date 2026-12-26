@@ -8,7 +8,7 @@ from national import DIRECTORY, collect
 
 PUBLISHERS={'www.sarkariresult.com','www.govexamtracker.com','www.sarkariexam.com','www.indgovtjobs.in'}
 HOSTS={urlparse(b['url']).hostname for b in json.loads(DIRECTORY.read_text(encoding='utf8'))}
-HOSTS.update({'ibps.in','ibpsreg.ibps.in','www.pspcl.in'})
+HOSTS.update({'www.admissions.nid.edu','www.natboard.edu.in','webmail.natboard.edu.in','ibps.in','ibpsreg.ibps.in','www.pspcl.in'})
 
 def allowed(url):
     try:
