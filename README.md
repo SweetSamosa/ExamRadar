@@ -27,7 +27,9 @@ The project is on the Firebase free tier. Monitor [usage](https://console.fireba
 
 ## Using the app
 
-Exams opens on For you with the saved qualification and region. Students start on College entrance, or Other for below Class 10. Job seekers start on Jobs. Switch tracks to explore a different category. Enable Include unspecified qualifications to see notices with missing education requirements. All, Live and Notices use the manual region selector. Home searches across categories.
+Home shows Curated for you and searches within the current profile. Students select one or more fields, or keep All fields. Existing profiles use All fields until edited. Home applies qualification, role, chosen fields and geography. Exams lets you change region while retaining role and qualification. Old bookmarks remain in browser storage while a different profile is selected.
+
+Entrance exam discovery reads public indexes from Shiksha, Collegedunia and AglaSem. The reviewed programme list in feed/entrances.json maps known names to course levels, fields, regions and official portals. Unavailable or incomplete indexes can use reviewed snapshots. Check the boards map in the feed for source status. New names require review. Exam guides do not establish application dates or eligibility for a specific institution. The LIVE badge requires separate application evidence.
 
 Cards show registration, exam date announcement, admit card release and result milestones. Green segments mark recorded updates. Missing evidence stays gray. Remind me downloads a calendar event with a display alarm. Import it on the device where you want the alert.
 
