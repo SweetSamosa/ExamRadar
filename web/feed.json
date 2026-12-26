@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T18:59:14+05:30",
+  "checked": "2026-12-26T20:11:38+05:30",
   "items": [
     {
       "title": "Facility to withdraw candidature with partial refund of application fee - JEE (Main) 2027-(Session 1) - reg.",
@@ -1275,6 +1275,32 @@
       "seen": "2026-12-26"
     },
     {
+      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "site": "IBPS",
+      "state": "Central",
+      "name": "IBPS • Corrigendum dated 23.12.2026 in connection with CRP-CSA-XV",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-26"
+    },
+    {
+      "id": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "site": "IBPS",
+      "state": "Central",
+      "name": "IBPS • Updated Vacancies as on 23.12.2026 for Common Recruitment ",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-26"
+    },
+    {
       "id": "https://www.cbse.gov.in/cbsenew/documents/DRQ2026_Tier-II_Result_notice_15052026.pdf",
       "title": "Result Notice for DRQ2026 (Tier-II) examination (358 KB) 15/05/2026",
       "url": "https://www.cbse.gov.in/cbsenew/documents/DRQ2026_Tier-II_Result_notice_15052026.pdf",
@@ -2531,10 +2557,10 @@
       "seen": "2026-12-26"
     },
     {
-      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-PO_MT-XVI_Vacancy_Update3.pdf",
-      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-PO_MT-XVI_Vacancy_Update3.pdf",
-      "name": "IBPS • Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
-      "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
+      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-SPL-XVI_Vacancy_Update3.pdf",
+      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-SPL-XVI_Vacancy_Update3.pdf",
+      "name": "IBPS • Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
+      "title": "Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
       "site": "IBPS",
       "category": "Jobs",
       "state": "Central",
@@ -2544,10 +2570,10 @@
       "seen": "2026-12-26"
     },
     {
-      "id": "https://www.ibps.in/wp-content/uploads/Annexure-I_PO_Updated-on-24.12.2026.pdf",
-      "url": "https://www.ibps.in/wp-content/uploads/Annexure-I_PO_Updated-on-24.12.2026.pdf",
+      "id": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-24.12.2026.pdf",
+      "url": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-24.12.2026.pdf",
       "name": "IBPS • Updated Vacancies as on 24.12.2026 for Common Recruitment Process for ",
-      "title": "Updated Vacancies as on 24.12.2026 for Common Recruitment Process for CRP-PO/MTs-XVI",
+      "title": "Updated Vacancies as on 24.12.2026 for Common Recruitment Process for CRP-SPL-XVI",
       "site": "IBPS",
       "category": "Jobs",
       "state": "Central",
@@ -4625,6 +4651,62 @@
       "linkChecked": "2026-12-25"
     },
     {
+      "id": "https://www.indgovtjobs.in/2026/12/hemrl-drdo-paid-internship.html",
+      "name": "HEMRL DRDO Paid Internship 2027",
+      "title": "HEMRL DRDO Paid Internship 2027 - Apply Online for 40 Posts",
+      "url": "https://www.indgovtjobs.in/2026/12/hemrl-drdo-paid-internship.html",
+      "state": "Central",
+      "site": "IndGovtJobs",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2026-12-27",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-26",
+      "officialLinks": [
+        {
+          "url": "https://drdo.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
+    },
+    {
+      "id": "https://www.indgovtjobs.in/2026/12/nielit-delhi-it-resource-persons.html",
+      "name": "NIELIT Delhi IT Resource Persons",
+      "title": "NIELIT Delhi IT Resource Persons Recruitment 2026 - Apply Online for 45 Posts",
+      "url": "https://www.indgovtjobs.in/2026/12/nielit-delhi-it-resource-persons.html",
+      "state": "Delhi",
+      "site": "IndGovtJobs",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2026-12-27",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-26",
+      "officialLinks": [
+        {
+          "url": "https://www.nielit.gov.in/Fileviewer?fileId=zx4OYqIJB/zweGwvxV3JPw==",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://www.nielit.gov.in/Fileviewer?fileId=QfOOrrBqUfzrpQHNvtigrw==",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://www.nielit.gov.in/Fileviewer?fileId=QY8zEtii2o1ruuNG/Fq3Eg==",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://www.nielit.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-25"
+    },
+    {
       "id": "https://www.indgovtjobs.in/2026/12/ndtbc-recruitment.html",
       "name": "NDTBC",
       "title": "NDTBC Recruitment 2027 - Chest Physician & Statistician Posts",
@@ -5550,28 +5632,6 @@
       "linkChecked": "2026-12-25"
     },
     {
-      "id": "https://www.indgovtjobs.in/2026/12/hemrl-drdo-paid-internship.html",
-      "name": "HEMRL DRDO Paid Internship 2027",
-      "title": "HEMRL DRDO Paid Internship 2027 - Apply Online for 40 Posts",
-      "url": "https://www.indgovtjobs.in/2026/12/hemrl-drdo-paid-internship.html",
-      "state": "Central",
-      "site": "IndGovtJobs",
-      "stage": "Check dates",
-      "category": "Jobs",
-      "level": 0,
-      "reportedClose": "2026-12-27",
-      "sourceType": "publisher",
-      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-26",
-      "officialLinks": [
-        {
-          "url": "https://drdo.gov.in/",
-          "kind": "Official site"
-        }
-      ],
-      "linkChecked": "2026-12-25"
-    },
-    {
       "id": "https://www.indgovtjobs.in/2026/12/upsc-advertisement-no-15-2026.html",
       "name": "UPSC Advertisement No 15/2026",
       "title": "UPSC Advertisement No 15/2026 - Apply Online for 08 Assistant Legislative Counsel Posts",
@@ -5877,58 +5937,6 @@
       "state": "Rajasthan",
       "site": "Rajasthan High Court",
       "sourceType": "regional",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-26",
-      "seen": "2026-12-26"
-    },
-    {
-      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-SPL-XVI_Vacancy_Update3.pdf",
-      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-SPL-XVI_Vacancy_Update3.pdf",
-      "name": "IBPS • Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
-      "title": "Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
-      "site": "IBPS",
-      "category": "Jobs",
-      "state": "Central",
-      "level": 0,
-      "stage": "Notice",
-      "status": "Cached notice • last seen 2026-12-26",
-      "seen": "2026-12-26"
-    },
-    {
-      "id": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-24.12.2026.pdf",
-      "url": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-24.12.2026.pdf",
-      "name": "IBPS • Updated Vacancies as on 24.12.2026 for Common Recruitment Process for ",
-      "title": "Updated Vacancies as on 24.12.2026 for Common Recruitment Process for CRP-SPL-XVI",
-      "site": "IBPS",
-      "category": "Jobs",
-      "state": "Central",
-      "level": 0,
-      "stage": "Notice",
-      "status": "Cached notice • last seen 2026-12-26",
-      "seen": "2026-12-26"
-    },
-    {
-      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
-      "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
-      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
-      "site": "IBPS",
-      "state": "Central",
-      "name": "IBPS • Corrigendum dated 23.12.2026 in connection with CRP-CSA-XV",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-26",
-      "seen": "2026-12-26"
-    },
-    {
-      "id": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
-      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
-      "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
-      "site": "IBPS",
-      "state": "Central",
-      "name": "IBPS • Updated Vacancies as on 23.12.2026 for Common Recruitment ",
-      "stage": "Notice",
       "level": 0,
       "category": "Jobs",
       "status": "Cached notice • last seen 2026-12-26",
@@ -6919,8 +6927,102 @@
       "url": "https://jeemain.nta.nic.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Use the session number on each NTA notice to check which application, correction or examination window applies.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "Syllabus",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Information Bulletin",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Syllabus",
+          "url": "https://jeemain.nta.nic.in/document/syllabus-for-jee-main-2025/",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Information Bulletin",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2024/10/2024102824.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Online Application Form for JEE (Main) 2027 – Session 1",
+          "url": "https://jeemain.nta.nic.in/online-application-form-for-jee-main-2027-session-1/",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Facility to withdraw candidature with partial refund of application fee – JEE (Main) 2027-(Session 1) – reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/12/20261224838335182.pdf",
+          "stage": "Notice",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for JEE (Main) – 2027 (Session 1)",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/12/202612221466224312.pdf",
+          "stage": "Correction",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) – 2027 (Session 1) – Reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261127653356155.pdf",
+          "stage": "Correction",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Clarification regarding submission of a fresh Online Application Form for JEE (Main) – 2027 (Session 1)",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610302102025182.pdf",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Advisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1)",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610281658843201.pdf",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Inviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024390682350.pdf",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "JEE (Main) 2027 (Session 1) – Candidature Withdrawal & Fee Refund",
+          "url": "https://examinationservices.nic.in/JeeMaink2027/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
+          "stage": "Notice",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Online Application Form for JEE (Main) 2027 – Session 1",
+          "url": "https://examinationservices.nic.in/JeeMaink2027/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:JEE Advanced",
@@ -6936,8 +7038,19 @@
       "url": "https://jeeadv.ac.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "IIT Delhi is organising the 2027 exam. Check the eligibility criteria before registering.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "examDate": "2027-05-23",
+      "notices": [
+        {
+          "url": "https://jeeadv.ac.in/",
+          "stage": "Schedule",
+          "title": "JEE Advanced • Examination date 2027-05-23",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:NEET UG",
@@ -6953,8 +7066,123 @@
       "url": "https://neet.nta.nic.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "Information Bulletin for NEET(UG)-2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Information Bulletin",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2025/02/2025020754.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Syllabus",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/20260102588210790.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Score Card for NEET (UG) – 2026",
+          "url": "https://neet.nta.nic.in/score-card-for-neet-ug-2026/",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Final Answer Keys for NEET (UG) – 2026 Re-Examination",
+          "url": "https://neet.nta.nic.in/final-answer-keys-for-neet-ug-2026-re-examination/",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Press Release for NEET (UG) – 2026 Results (21st June 2026)",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/07/20260716477215762.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Final Answer Keys for NEET (UG) – 2026 Re-Examination",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/07/20260716131467523.pdf",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Display of Scanned Images of OMR Answer Sheet and Recorded Response for National Eligibility cum Entrance Test (UG)-2026-reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/07/20260713497007800.pdf",
+          "stage": "Eligibility",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Another Opportunity for Confirmation, Correction or Updation of Bank Account Details for Refund of Examination Fee of NEET (UG) 2026 (Examination held on 03 May 2026).",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/07/202607071291015974.pdf",
+          "stage": "Correction",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Final Opportunity for Confirmation, Correction or Updation of Bank Account Details for Refund of Examination Fee of NEET (UG) 2026 (Examination held on 03 May 2026).",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/06/202606301312738299.pdf",
+          "stage": "Correction",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Final Opportunity for Confirmation, Correction or Updation of Bank Account Details for Refund of Examination Fee of NEET (UG) 2026 (Examination held on 03 May 2026).",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/06/20260625141800406.pdf",
+          "stage": "Correction",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Provisional Answer Keys for NEET(UG) – 2026 Re-Examination",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/06/20260625208933797.pdf",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Challenge of Provisional Answer Key for National Eligibility cum Entrance Test (UG) – 2026 held on 21.06.2026 (reg.)",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/06/202606251138469985.pdf",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Advisory for candidates, regarding availing the facility of Compensatory Time during NEET (UG) 2026 Examination, scheduled on 21 June 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/06/20260620235002385.pdf",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "NEET (UG) 2026- Examination on 21st June 2026- Download of Admit cards",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/06/20260620280669824.pdf",
+          "stage": "Admit card",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Change of Venue of Examination for Candidates Scheduled to Appear in Harivansh Rai Bachchan Cultural Centre; University of Allahabad, Prayagraj (UP) for NEET(UG) 2026, Scheduled on 21 June 2026 – reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/06/20260619304486804.pdf",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:AIIMS Nursing · BSc (Hons) Nursing",
@@ -6970,8 +7198,18 @@
       "url": "https://www.aiimsexams.ac.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the BSc (Hons) Nursing entry in the AIIMS examination calendar. Post-basic nursing has a separate admission route.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "AIIMS examination calendar • BSc Nursing",
+          "url": "https://aiimsexams.ac.in/landingpage/key-dates",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:CUET UG",
@@ -6991,8 +7229,102 @@
       "url": "https://cuet.nta.nic.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "Information Bulletin",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/202601031633478370.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Syllabus",
+          "url": "https://cuet.nta.nic.in/cuetug-2026-syllabus/",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Information Bulletin",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/03/2025030146.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Syllabus",
+          "url": "https://cuet.nta.nic.in/syllabus/",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Score Card for CUET(UG) – 2026",
+          "url": "https://cuet.nta.nic.in/score-card-for-cuetug-2026/",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "NTA Declares the Result/NTA Scores of Common University Entrance Test (UG) – 2026 – reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/06/20260623716111016.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Final Answer Keys for CUET(UG) – 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/06/202606231857909583.pdf",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Display of Provisional Answer Keys and Question Papers with Recorded Responses for Answer Key Challenge of Common University Entrance Test [CUET (UG)]-2026 -reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/06/20260609478040431.pdf",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Release of admit cards for re-scheduled candidates for CUET (UG)- 2026 on 06-07 June 2026-reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/06/20260601958335840.pdf",
+          "stage": "Admit card",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Release of Admit Cards for Re-scheduled CUET (UG) 2026 Examination Candidates-reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/05/20260527559172511.pdf",
+          "stage": "Admit card",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Rescheduling of Common University Entrance Test [CUET (UG)] 2026– Reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/05/202605241460504032.pdf",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Score Card for CUET(UG) – 2026",
+          "url": "https://examinationservices.nic.in/ResultoService26/CUET2026/Login",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Admit Card for CUET(UG) – 2026",
+          "url": "https://examinationservices.nic.in/AdmitCardService/AcCuetUG/Login?enc=kEinmH8aTDfj7UJERQYzpuwaXWY32HbjAGdMV/iRIao=",
+          "stage": "Admit card",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:NEST",
@@ -7005,11 +7337,21 @@
         "Science"
       ],
       "level": 2,
-      "url": "https://www.nestexam.in/",
+      "url": "https://www.nestexam.in/?id=20",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "The 2027 eligibility page includes Class XII candidates passing in 2025 or 2026 and those appearing in 2027. Check all subject, marks and merit requirements.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "NEST 2027 eligibility criteria",
+          "url": "https://www.nestexam.in/?id=20",
+          "stage": "Eligibility",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:NATA",
@@ -7025,8 +7367,18 @@
       "url": "https://www.nata.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "The Council of Architecture portal lists the 2027 aptitude test. A scorecard or registration link for a previous year does not confirm a new application window.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "NATA 2027 registration updates",
+          "url": "https://www.nata.in/",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:NCHMCT JEE",
@@ -7042,8 +7394,95 @@
       "url": "https://exams.nta.nic.in/NCHM.jee/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "Score Card for NCHM JEE – 2026",
+          "url": "https://exams.nta.nic.in/score-card-for-nchm-jee-2026/",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Answer Key Challenge for NCHM – JEE 2026",
+          "url": "https://exams.nta.nic.in/answer-key-challenge-for-nchm-jee-2026/",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Admit Card for NCHM (JEE) – 2026",
+          "url": "https://exams.nta.nic.in/admit-card-for-nchm-jee-2026/",
+          "stage": "Admit card",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Advance City Intimation for NCHM(JEE) – 2026",
+          "url": "https://exams.nta.nic.in/advance-city-intimation-for-nchmjee-2026/",
+          "stage": "Exam city",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Information Bulletin",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2025/12/20260102470139941.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Declaration of Result of National Council for Hotel Management Joint Entrance Examination (NCHM JEE) – 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/05/20260523125892522.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Final Answer Keys for NCHM JEE – 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/05/202605231928143410.pdf",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Display of Provisional Answer Keys and Question Paper with Recorded Responses for Answer Key Challenge of National Council of Hotel Management Joint Entrance Examination (NCHM JEE) -2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/05/202605071108739801.pdf",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Release of Admit Card for National Council of Hotel Management Joint Entrance Examination (NCHMJEE) -2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/04/20260422937853205.pdf",
+          "stage": "Admit card",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Advance Intimation of Examination City allotted to the applicants of the National Council of Hotel Management Joint Entrance Examination (NCHM JEE) – 2026- Reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/04/20260416704669432.pdf",
+          "stage": "Exam city",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Correction in the Particulars of Online Application Form for National Council for Hotel Management Joint Entrance Examination (NCHM JEE) – 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/04/202604031634323776.pdf",
+          "stage": "Correction",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Extension of Online Application Registration for NCHM-JEE 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603301739028065.pdf",
+          "stage": "Extension",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:UCEED",
@@ -7056,11 +7495,92 @@
         "Design"
       ],
       "level": 2,
-      "url": "https://www.uceed.iitb.ac.in/",
+      "url": "https://www.uceed.iitb.ac.in/2027/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "IIT Bombay lists the examination on 17 January 2027 and the planned result date as 6 March 2027. Admission applications are separate.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "examDate": "2027-01-17",
+      "notices": [
+        {
+          "title": "Registration",
+          "url": "https://www.uceed.iitb.ac.in/2027/registration.html",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Important Dates",
+          "url": "https://www.uceed.iitb.ac.in/2027/important-dates.html",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Eligibility for Exam",
+          "url": "https://www.uceed.iitb.ac.in/2027/eligibility-exam.html",
+          "stage": "Eligibility",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Syllabus",
+          "url": "https://www.uceed.iitb.ac.in/2027/syllabus.html",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Admit Card",
+          "url": "https://www.uceed.iitb.ac.in/2027/admit-card.html",
+          "stage": "Admit card",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Admission Schedule",
+          "url": "https://www.uceed.iitb.ac.in/2027/admission-schedule.html",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Eligibility for Admission",
+          "url": "https://www.uceed.iitb.ac.in/2027/eligibility-admission.html",
+          "stage": "Eligibility",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Seat Allotment",
+          "url": "https://www.uceed.iitb.ac.in/2027/seat-allotment.html",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Information Brochure",
+          "url": "https://www.uceed.iitb.ac.in/2027/assets/downloads/docs/UCEED2027_Information_Brochure.pdf#view=FitV",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Results March 06, 2027 View Results and download Score Card from the Candidate Portal",
+          "url": "https://www.uceed.iitb.ac.in/2027/results.html",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "UCEED 2027 examination and BDes admission timeline",
+          "url": "https://www.uceed.iitb.ac.in/2027/",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:NID Entrance Exam · BDes",
@@ -7076,8 +7596,18 @@
       "url": "https://admissions.nid.edu/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "The 2027 BDes registration page marks applications closed. Check the institute portal for the next DAT stage.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "NID BDes 2027 • Application status",
+          "url": "https://www.admissions.nid.edu/NIDA2027/Registration.aspx?Program=BDES",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:NIFT Entrance Exam · BDes and BFTech",
@@ -7090,11 +7620,84 @@
         "Design"
       ],
       "level": 2,
-      "url": "https://www.nift.ac.in/",
+      "url": "https://exams.nta.nic.in/niftee/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "NIFTEE-2027 Application Form – UG and PG",
+          "url": "https://exams.nta.nic.in/niftee-2027-application-form-ug-pg/",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Information Bulletin",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/10/202610161124929715.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Prospectus",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/10/20261021961583779.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Advance Intimation for Allotment of Examination City and Facility for PwBD/PwD candidates to submit scribe details for NIFTEE-2027 – reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/202612211000987241.pdf",
+          "stage": "Exam city",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Re-opening of Correction Window of NIFTEE-2027 for Category Correction for Eligible Scheduled Tribe(ST) Candidates of Himachal Pradesh-reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/12/202612142004899250.pdf",
+          "stage": "Correction",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Correction in the Particulars of the Online Application Form for NIFTEE-2027 reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611301540088775.pdf",
+          "stage": "Correction",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Extension of Registration Dates for the National Institute of Fashion Technology Entrance Examination (NIFTEE)–2027",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf",
+          "stage": "Extension",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "NIFTEE-2027 Advance Intimation of Examination City – UG & PG",
+          "url": "https://exams.nta.nic.in/niftee-2027-advance-intimation-of-examination-city-ug-pg/",
+          "stage": "Exam city",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "NIFTEE-2027 Category Correction Window – UG & PG",
+          "url": "https://exams.nta.nic.in/niftee-2027-category-correction-window-ugpg/",
+          "stage": "Correction",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "NIFTEE-2027 Correction Window – UG and PG",
+          "url": "https://exams.nta.nic.in/niftee-2027-correction-window-ug-and-pg/",
+          "stage": "Correction",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:CLAT · UG",
@@ -7110,8 +7713,18 @@
       "url": "https://consortiumofnlus.ac.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "CLAT 2027 Press Release — Click to read the official press release",
+          "url": "https://consortiumofnlus.ac.in/clat-2027/notifications/Press_Release_CLAT_2027.pdf",
+          "stage": "Notice",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:AILET · BA LLB",
@@ -7127,8 +7740,19 @@
       "url": "https://nationallawuniversitydelhi.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "NLU Delhi declared the 2027 BA LLB entrance result on 17 December 2026. Counselling invitations are issued separately.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "resultDate": "2026-12-17",
+      "notices": [
+        {
+          "title": "AILET 2027 result and counselling invitations",
+          "url": "https://nationallawuniversitydelhi.in/notification/Counselling_Invitees_AILET_2027.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:WBJEE",
@@ -7142,11 +7766,70 @@
         "Pharmacy"
       ],
       "level": 2,
-      "url": "https://wbjeeb.nic.in/",
+      "url": "https://wbjeeb.nic.in/wbjee/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "Revised Online Decentralized Counselling Notification – WBJEE 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/09/202609011701958807.pdf",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Counselling Notification of WBJEE Pharmacy 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/08/20260806129733306.pdf",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Information Bulletin of WBJEE-2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/03/202603101506582412.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Round 3 Seat Allotment Result for WBJEE Pharmacy Counselling 2026",
+          "url": "https://admissions.nic.in/wbjeeb/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc9JHLZUYuMnwm0pj6qSl6F/JD5OYF1mSjTh15mJPfNpcU3GyObGncbotg8VExA8eAQ==",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Seat Matrix of WBJEE Engineering & Architecture counselling 2026",
+          "url": "https://admissions.nic.in/wbjeeb/Applicant/Report/SeatMatrixForm.aspx?enc=yVQCIiq12npg+pcvNJRdc0HDRnuJ9gFOaCInZL4j9NW30CHtS0gho2BQTEcrr6Wa",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Seat Matrix of WBJEE Pharmacy Counselling 2026",
+          "url": "https://admissions.nic.in/wbjeeb/Applicant/Report/SeatMatrixForm.aspx?enc=Nm7QwHILXclJQSv2YVS+7tp3HkDsUH3/XVklCubrnOvjYcCKMv4O7Qez5V4gjMii",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Round 3 Seat Allotment Result for WBJEE Engineering & Architecture",
+          "url": "https://admissions.nic.in/wbjeeb/Applicant/Root/Home.aspx?enc=89xw0ctRCXfaXHy3CACizLpnN4hL7tQkwKH1+3j3dPmXBswVHc0mAjf1lgb7WuZLxD5o1CFAE6ydF3/bnUXK1w==",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Rank Card for WBJEE 2026",
+          "url": "https://admissions.nic.in/wbjeeb/Applicant/Root/Home.aspx?enc=0kFzUT8aLZsg92MKVXOWmjEZNbWab2wrcKkSHbLzrjGGcdyhDw0LjnbjjxU4ol+vCQ6c3BM1UF07csqn6jBgkw==",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:GUJCET",
@@ -7163,8 +7846,32 @@
       "url": "https://gujcet.gseb.org/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "Technical Instructions",
+          "url": "https://gujcet.gseb.org/Instructions/gujcet-TechnicalInstruction.html",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Instructions For Filling Form (Gujarati)",
+          "url": "https://gujcet.gseb.org/Instructions/GUJARATI_INSTRUCTION.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Instructions For Filling Form (English)",
+          "url": "https://gujcet.gseb.org/Instructions/ENGLISH_INSTRUCTION.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:KCET",
@@ -7182,8 +7889,34 @@
       "url": "https://cetonline.karnataka.gov.in/kea/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Karnataka Examinations Authority lists this exam as UGCET. Use the undergraduate exam portal.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "UGCET 2027 official candidate information",
+          "url": "https://cetonline.karnataka.gov.in/kea/ugcet2027",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "UGCET - 2026 College Portal link.",
+          "url": "https://cetonline.karnataka.gov.in/ugcollegeportal2026/Login.aspx",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "UGCET (Undergraduate Common Entrance Test) - 2026",
+          "url": "https://cetonline.karnataka.gov.in/kea/ugcet2026",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false,
+          "cached": true
+        }
+      ]
     },
     {
       "id": "study:KEAM",
@@ -7200,8 +7933,25 @@
       "url": "https://cee.kerala.gov.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "KEAM 2027 : Collecting Certificates",
+          "url": "https://cee.kerala.gov.in/KEAM",
+          "stage": "Notice",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "KEAM 2026-Government Order relating to Scheduled Castes (SC) and Scheduled Tribes(ST)",
+          "url": "https://cee.kerala.gov.in/otherlinks/GO-CASTE_RELATED.pdf",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:MHT CET",
@@ -7218,8 +7968,18 @@
       "url": "https://cetcell.mahacet.org/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "The State CET Cell publishes the MHT CET test pattern on page 1 of the combined 2027 syllabus.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "MHT CET 2027 • Syllabus and marking scheme",
+          "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf#page=1",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:MHCET Law · Five-year LLB",
@@ -7235,8 +7995,18 @@
       "url": "https://cetcell.mahacet.org/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Use the five-year law syllabus for the integrated degree after Class 12.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "MAH LLB • Syllabus and marking scheme",
+          "url": "https://cetcell.mahacet.org/syllabus-and-marking-scheme/",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:TS EAMCET · TG EAPCET",
@@ -7254,8 +8024,83 @@
       "url": "https://eapcet.tgche.ac.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "Examination Schedule",
+          "url": "https://eapcet.tgche.ac.in/TGEAPCET/EAPCET_Dates.aspx",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Notification",
+          "url": "https://eapcet.tgche.ac.in/TGEAPCET/Notifications.aspx",
+          "stage": "Notice",
+          "seen": "2026-12-26",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Syllabus",
+          "url": "https://eapcet.tgche.ac.in/TGEAPCET/Syllabus.aspx",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Frequently Asked Questions (FAQ's)",
+          "url": "https://eapcet.tgche.ac.in/TGEAPCET/EAPCET_FAQS.aspx",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Know Your Registration Number",
+          "url": "https://eapcet.tgche.ac.in/TGEAPCET/EAPCET_ApplicationStatus.aspx",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Download Hall Ticket (E, A&P)",
+          "url": "https://eapcet.tgche.ac.in/TGEAPCET/EAPCET_GetHallTicket.aspx",
+          "stage": "Admit card",
+          "seen": "2026-12-26",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "View Results (E, A&P)",
+          "url": "https://eapcet.tgche.ac.in/TGEAPCET/EAPCET_GetResult.aspx",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Download Rank Card (E, A&P)",
+          "url": "https://eapcet.tgche.ac.in/TGEAPCET/EAPCET_RankCard.aspx",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Refund & Cancellation Policy",
+          "url": "https://eapcet.tgche.ac.in/TGEAPCET/Policy.aspx",
+          "stage": "Notice",
+          "seen": "2026-12-26",
+          "archive": false,
+          "cached": true
+        }
+      ]
     },
     {
       "id": "study:CUET PG",
@@ -7272,11 +8117,119 @@
         "Computer applications"
       ],
       "level": 3,
-      "url": "https://nta.gov.in/exams/cuet-pg/",
+      "url": "https://exams.nta.nic.in/cuet-pg/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "Declaration of result for Common University Entrance Test for Postgraduate Programmes (CUET (PG))-2026 Examination",
+          "url": "https://exams.nta.nic.in/declaration-of-result-for-common-university-entrance-test-for-postgraduate-programmes-cuet-pg-2026-examination/",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "Answer Key Challenge for CUET(PG) – 2026",
+          "url": "https://exams.nta.nic.in/answer-key-challenge-for-cuetpg-2026/",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "Release of Admit Card of CUET (PG)-2026 examination, to the Applicants scheduled to appear on 06, 07, 08, 09, 10, 11, 12, 13, 16, 17, 18, 19, 24, 25 & 27 March 2026",
+          "url": "https://exams.nta.nic.in/admit-card-of-cuet-pg-2026-examination-to-the-applicants-scheduled-to-appear-on-06-07-08-09-10-march-2026/",
+          "stage": "Admit card",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "Advance Intimation for Allotment of Examination City of CUET (PG)-2026 examination, to the Applicants scheduled to appear on 06, 07, 08, 09, 10, 11, 12, 13, 16, 17, 18, 19, 24, 25 & 27 March 2026.",
+          "url": "https://exams.nta.nic.in/advance-city-intimation-for-cuetpg-2026/",
+          "stage": "Exam city",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "Attention: Candidates are advised to refer to the syllabus currently available on the following link for Test Papers offered in CUET (PG)-2026: https://exams.nta.nic.in/cuet-pg/syllabus/.",
+          "url": "https://exams.nta.nic.in/attention-candidates-are-advised-to-refer-to-the-syllabus-currently-available-on-the-following-link-for-test-papers-offered-in-cuet-pg-2026-https-exams-nta-nic-in-cuet-pg-syllabus/",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "Clarification Regarding Conduct of Rescheduled CUET (PG) 2026 Examination and Methodology Adopted for Preparation of Results",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/06/202606141399769113.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "Availability of Scorecard for Common University Entrance Test for Postgraduation programmes (CUET (PG)) 2026 Examination On Digi locker.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/04/202604291876235601.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "Declaration of result for Common University Entrance Test for Postgraduate Programmes (CUET (PG))-2026 Examination – reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/04/202604241104483621.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "Advisory on provisional answer key(s) and challenges process for CUET (PG) 2026 Examination – reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/04/20260413645031166.pdf",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "Display of provisional answer key(s) and question paper with recorded responses for inviting challenges to the provisional answer key(s) of CUET (PG) 2026 Examination.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/04/20260411324530399.pdf",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "Release of Admit Card of CUET (PG)-2026 examination, to the Applicants scheduled to appear on 24, 25 and 27 March 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603181014449244.pdf",
+          "stage": "Admit card",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "Release of Admit Card of CUET (PG)-2026 examination, to the Applicants scheduled to appear on 16, 17, 18 and 19 March 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/20260312465845102.pdf",
+          "stage": "Admit card",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "Advance Intimation for Allotment of Examination City of CUET (PG)-2026 examination, to the Applicants scheduled to appear on 16, 17, 18, 19, 24, 25 & 27 March 2026.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/20260312375816655.pdf",
+          "stage": "Exam city",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "Release of Admit Card of CUET (PG)-2026 examination, to the Applicants scheduled to appear on 11, 12 & 13 March 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/20260307369967331.pdf",
+          "stage": "Admit card",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "Advisory and Instructions for the Candidates of the Common University Entrance Test CUET (PG) – 2026 – Reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/03/202603051558349022.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": true
+        }
+      ]
     },
     {
       "id": "study:CAT",
@@ -7292,8 +8245,18 @@
       "url": "https://iimcat.ac.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Use the IIM candidate portal for the relevant CAT cycle. Check the registration and scorecard sections separately.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "IIM CAT 2026 • Official candidate portal",
+          "url": "https://iimcat.ac.in/",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:CMAT",
@@ -7306,11 +8269,56 @@
         "Management"
       ],
       "level": 3,
-      "url": "https://nta.gov.in/exams/cmat/",
+      "url": "https://cmat.nta.nic.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "Information Bulletin",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "The Score Cards for CMAT-2025 and CMAT-2026 are available on DigiLocker.",
+          "url": "https://cmat.nta.nic.in/the-score-cards-for-cmat-2025-and-cmat-2026-are-available-on-digilocker/",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": true
+        },
+        {
+          "title": "CMAT-2027 Application Form",
+          "url": "https://cmat.nta.nic.in/cmat-2027-application-form-is-live/",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Extension of last date for submission of Online Applications for Common Management Admission Test (CMAT)-2027-reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/202612191487561391.pdf",
+          "stage": "Extension",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Inviting Online Applications for Common Management Admission Test(CMAT)-2027-reg.",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "CMAT-2027 application form",
+          "url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFU3Rihn/LCw46teQC5bcj4oiu/CnFSdpnIlae3eSeer3",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:IIT JAM",
@@ -7326,8 +8334,33 @@
       "url": "https://www.jam.iitkgp.ac.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "IIT Kharagpur lists 14 February 2027 for the exam and 18 March 2027 for the expected results. The extended registration deadline was 24 October 2026.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "examDate": "2027-02-14",
+      "notices": [
+        {
+          "title": "JAM 2027 Examination Schedule",
+          "url": "https://www.jam.iitkgp.ac.in/test-schedule.html",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Eligibility Criteria",
+          "url": "https://www.jam.iitkgp.ac.in/exam-eligibilityreq.html",
+          "stage": "Eligibility",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "JAM 2027 • Official calendar",
+          "url": "https://www.jam.iitkgp.ac.in/",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:GATE",
@@ -7344,8 +8377,53 @@
       "url": "https://gate2027.iitm.ac.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check your paper code in the IIT Madras schedule. Tentative dates can change.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "Important Dates",
+          "url": "https://gate2027.iitm.ac.in/important_dates",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Test Papers & Syllabus",
+          "url": "https://gate2027.iitm.ac.in/exam_papers_and_syllabus",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "GATE 2027 Paper Schedule",
+          "url": "https://gate2027.iitm.ac.in/examination_schedule",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Eligibility Criteria",
+          "url": "https://gate2027.iitm.ac.in/eligibility_criteria",
+          "stage": "Eligibility",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Notifications",
+          "url": "https://gate2027.iitm.ac.in/notifications",
+          "stage": "Notice",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "GATE 2027 Rejected Applications.",
+          "url": "https://gate2027.iitm.ac.in/rej_app_list",
+          "stage": "Notice",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:CEED",
@@ -7358,11 +8436,92 @@
         "Design"
       ],
       "level": 3,
-      "url": "https://www.ceed.iitb.ac.in/",
+      "url": "https://www.ceed.iitb.ac.in/2027/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "The exam is scheduled for 17 January 2027, 9 AM to noon. Admit card download is scheduled from 1 January 2027 at 1 PM.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "examDate": "2027-01-17",
+      "notices": [
+        {
+          "title": "Information Brochure",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED2027_Brochure.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Registration Portal",
+          "url": "https://ceedapp.iitb.ac.in/",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "CEED 2027 Information Brochure",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED2027_Brochure.pdf#view=FitV",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Answer Key",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2026_Answer_Key.pdf#view=FitV",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Answer Key",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2025_Answer_Key.pdf#view=FitV",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Answer Key",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2024_Answer_Key.pdf#view=FitV",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Answer Key",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2023_Answer_Key.pdf#view=FitV",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Answer Key",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2022_Answer_Key.pdf#view=FitV",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Answer Key",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2021_Final_Answer_Keys.pdf",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Answer Key",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED2020ans.pdf",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "CEED 2027 key dates and answer key timeline",
+          "url": "https://www.ceed.iitb.ac.in/2027/",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:NEET PG",
@@ -7378,8 +8537,18 @@
       "url": "https://natboard.edu.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the medical bulletin for internship and degree requirements. Counselling notices are separate from registration.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "NBEMS NEET PG 2026 • Joining advisory for counselling",
+          "url": "https://webmail.natboard.edu.in/natboard-data/publicnotice/Notice_202610243281.pdf",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:GPAT",
@@ -7395,8 +8564,18 @@
       "url": "https://natboard.edu.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "NBEMS publishes the graduate pharmacy test application notice and bulletin. Check the year before using an earlier notice.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "GPAT 2026 • Application notice",
+          "url": "https://www.natboard.edu.in/viewNotice.php?NBE=VG0rZVdaOWJ4OExQV2hnWk9INm41Zz09",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:MAH MCA CET",
@@ -7412,8 +8591,18 @@
       "url": "https://cetcell.mahacet.org/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "The State CET Cell publishes the MAH MCA CET test pattern on page 3 of the combined 2027 syllabus.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "MAH MCA CET 2027 • Syllabus and marking scheme",
+          "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf#page=3",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:TANCET",
@@ -7427,11 +8616,21 @@
         "Management"
       ],
       "level": 3,
-      "url": "https://tancet.annauniv.edu/",
+      "url": "https://tancet.annauniv.edu/tancet/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Anna University lists exam and scorecard information for MBA and MCA. CEETA-PG is a separate examination.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "Anna University • TANCET 2026 and scorecard information",
+          "url": "https://tancet.annauniv.edu/tancet/",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:CLAT · PG",
@@ -7447,8 +8646,18 @@
       "url": "https://consortiumofnlus.ac.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "CLAT 2027 Press Release — Click to read the official press release",
+          "url": "https://consortiumofnlus.ac.in/clat-2027/notifications/Press_Release_CLAT_2027.pdf",
+          "stage": "Notice",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:NID Entrance Exam · MDes",
@@ -7464,8 +8673,18 @@
       "url": "https://admissions.nid.edu/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "The MDes handbook lists a separate category certificate correction window for 15–31 January 2027. Check the handbook for the permitted changes.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "NID MDes 2027 • Admission handbook and edit window",
+          "url": "https://www.admissions.nid.edu/NIDA2027/download/MDES_AdmissionsHandbook2027-28.pdf",
+          "stage": "Correction",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:AILET · LLM",
@@ -7481,8 +8700,18 @@
       "url": "https://nationallawuniversitydelhi.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Use the LLM answer keys for the postgraduate programme. The undergraduate paper has a separate key.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "AILET 2027 • LLM final answer keys",
+          "url": "https://nationallawuniversitydelhi.in/llm/answer-key.html",
+          "stage": "Answer key",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:AP EAPCET",
@@ -7500,8 +8729,18 @@
       "url": "https://cets.apsche.ap.gov.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "APSCHE maintains a separate AP EAPCET schedule. Check the academic year before following registration instructions.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "AP EAPCET • 2026 important dates",
+          "url": "https://cets.apsche.ap.gov.in/EAPCET/EapcetHomepages/ImportantDates.aspx",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:BCECE",
@@ -7518,8 +8757,130 @@
       "url": "https://bceceboard.bihar.gov.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check your subject group before using the rank card or counselling link.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "online Counselling Portal of BCECE[ENGINEERING]-2026",
+          "url": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWvvSsCkKcG+Kcizck0pVdCvJE10jNAB9fCwdCq9SngLzU04BhEqfRCOVOMvxuXnrYg==",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "online Counselling Portal of BCECE[PCM/PCB/PCMB]-2026",
+          "url": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc5wulgtLg9pWGm9omP884uPShiS0dtQRvyXb/8/Nx4DK",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "online Counselling Portal of BCECE[CBA/MBA/MCA/PCA]-2026",
+          "url": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdcxyUH/pwQgFfmwZZGPHvTo7ncObmEq4fTE92BPm3sEfF",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Rank Card of BCECE-2026",
+          "url": "https://bceceboard.bihar.gov.in/web_RankCard/BCECE2026_RANK_CARD/",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "REVISED MOP-UP Round Seat Allotment Result of BCECE[ENGINEERING]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/REV_PCM26_ALT_R3.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "MOP-UP Round Seat Allotment Result of BCECE-JOINT[PCM/PCB/PCMB]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_JT26_ALT_R3.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "MOP-UP Round Seat Allotment Result of BCECE-AGRICULTURE[CBA/MBA/MCA/PCA]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_AGR26_ALT_R3.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "MOP-UP Round Seat Matrix of BCECE[Engineering]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Seat/BC_PCM26_SM_R3.pdf",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "MOP-UP Round Seat Matrix for BCECE[PCM/PCB/PCMB]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Seat/BC_JT26_SM_R3.pdf",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "MOP-UP Round Seat Matrix for BCECE[CBA/MBA/MCA/PCA]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Seat/BC_AGR26_SM_R3.pdf",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Revised Second Round Seat Allotment Result of BCECE[ENGINEERING]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/PCM26_ALT_REV_R2.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Second Round Seat Allotment Result of BCECE[ENGINEERING]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/PCM26_ALT_R2.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Second Round Seat Allotment Result of BCECE-JOINT[PCM/PCB/PCMB]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_JT26_ALT_R2.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Second Round Seat Allotment Result of BCECE-AGRICULTURE[CBA/MBA/MCA/PCA]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_AGR26_ALT_R2.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "First Round Seat Allotment Result of BCECE[ENGINEERING]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/PCM26_ALT_R1.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "First Round Seat Allotment Result of BCECE-JOINT[PCM/PCB/PCMB]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_JT26_ALT_R1.pdf",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "BCECE 2026 prospectus",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Pros/PROS_BC26.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:JCECE",
@@ -7535,8 +8896,18 @@
       "url": "https://jceceb.jharkhand.gov.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "The Jharkhand board publishes a separate information bulletin for agriculture and allied programmes.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "JCECE 2026 • Agriculture and allied courses bulletin",
+          "url": "https://jceceb.jharkhand.gov.in/download/2033.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:IISER IAT · BS and BS-MS",
@@ -7552,8 +8923,68 @@
       "url": "https://www.iiseradmission.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "IISER lists a computer-based exam with 60 questions across biology, chemistry, mathematics and physics.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "examDate": "2027-06-06",
+      "notices": [
+        {
+          "title": "Eligibility Criteria",
+          "url": "https://www.iiseradmission.in/eligibility",
+          "stage": "Eligibility",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Seat Matrix (2,343 Seats)",
+          "url": "https://www.iiseradmission.in/seat",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Comprehensive Syllabus",
+          "url": "https://www.iiseradmission.in/iat#syllabus",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Important Dates",
+          "url": "https://www.iiseradmission.in/dates",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Application Fee & Seat Acceptance Fee (SAF) Soon SAF amount ₹ 35,000 / ₹ 17,500 and withdrawal refund rules",
+          "url": "https://www.iiseradmission.in/fees",
+          "stage": "Notice",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Download Forms & Certificates Soon Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats",
+          "url": "https://www.iiseradmission.in/downloads",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Frequently Asked Questions (FAQs) Detailed answers for candidates and parents",
+          "url": "https://www.iiseradmission.in/faqs",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "url": "https://www.iiseradmission.in/",
+          "stage": "Schedule",
+          "title": "IISER IAT • Examination date 2027-06-06",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:JENPAS UG",
@@ -7566,11 +8997,49 @@
         "Nursing"
       ],
       "level": 2,
-      "url": "https://wbjeeb.nic.in/",
+      "url": "https://wbjeeb.nic.in/jenpas-ug/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "Information Bulletin of JENPAS(UG) -2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/08/20260808892082586.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Counselling Notification of JENPAS(UG)-2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/08/2026080595615816.pdf",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Round 3 Seat Allotment Result for JENPAS(UG) Counselling 2026",
+          "url": "https://admissions.nic.in/wbjeeb/Applicant/root/home.aspx?enc=yVQCIiq12npg+pcvNJRdc1g2ISS6uvcbD8bPFNs+fxjzPKEfxbp5XU9Ob6Lb26vrAo0qmBG39/zTkJJAp2O+gA==",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Seat Matrix of JENPAS-UG 2026 Counselling",
+          "url": "https://admissions.nic.in/wbjeeb/Applicant/Report/SeatMatrixForm.aspx?enc=Nm7QwHILXclJQSv2YVS+7vsPMX9WZ976cz0z6aJtU+MbS6BSHj+fAu8TVVXKPdP5",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Rank Card for JENPAS-UG 2026",
+          "url": "https://admissions.nic.in/WBJEEB/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc49G1owlgIF3ycBDL6uizjcOsNlsGly++mS72X+0TTs5HmSyfLUJYRJMhbLfKeTAXQ==",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:Kerala LLB 5 Year",
@@ -7586,8 +9055,18 @@
       "url": "https://cee.kerala.gov.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Use the integrated five-year LLB portal for undergraduate admissions.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "Integrated Five Year LL.B 2026 - Candidate Portal",
+          "url": "https://cee.kerala.gov.in/llb52026/",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:Kerala LLB 3 Year",
@@ -7603,8 +9082,18 @@
       "url": "https://cee.kerala.gov.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "The three-year LLB is a separate graduate-entry route. Check candidate notices on the CEE site.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "Three Year LL.B 2026 - Candidate Portal",
+          "url": "https://cee.kerala.gov.in/llb32026/",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:MAH BHMCT CET",
@@ -7620,8 +9109,18 @@
       "url": "https://cetcell.mahacet.org/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "The State CET Cell publishes the MAH BHMCT CET test pattern on page 7 of the combined 2027 syllabus.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "MAH BHMCT CET 2027 • Syllabus and marking scheme",
+          "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf#page=7",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:MAH MHMCT CET",
@@ -7637,8 +9136,18 @@
       "url": "https://cetcell.mahacet.org/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "The State CET Cell publishes the MAH MHMCT CET test pattern on page 4 of the combined 2027 syllabus.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "MAH MHMCT CET 2027 • Syllabus and marking scheme",
+          "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf#page=4",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:WB JECA",
@@ -7651,11 +9160,49 @@
         "Computer applications"
       ],
       "level": 3,
-      "url": "https://wbjeeb.nic.in/",
+      "url": "https://wbjeeb.nic.in/jeca/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "Counselling Notification of JECA 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/09/202609201636580367.pdf",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Information Bulletin of JECA 2026",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/04/202604081891089960.pdf",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Seat Allotment Result of Round 3 for JECA Counselling 2026",
+          "url": "https://admissions.nic.in/Wbjeeb/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc/atI4W7u6T2Q/jXKzKKRVYFEB98km7CXJKWaP3AY0nLzrooVps57HCbzqJXZqgY0g==",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Seat Matrix of JECA 2026 Counselling",
+          "url": "https://admissions.nic.in/wbjeeb/Applicant/Report/SeatMatrixForm.aspx?enc=yVQCIiq12npg+pcvNJRdc/atI4W7u6T2Q/jXKzKKRVbdqsSp7eM91vL2eVk1Di+l",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Rank Card for JECA 2026",
+          "url": "https://admissions.nic.in/wbjeeb/applicant/root/home.aspx?enc=yVQCIiq12npg+pcvNJRdc7dXGki+XRsAVI0aCbKODpZow9zTYcLZUxzsTITiHP2RPqOV1h4RwGMhwn8Cjxv/HA==",
+          "stage": "Result",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:AP ICET",
@@ -7672,8 +9219,18 @@
       "url": "https://cets.apsche.ap.gov.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "APSCHE maintains a separate AP ICET schedule. Check the academic year before following registration instructions.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "AP ICET • 2026 important dates",
+          "url": "https://cets.apsche.ap.gov.in/ICET/ICETHomePages/ImportantDates.aspx",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:AP EdCET",
@@ -7689,8 +9246,18 @@
       "url": "https://cets.apsche.ap.gov.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "APSCHE maintains a separate AP EdCET schedule. Check the academic year before following registration instructions.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "AP EdCET • 2026 important dates",
+          "url": "https://cets.apsche.ap.gov.in/EDCET/EDCETHomePages/ImportantDates",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:Karnataka PGCET",
@@ -7708,8 +9275,18 @@
       "url": "https://cetonline.karnataka.gov.in/kea/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "The postgraduate portal covers MBA, MCA, MTech and MArch routes. Verify the cycle and course before applying.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "PGCET 2026 • Course and candidate information",
+          "url": "https://cetonline.karnataka.gov.in/kea/pgcet2026",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:AIIMS M.Sc Nursing",
@@ -7725,8 +9302,18 @@
       "url": "https://www.aiimsexams.ac.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Use the MSc Nursing entry in the AIIMS calendar and check speciality requirements in the prospectus.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "AIIMS examination calendar • MSc Nursing",
+          "url": "https://aiimsexams.ac.in/landingpage/key-dates",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     },
     {
       "id": "study:JKBOPEE B.Sc Nursing",
@@ -7742,8 +9329,19 @@
       "url": "https://jkbopee.gov.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": null,
+      "notices": [
+        {
+          "title": "In view of the various representations received from various stake holders, the Board has decided to conduct CET(Common Entrance Test) for B.Sc.Nursing-2027. Detailed Notification will be issued separately.",
+          "url": "https://jkbopee.gov.in/Pdf/Downloader.ashx?nid=19541&type=n",
+          "stage": "Notice",
+          "seen": "2026-12-26",
+          "archive": false,
+          "cached": true
+        }
+      ]
     },
     {
       "id": "study:JEECUP · Group A",
@@ -7759,14 +9357,59 @@
       "url": "https://jeecup.admissions.nic.in/",
       "stage": "Exam guide",
       "sourceType": "guide",
-      "detail": "Exam directory entry. Check the official site for subject requirements, age limits, course eligibility and current registration dates.",
-      "status": "Directory listing"
+      "detail": "Check the official notices below for dates and course requirements.",
+      "status": "Directory listing",
+      "portalCheck": "2026-12-26",
+      "notices": [
+        {
+          "title": "Information Bulletin",
+          "url": "https://jeecup.admissions.nic.in/information-bulletin/",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Schedule",
+          "url": "https://jeecup.admissions.nic.in/examination-schedule/",
+          "stage": "Schedule",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Seat Matrix",
+          "url": "https://jeecup.admissions.nic.in/seat-matrix/",
+          "stage": "Counselling",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Help Center List – 2027",
+          "url": "https://jeecup.admissions.nic.in/document/help-center-list-2027/",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Information Brochure – 2027",
+          "url": "https://jeecup.admissions.nic.in/document/final-information-brochure-2027/",
+          "stage": "Information",
+          "seen": "2026-12-26",
+          "archive": false
+        },
+        {
+          "title": "Online Application Form for UPJEE (Polytechnic) 2027",
+          "url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
+          "stage": "Registration",
+          "seen": "2026-12-26",
+          "archive": false
+        }
+      ]
     }
   ],
   "health": {
-    "NTA": "2026-12-26T18:59:14+05:30",
-    "BPSC": "2026-12-26T18:59:14+05:30",
-    "Sarkari Result": "2026-12-26T18:59:14+05:30"
+    "NTA": "2026-12-26T20:11:38+05:30",
+    "BPSC": "2026-12-26T20:11:38+05:30",
+    "Sarkari Result": "2026-12-26T20:11:38+05:30"
   },
   "results": {
     "bpsc-38-2025": "2026-11-23"
@@ -7800,7 +9443,7 @@
     "Uttar Pradesh PSC": "No matching notices",
     "Uttarakhand PSC": "Unavailable",
     "West Bengal PSC": "Unavailable",
-    "IBPS": "Unavailable",
+    "IBPS": "Notices found",
     "CBSE": "Notices found",
     "UPSC": "No matching notices",
     "UPSC Online": "No matching notices",
@@ -7890,7 +9533,7 @@
     "Tamil Nadu Medical Services Recruitment Board": "Unavailable",
     "Telangana EAPCET": "Unavailable",
     "Andhra Pradesh State Council of Higher Education": "Unavailable",
-    "Andhra Pradesh EAPCET": "Unavailable",
+    "Andhra Pradesh EAPCET": "No matching notices",
     "Andhra Pradesh Police": "Unavailable",
     "Odisha Staff Selection Commission": "Unavailable",
     "Odisha Sub-ordinate Staff Selection Commission": "No matching notices",
@@ -7942,7 +9585,7 @@
     "IIM Ahmedabad Admissions": "No matching notices",
     "IIM Calcutta Admissions": "No matching notices",
     "IIM Kozhikode Admissions": "No matching notices",
-    "IIM Lucknow Admissions": "Unavailable",
+    "IIM Lucknow Admissions": "No matching notices",
     "IIM Indore Admissions": "No matching notices",
     "Board of Secondary Education, Andhra Pradesh": "Unavailable",
     "Board of Intermediate Education, Andhra Pradesh": "Unavailable",
@@ -8007,11 +9650,60 @@
     "GovExamTracker defence": "2 new notices",
     "Sarkari Result Jobs": "53 listings",
     "Sarkari Result Entrance": "6 listings",
-    "IndGovtJobs": "58 listings",
+    "IndGovtJobs": "59 listings",
     "NIT Warangal": "Official notice checked",
     "UIIC": "Review required",
     "Shiksha entrance index": "Reviewed index 2026-12-26 • 30 exams",
     "Collegedunia entrance index": "Reviewed index 2026-12-26 • 18 exams",
-    "AglaSem entrance index": "Public index • 38 exams"
+    "AglaSem entrance index": "Public index • 38 exams",
+    "study:JEE Main": "Official notices",
+    "study:JEE Advanced": "Official notices",
+    "study:NEET UG": "Official notices",
+    "study:AIIMS Nursing · BSc (Hons) Nursing": "Reviewed references",
+    "study:CUET UG": "Official notices",
+    "study:NEST": "Reviewed references",
+    "study:NATA": "Reviewed references",
+    "study:NCHMCT JEE": "Official notices",
+    "study:UCEED": "Official notices",
+    "study:NID Entrance Exam · BDes": "Reviewed references",
+    "study:NIFT Entrance Exam · BDes and BFTech": "Official notices",
+    "study:CLAT · UG": "Official notices",
+    "study:AILET · BA LLB": "Reviewed references",
+    "study:WBJEE": "Official notices",
+    "study:GUJCET": "Official notices",
+    "study:KCET": "Reviewed references",
+    "study:KEAM": "Official notices",
+    "study:MHT CET": "Reviewed references",
+    "study:MHCET Law · Five-year LLB": "Reviewed references",
+    "study:TS EAMCET · TG EAPCET": "Reviewed references",
+    "study:CUET PG": "Official notices",
+    "study:CAT": "Reviewed references",
+    "study:CMAT": "Official notices",
+    "study:IIT JAM": "Official notices",
+    "study:GATE": "Official notices",
+    "study:CEED": "Official notices",
+    "study:NEET PG": "Reviewed references",
+    "study:GPAT": "Reviewed references",
+    "study:MAH MCA CET": "Reviewed references",
+    "study:TANCET": "Reviewed references",
+    "study:CLAT · PG": "Official notices",
+    "study:NID Entrance Exam · MDes": "Reviewed references",
+    "study:AILET · LLM": "Reviewed references",
+    "study:AP EAPCET": "Reviewed references",
+    "study:BCECE": "Official notices",
+    "study:JCECE": "Reviewed references",
+    "study:IISER IAT · BS and BS-MS": "Official notices",
+    "study:JENPAS UG": "Official notices",
+    "study:Kerala LLB 5 Year": "Official notices",
+    "study:Kerala LLB 3 Year": "Official notices",
+    "study:MAH BHMCT CET": "Reviewed references",
+    "study:MAH MHMCT CET": "Reviewed references",
+    "study:WB JECA": "Official notices",
+    "study:AP ICET": "Reviewed references",
+    "study:AP EdCET": "Reviewed references",
+    "study:Karnataka PGCET": "Reviewed references",
+    "study:AIIMS M.Sc Nursing": "Reviewed references",
+    "study:JKBOPEE B.Sc Nursing": "Reviewed references",
+    "study:JEECUP · Group A": "Official notices"
   }
 }
