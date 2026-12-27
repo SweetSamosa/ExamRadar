@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T06:27:28+05:30",
+  "checked": "2026-12-27T16:02:32+05:30",
   "items": [
     {
       "title": "Facility to withdraw candidature with partial refund of application fee - JEE (Main) 2027-(Session 1) - reg.",
@@ -1319,6 +1319,24 @@
       "sector": "State PCS"
     },
     {
+      "id": "https://www.cbse.gov.in/cbsenew/documents/Detailed_Notification_17122026.pdf",
+      "title": "CBSE recruitment on deputation • 2026",
+      "url": "https://www.cbse.gov.in/cbsenew/documents/Detailed_Notification_17122026.pdf",
+      "site": "CBSE",
+      "state": "Central",
+      "name": "CBSE • Deputation",
+      "stage": "Applications",
+      "level": 3,
+      "category": "Jobs",
+      "status": "One official record • page 1",
+      "opens": "2026-12-18",
+      "close": "2027-02-02",
+      "apply": "https://www.cbse.gov.in/cbsenew/recruitment.html",
+      "detail": "Five posts across four roles. Online submission only. The initial deputation is three years.",
+      "eligibility": "For serving officers meeting the role-specific criteria. Maximum age 56 on the closing date. See pages 6–9 for service, qualification and experience requirements.",
+      "seen": "2026-12-27"
+    },
+    {
       "id": "https://www.cbse.gov.in/cbsenew/documents/DRQ2026_Tier-II_Result_notice_15052026.pdf",
       "title": "Result Notice for DRQ2026 (Tier-II) examination (358 KB) 15/05/2026",
       "url": "https://www.cbse.gov.in/cbsenew/documents/DRQ2026_Tier-II_Result_notice_15052026.pdf",
@@ -1514,19 +1532,6 @@
       "seen": "2026-12-27"
     },
     {
-      "id": "https://www.cbse.gov.in/cbsenew/documents/Press_Note_8_KVS_NVS_2025_30082026.pdf",
-      "title": "Press Release : KVS/NVS Recruitment Drive - 2025 (8th Phase) (312 KB) 30/08/2026",
-      "url": "https://www.cbse.gov.in/cbsenew/documents/Press_Note_8_KVS_NVS_2025_30082026.pdf",
-      "site": "CBSE",
-      "state": "Central",
-      "name": "CBSE • Press Release : KVS/NVS Recruitment Drive - 2025 (8th Phas",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official listing • Check PDF for dates",
-      "seen": "2026-12-27"
-    },
-    {
       "id": "https://www.barc.gov.in/careers/barc_ts_OCES_DGFS_brochure.pdf",
       "title": "Online applications are invited for Admission in BARC Training School against OCES/DGFS-2027",
       "url": "https://www.barc.gov.in/careers/barc_ts_OCES_DGFS_brochure.pdf",
@@ -1597,12 +1602,12 @@
       "seen": "2026-12-27"
     },
     {
-      "id": "https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026.pdf",
-      "title": "Vacancy announcement by the United Nations post of Police Reform Coordinator, P-5 in the United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic (MINUSCA), atBangui - reg.",
-      "url": "https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026.pdf",
+      "id": "https://www.mha.gov.in/files/whats_new_documents/EGazetteID_23122026.pdf",
+      "title": "E-Gazetted Notification in r/o Awardees of Medal for Gallantry (GM), President Medal for Distinguished Service (PSM) and (MSM) awarded on the occasion of Independence Day-2026 -reg.",
+      "url": "https://www.mha.gov.in/files/whats_new_documents/EGazetteID_23122026.pdf",
       "site": "Ministry of Home Affairs",
       "state": "Central",
-      "name": "Vacancy announcement by the United Nations post of Police Reform Coordinator, ",
+      "name": "E-Gazetted Notification in r/o Awardees of Medal for Gallantry (GM), President",
       "stage": "Notice",
       "level": 0,
       "category": "Jobs",
@@ -1611,12 +1616,12 @@
       "seen": "2026-12-27"
     },
     {
-      "id": "https://www.mha.gov.in/files/whats_new_documents/Police2_22092026.pdf",
-      "title": "Vacancy announcement for the post of Deputy Police Commissioner, D-1 in MINUSCA – reg.",
-      "url": "https://www.mha.gov.in/files/whats_new_documents/Police2_22092026.pdf",
+      "id": "https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026.pdf",
+      "title": "Vacancy announcement by the United Nations post of Police Reform Coordinator, P-5 in the United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic (MINUSCA), atBangui - reg.",
+      "url": "https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026.pdf",
       "site": "Ministry of Home Affairs",
       "state": "Central",
-      "name": "Vacancy announcement for the post of Deputy Police Commissioner, D-1 in MINUSC",
+      "name": "Vacancy announcement by the United Nations post of Police Reform Coordinator, ",
       "stage": "Notice",
       "level": 0,
       "category": "Jobs",
@@ -2709,96 +2714,6 @@
       "sector": "State PSU"
     },
     {
-      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjQ=",
-      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjQ=",
-      "title": "Junior Accountant, 2026",
-      "name": "Junior Accountant, 2026",
-      "stage": "Notice",
-      "state": "Rajasthan",
-      "site": "Rajasthan High Court",
-      "sourceType": "regional",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official notice • Confirm the latest dates with the authority.",
-      "seen": "2026-12-27",
-      "sector": "Judiciary"
-    },
-    {
-      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjI=",
-      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjI=",
-      "title": "Assistant Stamp Reporter and Court Fee Examiners, 2026",
-      "name": "Assistant Stamp Reporter and Court Fee Examiners, 2026",
-      "stage": "Notice",
-      "state": "Rajasthan",
-      "site": "Rajasthan High Court",
-      "sourceType": "regional",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official notice • Confirm the latest dates with the authority.",
-      "seen": "2026-12-27",
-      "sector": "Judiciary"
-    },
-    {
-      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjE=",
-      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjE=",
-      "title": "Stenographer for District Court and DLSAs 2026",
-      "name": "Stenographer for District Court and DLSAs 2026",
-      "stage": "Notice",
-      "state": "Rajasthan",
-      "site": "Rajasthan High Court",
-      "sourceType": "regional",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official notice • Confirm the latest dates with the authority.",
-      "seen": "2026-12-27",
-      "sector": "Judiciary"
-    },
-    {
-      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjA=",
-      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjA=",
-      "title": "Senior Personal Assistant cum Judgement Writer 2026",
-      "name": "Senior Personal Assistant cum Judgement Writer 2026",
-      "stage": "Notice",
-      "state": "Rajasthan",
-      "site": "Rajasthan High Court",
-      "sourceType": "regional",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official notice • Confirm the latest dates with the authority.",
-      "seen": "2026-12-27",
-      "sector": "Judiciary"
-    },
-    {
-      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NTk=",
-      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NTk=",
-      "title": "Personal Assistant cum Judgement Writer, 2026",
-      "name": "Personal Assistant cum Judgement Writer, 2026",
-      "stage": "Notice",
-      "state": "Rajasthan",
-      "site": "Rajasthan High Court",
-      "sourceType": "regional",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official notice • Confirm the latest dates with the authority.",
-      "seen": "2026-12-27",
-      "sector": "Judiciary"
-    },
-    {
-      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NTg=",
-      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NTg=",
-      "title": "Legal Researcher, 2026",
-      "name": "Legal Researcher, 2026",
-      "stage": "Notice",
-      "state": "Rajasthan",
-      "site": "Rajasthan High Court",
-      "sourceType": "regional",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official notice • Confirm the latest dates with the authority.",
-      "seen": "2026-12-27",
-      "sector": "Judiciary"
-    },
-    {
       "id": "https://police.nagaland.gov.in/constables-gd-recruitment-2026-nagaland-police/",
       "url": "https://police.nagaland.gov.in/constables-gd-recruitment-2026-nagaland-police/",
       "title": "CONSTABLES (GD) RECRUITMENT-2026, NAGALAND POLICE",
@@ -2922,6 +2837,32 @@
       "level": 0,
       "category": "Jobs",
       "status": "Official notice • Confirm the latest dates with the authority.",
+      "seen": "2026-12-27"
+    },
+    {
+      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-PO_MT-XVI_Vacancy_Update3.pdf",
+      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-PO_MT-XVI_Vacancy_Update3.pdf",
+      "name": "IBPS • Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
+      "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
+      "site": "IBPS",
+      "category": "Jobs",
+      "state": "Central",
+      "level": 0,
+      "stage": "Notice",
+      "status": "Official notice • Check dates on the portal",
+      "seen": "2026-12-27"
+    },
+    {
+      "id": "https://www.ibps.in/wp-content/uploads/Annexure-I_PO_Updated-on-24.12.2026.pdf",
+      "url": "https://www.ibps.in/wp-content/uploads/Annexure-I_PO_Updated-on-24.12.2026.pdf",
+      "name": "IBPS • Updated Vacancies as on 24.12.2026 for Common Recruitment Process for ",
+      "title": "Updated Vacancies as on 24.12.2026 for Common Recruitment Process for CRP-PO/MTs-XVI",
+      "site": "IBPS",
+      "category": "Jobs",
+      "state": "Central",
+      "level": 0,
+      "stage": "Notice",
+      "status": "Official notice • Check dates on the portal",
       "seen": "2026-12-27"
     },
     {
@@ -3551,6 +3492,21 @@
         }
       ],
       "linkChecked": "2026-12-27"
+    },
+    {
+      "id": "https://www.sarkariresult.com/2026/lic-hfl-junior-assistant-dec26/",
+      "name": "LIC HFL Junior Assistant",
+      "title": "LIC HFL Junior Assistant Online Form 2027",
+      "url": "https://www.sarkariresult.com/2026/lic-hfl-junior-assistant-dec26/",
+      "state": "Central",
+      "site": "Sarkari Result",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2027-01-10",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-27"
     },
     {
       "id": "https://www.sarkariresult.com/2026/airforce-afcat-01-2027/",
@@ -4875,6 +4831,32 @@
       "linkChecked": "2026-12-27"
     },
     {
+      "id": "https://www.sarkariresult.com/2027/nta-jeemain-session-ii-2027/",
+      "name": "NTA JEEMAIN Session II",
+      "title": "NTA JEEMAIN Session II Online Form 2027",
+      "url": "https://www.sarkariresult.com/2027/nta-jeemain-session-ii-2027/",
+      "state": "Central",
+      "site": "Sarkari Result",
+      "stage": "Check dates",
+      "category": "Entrance",
+      "level": 0,
+      "reportedClose": "2027-02-03",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-27",
+      "officialLinks": [
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://jeemain.nta.nic.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-27"
+    },
+    {
       "id": "https://www.sarkariresult.com/2027/awes-army-public-school-cet-jan27/",
       "name": "AWES Army Public School CET",
       "title": "AWES Army Public School CET Admission Online Form 2027",
@@ -5011,6 +4993,77 @@
         }
       ],
       "linkChecked": "2026-12-27"
+    },
+    {
+      "id": "https://www.indgovtjobs.in/2026/11/kea-lecturer-recruitment.html",
+      "name": "KEA Lecturer",
+      "title": "KEA Lecturer Recruitment 2026 - Apply Online for 778 Posts",
+      "url": "https://www.indgovtjobs.in/2026/11/kea-lecturer-recruitment.html",
+      "state": "Karnataka",
+      "site": "IndGovtJobs",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2026-12-31",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-27",
+      "officialLinks": [
+        {
+          "url": "https://cetonline.karnataka.gov.in/keawebentry456/dsepuerpc2026/PU_RPC_NOTI_26112026kannada.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://cetonline.karnataka.gov.in/kea/",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-27"
+    },
+    {
+      "id": "https://www.indgovtjobs.in/2026/11/bhel-engineer-executive-trainee.html",
+      "name": "BHEL Engineer Executive Trainee",
+      "title": "BHEL Engineer Executive Trainee Recruitment 2027 - Apply Online 200 Posts",
+      "url": "https://www.indgovtjobs.in/2026/11/bhel-engineer-executive-trainee.html",
+      "state": "Central",
+      "site": "IndGovtJobs",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2026-12-28",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-27",
+      "officialLinks": [
+        {
+          "url": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://careers.bhel.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-27",
+      "sector": "Central PSU",
+      "employer": "BHEL",
+      "origin": "https://careers.bhel.in/",
+      "reportedPosts": "200"
+    },
+    {
+      "id": "https://www.indgovtjobs.in/2026/12/bank-of-baroda-ai-engineer-recruitment.html",
+      "name": "Bank of Baroda AI Engineer",
+      "title": "Bank of Baroda AI Engineer Recruitment 2026 - Apply Online for 105 Posts",
+      "url": "https://www.indgovtjobs.in/2026/12/bank-of-baroda-ai-engineer-recruitment.html",
+      "state": "Central",
+      "site": "IndGovtJobs",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2026-12-28",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-27"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/hemrl-drdo-paid-internship.html",
@@ -6086,36 +6139,6 @@
       "linkChecked": "2026-12-27"
     },
     {
-      "id": "https://www.indgovtjobs.in/2026/11/bhel-engineer-executive-trainee.html",
-      "name": "BHEL Engineer Executive Trainee",
-      "title": "BHEL Engineer Executive Trainee Recruitment 2027 - Apply Online 200 Posts",
-      "url": "https://www.indgovtjobs.in/2026/11/bhel-engineer-executive-trainee.html",
-      "state": "Central",
-      "site": "IndGovtJobs",
-      "stage": "Check dates",
-      "category": "Jobs",
-      "level": 0,
-      "reportedClose": "2026-12-28",
-      "sourceType": "publisher",
-      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-27",
-      "officialLinks": [
-        {
-          "url": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
-          "kind": "Document"
-        },
-        {
-          "url": "https://careers.bhel.in/",
-          "kind": "Official site"
-        }
-      ],
-      "linkChecked": "2026-12-27",
-      "sector": "Central PSU",
-      "employer": "BHEL",
-      "origin": "https://careers.bhel.in/",
-      "reportedPosts": "200"
-    },
-    {
       "id": "https://www.indgovtjobs.in/2026/12/bank-of-baroda-various-department.html",
       "name": "Bank of Baroda Various Department",
       "title": "Bank of Baroda Various Department Recruitment 2026 - Apply Online for 138 Posts",
@@ -6306,6 +6329,96 @@
       "seen": "2026-12-27"
     },
     {
+      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjQ=",
+      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjQ=",
+      "title": "Junior Accountant, 2026",
+      "name": "Junior Accountant, 2026",
+      "stage": "Notice",
+      "state": "Rajasthan",
+      "site": "Rajasthan High Court",
+      "sourceType": "regional",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Cached notice • last seen 2026-12-27",
+      "seen": "2026-12-27",
+      "sector": "Judiciary"
+    },
+    {
+      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjI=",
+      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjI=",
+      "title": "Assistant Stamp Reporter and Court Fee Examiners, 2026",
+      "name": "Assistant Stamp Reporter and Court Fee Examiners, 2026",
+      "stage": "Notice",
+      "state": "Rajasthan",
+      "site": "Rajasthan High Court",
+      "sourceType": "regional",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Cached notice • last seen 2026-12-27",
+      "seen": "2026-12-27",
+      "sector": "Judiciary"
+    },
+    {
+      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjE=",
+      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjE=",
+      "title": "Stenographer for District Court and DLSAs 2026",
+      "name": "Stenographer for District Court and DLSAs 2026",
+      "stage": "Notice",
+      "state": "Rajasthan",
+      "site": "Rajasthan High Court",
+      "sourceType": "regional",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Cached notice • last seen 2026-12-27",
+      "seen": "2026-12-27",
+      "sector": "Judiciary"
+    },
+    {
+      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjA=",
+      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjA=",
+      "title": "Senior Personal Assistant cum Judgement Writer 2026",
+      "name": "Senior Personal Assistant cum Judgement Writer 2026",
+      "stage": "Notice",
+      "state": "Rajasthan",
+      "site": "Rajasthan High Court",
+      "sourceType": "regional",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Cached notice • last seen 2026-12-27",
+      "seen": "2026-12-27",
+      "sector": "Judiciary"
+    },
+    {
+      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NTk=",
+      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NTk=",
+      "title": "Personal Assistant cum Judgement Writer, 2026",
+      "name": "Personal Assistant cum Judgement Writer, 2026",
+      "stage": "Notice",
+      "state": "Rajasthan",
+      "site": "Rajasthan High Court",
+      "sourceType": "regional",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Cached notice • last seen 2026-12-27",
+      "seen": "2026-12-27",
+      "sector": "Judiciary"
+    },
+    {
+      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NTg=",
+      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NTg=",
+      "title": "Legal Researcher, 2026",
+      "name": "Legal Researcher, 2026",
+      "stage": "Notice",
+      "state": "Rajasthan",
+      "site": "Rajasthan High Court",
+      "sourceType": "regional",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Cached notice • last seen 2026-12-27",
+      "seen": "2026-12-27",
+      "sector": "Judiciary"
+    },
+    {
       "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
       "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
       "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
@@ -6328,32 +6441,6 @@
       "stage": "Notice",
       "level": 0,
       "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-27",
-      "seen": "2026-12-27"
-    },
-    {
-      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-PO_MT-XVI_Vacancy_Update3.pdf",
-      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-PO_MT-XVI_Vacancy_Update3.pdf",
-      "name": "IBPS • Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
-      "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
-      "site": "IBPS",
-      "category": "Jobs",
-      "state": "Central",
-      "level": 0,
-      "stage": "Notice",
-      "status": "Cached notice • last seen 2026-12-27",
-      "seen": "2026-12-27"
-    },
-    {
-      "id": "https://www.ibps.in/wp-content/uploads/Annexure-I_PO_Updated-on-24.12.2026.pdf",
-      "url": "https://www.ibps.in/wp-content/uploads/Annexure-I_PO_Updated-on-24.12.2026.pdf",
-      "name": "IBPS • Updated Vacancies as on 24.12.2026 for Common Recruitment Process for ",
-      "title": "Updated Vacancies as on 24.12.2026 for Common Recruitment Process for CRP-PO/MTs-XVI",
-      "site": "IBPS",
-      "category": "Jobs",
-      "state": "Central",
-      "level": 0,
-      "stage": "Notice",
       "status": "Cached notice • last seen 2026-12-27",
       "seen": "2026-12-27"
     },
@@ -10927,9 +11014,9 @@
     }
   ],
   "health": {
-    "NTA": "2026-12-27T06:27:28+05:30",
-    "BPSC": "2026-12-27T06:27:28+05:30",
-    "Sarkari Result": "2026-12-27T06:27:28+05:30"
+    "NTA": "2026-12-27T16:02:32+05:30",
+    "BPSC": "2026-12-27T16:02:32+05:30",
+    "Sarkari Result": "2026-12-27T16:02:32+05:30"
   },
   "results": {
     "bpsc-38-2025": "2026-11-23"
@@ -11053,7 +11140,7 @@
     "Tamil Nadu Medical Services Recruitment Board": "Unavailable",
     "Telangana EAPCET": "Unavailable",
     "Andhra Pradesh State Council of Higher Education": "Unavailable",
-    "Andhra Pradesh EAPCET": "Unavailable",
+    "Andhra Pradesh EAPCET": "No matching notices",
     "Andhra Pradesh Police": "Unavailable",
     "Odisha Staff Selection Commission": "Unavailable",
     "Odisha Sub-ordinate Staff Selection Commission": "No matching notices",
@@ -11196,15 +11283,15 @@
     "Nicobar Forest Division": "No matching notices",
     "SSC": "Unavailable",
     "Railway RRB": "Unavailable",
-    "IBPS recruitment pages": "2 new notices",
+    "IBPS recruitment pages": "4 new notices",
     "SarkariExam": "10 new notices",
     "GovExamTracker railway": "3 new notices",
     "GovExamTracker ssc": "4 new notices",
     "GovExamTracker banking": "2 new notices",
     "GovExamTracker defence": "2 new notices",
-    "Sarkari Result Jobs": "50 listings",
-    "Sarkari Result Entrance": "6 listings",
-    "IndGovtJobs": "56 listings",
+    "Sarkari Result Jobs": "51 listings",
+    "Sarkari Result Entrance": "7 listings",
+    "IndGovtJobs": "58 listings",
     "NIT Warangal": "Official notice checked",
     "UIIC": "Review required",
     "Gujarat Public Service Commission": "Unavailable",
