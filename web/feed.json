@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T03:22:16+05:30",
+  "checked": "2026-12-30T12:24:13+05:30",
   "items": [
     {
       "title": "Affidavit Dated 11.12.2026 filed in the Supreme Court in W.P. (C) 651/2026",
@@ -1330,32 +1330,6 @@
       "status": "Official listing • Check PDF for dates",
       "seen": "2026-12-30",
       "sector": "State PCS"
-    },
-    {
-      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
-      "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
-      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
-      "site": "IBPS",
-      "state": "Central",
-      "name": "IBPS • Corrigendum dated 23.12.2026 in connection with CRP-CSA-XV",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official listing • Check PDF for dates",
-      "seen": "2026-12-30"
-    },
-    {
-      "id": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
-      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
-      "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
-      "site": "IBPS",
-      "state": "Central",
-      "name": "IBPS • Updated Vacancies as on 23.12.2026 for Common Recruitment ",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official listing • Check PDF for dates",
-      "seen": "2026-12-30"
     },
     {
       "id": "https://www.cbse.gov.in/cbsenew/documents/DRQ2026_Tier-II_Result_notice_15052026.pdf",
@@ -5016,6 +4990,50 @@
       ]
     },
     {
+      "id": "https://www.indgovtjobs.in/2026/12/rbi-liaison-officer-recruitment-2027.html",
+      "name": "RBI Liaison Officer",
+      "title": "RBI Liaison Officer Recruitment 2027 – Apply Online for 02 Posts",
+      "url": "https://www.indgovtjobs.in/2026/12/rbi-liaison-officer-recruitment-2027.html",
+      "state": "Central",
+      "site": "IndGovtJobs",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2027-01-15",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-30",
+      "officialLinks": [
+        {
+          "url": "https://opportunities.rbi.org.in",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-30"
+    },
+    {
+      "id": "https://www.indgovtjobs.in/2026/12/railway-level-1-recruitment-2027.html",
+      "name": "Railway Level 1",
+      "title": "Railway Level 1 Recruitment 2027 Notification Out - Apply Online for 35600 Group D Posts",
+      "url": "https://www.indgovtjobs.in/2026/12/railway-level-1-recruitment-2027.html",
+      "state": "Central",
+      "site": "IndGovtJobs",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2027-02-03",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-30",
+      "officialLinks": [
+        {
+          "url": "https://www.rrbapply.gov.in/#/auth/landing",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-30"
+    },
+    {
       "id": "https://www.indgovtjobs.in/2026/12/bank-of-baroda-deputy-chief-officer.html",
       "name": "Bank of Baroda Deputy Chief Officer Vacancy 2027 - Notification,",
       "title": "Bank of Baroda Deputy Chief Officer Vacancy 2027 - Notification, Online Form",
@@ -5460,7 +5478,7 @@
           "kind": "Document"
         }
       ],
-      "linkChecked": "2026-12-28"
+      "linkChecked": "2026-12-30"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/npcil-recruitment.html",
@@ -5740,7 +5758,7 @@
           "kind": "Official site"
         }
       ],
-      "linkChecked": "2026-12-28",
+      "linkChecked": "2026-12-30",
       "sector": "Central PSU",
       "employer": "NLC India",
       "origin": "https://www.nlcindia.in/",
@@ -6198,40 +6216,6 @@
       "linkChecked": "2026-12-29"
     },
     {
-      "id": "https://www.indgovtjobs.in/2026/12/mdl-apprentice-recruitment.html",
-      "name": "MDL Apprentice",
-      "title": "MDL Apprentice Recruitment 2027 - Apply Online for 200 Posts",
-      "url": "https://www.indgovtjobs.in/2026/12/mdl-apprentice-recruitment.html",
-      "state": "Central",
-      "site": "IndGovtJobs",
-      "stage": "Check dates",
-      "category": "Jobs",
-      "level": 0,
-      "reportedClose": "2027-01-06",
-      "sourceType": "publisher",
-      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-30",
-      "officialLinks": [
-        {
-          "url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
-          "kind": "Document"
-        },
-        {
-          "url": "https://mazagondock.in/app/mdlapprentice/login.aspx",
-          "kind": "Application portal"
-        },
-        {
-          "url": "https://mazagondock.in/",
-          "kind": "Official site"
-        }
-      ],
-      "linkChecked": "2026-12-29",
-      "sector": "Central PSU",
-      "employer": "Mazagon Dock Shipbuilders MDL",
-      "origin": "https://mazagondock.in/",
-      "reportedPosts": "200"
-    },
-    {
       "name": "NIT Warangal • Group A",
       "site": "NIT Warangal",
       "title": "Non-teaching recruitment and deputation • Advertisement 04/2026",
@@ -6250,94 +6234,30 @@
       "seen": "2026-12-30"
     },
     {
-      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjQ=",
-      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjQ=",
-      "title": "Junior Accountant, 2026",
-      "name": "Junior Accountant, 2026",
+      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "site": "IBPS",
+      "state": "Central",
+      "name": "IBPS • Corrigendum dated 23.12.2026 in connection with CRP-CSA-XV",
       "stage": "Notice",
-      "state": "Rajasthan",
-      "site": "Rajasthan High Court",
-      "sourceType": "regional",
       "level": 0,
       "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-29",
-      "seen": "2026-12-29",
-      "sector": "Judiciary"
+      "status": "Cached notice • last seen 2026-12-30",
+      "seen": "2026-12-30"
     },
     {
-      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjI=",
-      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjI=",
-      "title": "Assistant Stamp Reporter and Court Fee Examiners, 2026",
-      "name": "Assistant Stamp Reporter and Court Fee Examiners, 2026",
+      "id": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "site": "IBPS",
+      "state": "Central",
+      "name": "IBPS • Updated Vacancies as on 23.12.2026 for Common Recruitment ",
       "stage": "Notice",
-      "state": "Rajasthan",
-      "site": "Rajasthan High Court",
-      "sourceType": "regional",
       "level": 0,
       "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-29",
-      "seen": "2026-12-29",
-      "sector": "Judiciary"
-    },
-    {
-      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjE=",
-      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjE=",
-      "title": "Stenographer for District Court and DLSAs 2026",
-      "name": "Stenographer for District Court and DLSAs 2026",
-      "stage": "Notice",
-      "state": "Rajasthan",
-      "site": "Rajasthan High Court",
-      "sourceType": "regional",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-29",
-      "seen": "2026-12-29",
-      "sector": "Judiciary"
-    },
-    {
-      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjA=",
-      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NjA=",
-      "title": "Senior Personal Assistant cum Judgement Writer 2026",
-      "name": "Senior Personal Assistant cum Judgement Writer 2026",
-      "stage": "Notice",
-      "state": "Rajasthan",
-      "site": "Rajasthan High Court",
-      "sourceType": "regional",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-29",
-      "seen": "2026-12-29",
-      "sector": "Judiciary"
-    },
-    {
-      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NTk=",
-      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NTk=",
-      "title": "Personal Assistant cum Judgement Writer, 2026",
-      "name": "Personal Assistant cum Judgement Writer, 2026",
-      "stage": "Notice",
-      "state": "Rajasthan",
-      "site": "Rajasthan High Court",
-      "sourceType": "regional",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-29",
-      "seen": "2026-12-29",
-      "sector": "Judiciary"
-    },
-    {
-      "id": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NTg=",
-      "url": "https://hcraj.nic.in/hcraj/recruitment_detail.php?id=NTg=",
-      "title": "Legal Researcher, 2026",
-      "name": "Legal Researcher, 2026",
-      "stage": "Notice",
-      "state": "Rajasthan",
-      "site": "Rajasthan High Court",
-      "sourceType": "regional",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-29",
-      "seen": "2026-12-29",
-      "sector": "Judiciary"
+      "status": "Cached notice • last seen 2026-12-30",
+      "seen": "2026-12-30"
     },
     {
       "id": "CHSL-2026",
@@ -8338,28 +8258,31 @@
       "sourceType": "guide",
       "detail": "Check the official notices below for dates and course requirements.",
       "status": "Directory listing",
-      "portalCheck": "2026-12-30",
+      "portalCheck": null,
       "notices": [
         {
           "title": "Technical Instructions",
           "url": "https://gujcet.gseb.org/Instructions/gujcet-TechnicalInstruction.html",
           "stage": "Information",
           "seen": "2026-12-30",
-          "archive": false
+          "archive": false,
+          "cached": true
         },
         {
           "title": "Instructions For Filling Form (Gujarati)",
           "url": "https://gujcet.gseb.org/Instructions/GUJARATI_INSTRUCTION.pdf",
           "stage": "Information",
           "seen": "2026-12-30",
-          "archive": false
+          "archive": false,
+          "cached": true
         },
         {
           "title": "Instructions For Filling Form (English)",
           "url": "https://gujcet.gseb.org/Instructions/ENGLISH_INSTRUCTION.pdf",
           "stage": "Information",
           "seen": "2026-12-30",
-          "archive": false
+          "archive": false,
+          "cached": true
         }
       ]
     },
@@ -8425,23 +8348,21 @@
       "sourceType": "guide",
       "detail": "Check the official notices below for dates and course requirements.",
       "status": "Directory listing",
-      "portalCheck": null,
+      "portalCheck": "2026-12-30",
       "notices": [
         {
           "title": "KEAM 2027 : Collecting Certificates",
           "url": "https://cee.kerala.gov.in/KEAM",
           "stage": "Notice",
-          "seen": "2026-12-29",
-          "archive": false,
-          "cached": true
+          "seen": "2026-12-30",
+          "archive": false
         },
         {
           "title": "KEAM 2026-Government Order relating to Scheduled Castes (SC) and Scheduled Tribes(ST)",
           "url": "https://cee.kerala.gov.in/otherlinks/GO-CASTE_RELATED.pdf",
           "stage": "Schedule",
-          "seen": "2026-12-29",
-          "archive": false,
-          "cached": true
+          "seen": "2026-12-30",
+          "archive": false
         }
       ]
     },
@@ -9570,13 +9491,13 @@
       "sourceType": "guide",
       "detail": "Use the integrated five-year LLB portal for undergraduate admissions.",
       "status": "Directory listing",
-      "portalCheck": null,
+      "portalCheck": "2026-12-30",
       "notices": [
         {
-          "title": "Kerala five-year LLB • 2026 candidate portal",
+          "title": "Integrated Five Year LL.B 2026 - Candidate Portal",
           "url": "https://cee.kerala.gov.in/llb52026/",
           "stage": "Information",
-          "seen": "2026-12-26",
+          "seen": "2026-12-30",
           "archive": false
         }
       ]
@@ -9597,13 +9518,13 @@
       "sourceType": "guide",
       "detail": "The three-year LLB is a separate graduate-entry route. Check candidate notices on the CEE site.",
       "status": "Directory listing",
-      "portalCheck": null,
+      "portalCheck": "2026-12-30",
       "notices": [
         {
-          "title": "Kerala three-year LLB • 2026 candidate portal",
+          "title": "Three Year LL.B 2026 - Candidate Portal",
           "url": "https://cee.kerala.gov.in/llb32026/",
           "stage": "Information",
-          "seen": "2026-12-26",
+          "seen": "2026-12-30",
           "archive": false
         }
       ]
@@ -9920,8 +9841,8 @@
     }
   ],
   "health": {
-    "NTA": "2026-12-30T03:22:16+05:30",
-    "BPSC": "2026-12-30T03:22:16+05:30",
+    "NTA": "2026-12-30T12:24:13+05:30",
+    "BPSC": "2026-12-30T12:24:13+05:30",
     "Sarkari Result": null
   },
   "results": {
@@ -9956,7 +9877,7 @@
     "Uttar Pradesh PSC": "No matching notices",
     "Uttarakhand PSC": "Unavailable",
     "West Bengal PSC": "Unavailable",
-    "IBPS": "Notices found",
+    "IBPS": "Unavailable",
     "CBSE": "Notices found",
     "UPSC": "No matching notices",
     "UPSC Online": "No matching notices",
@@ -9990,7 +9911,7 @@
     "Central Board of Direct Taxes": "Unavailable",
     "Central Board of Indirect Taxes and Customs": "Unavailable",
     "Ministry of Home Affairs": "Notices found",
-    "Cabinet Secretariat": "Unavailable",
+    "Cabinet Secretariat": "No matching notices",
     "NITI Aayog": "No matching notices",
     "Ministry of External Affairs": "Unavailable",
     "Supreme Court of India": "No matching notices",
@@ -10000,11 +9921,11 @@
     "Prasar Bharati": "No matching notices",
     "National Highways Authority of India": "No matching notices",
     "Central Public Works Department": "Unavailable",
-    "Bureau of Indian Standards": "Unavailable",
+    "Bureau of Indian Standards": "No matching notices",
     "Food Safety and Standards Authority of India": "No matching notices",
     "National Institute of Open Schooling": "Unavailable",
     "Indian Council of Forestry Research and Education": "No matching notices",
-    "Indian Bureau of Mines": "Unavailable",
+    "Indian Bureau of Mines": "No matching notices",
     "Geological Survey of India": "Unavailable",
     "Survey of India": "No matching notices",
     "National Council of Educational Research and Training": "Unavailable",
@@ -10076,7 +9997,7 @@
     "JEE Main": "No matching notices",
     "NEET UG": "No matching notices",
     "CUET UG": "No matching notices",
-    "CUET PG": "Unavailable",
+    "CUET PG": "No matching notices",
     "UGC NET": "No matching notices",
     "CSIR UGC NET": "No matching notices",
     "JEE Advanced": "No matching notices",
@@ -10197,7 +10118,7 @@
     "GovExamTracker defence": "2 new notices",
     "Sarkari Result Jobs": "Unavailable",
     "Sarkari Result Entrance": "Unavailable",
-    "IndGovtJobs": "54 listings",
+    "IndGovtJobs": "55 listings",
     "NIT Warangal": "Official notice checked",
     "UIIC": "Review required",
     "Gujarat Public Service Commission": "Unavailable",
@@ -10274,9 +10195,9 @@
     "study:CLAT · UG": "Official notices",
     "study:AILET · BA LLB": "Reviewed references",
     "study:WBJEE": "Official notices",
-    "study:GUJCET": "Official notices",
+    "study:GUJCET": "Reviewed references",
     "study:KCET": "Reviewed references",
-    "study:KEAM": "Reviewed references",
+    "study:KEAM": "Official notices",
     "study:MHT CET": "Reviewed references",
     "study:MHCET Law · Five-year LLB": "Reviewed references",
     "study:TS EAMCET · TG EAPCET": "Reviewed references",
@@ -10298,8 +10219,8 @@
     "study:JCECE": "Reviewed references",
     "study:IISER IAT · BS and BS-MS": "Official notices",
     "study:JENPAS UG": "Official notices",
-    "study:Kerala LLB 5 Year": "Reviewed references",
-    "study:Kerala LLB 3 Year": "Reviewed references",
+    "study:Kerala LLB 5 Year": "Official notices",
+    "study:Kerala LLB 3 Year": "Official notices",
     "study:MAH BHMCT CET": "Reviewed references",
     "study:MAH MHMCT CET": "Reviewed references",
     "study:WB JECA": "Official notices",
