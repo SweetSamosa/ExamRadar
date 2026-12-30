@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T02:32:47+05:30",
+  "checked": "2026-12-31T05:19:16+05:30",
   "items": [
     {
       "title": "Affidavit Dated 28.05.2026 of Dr. K. Radhakrishnan in WPC No.651 of 2026 before Supreme Court",
@@ -176,7 +176,7 @@
       "category": "Entrance",
       "stage": "Applications",
       "deadline": "2027-01-11T23:50:00+05:30",
-      "status": "Official only • secondary unavailable",
+      "status": "Official dates match Sarkari Result",
       "sources": [
         "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf"
       ],
@@ -732,9 +732,8 @@
       "name": "Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0",
       "level": 0,
       "id": "bpsc-15-2026",
-      "seen": "2026-12-30",
-      "sector": "State PCS",
-      "status": "Stale"
+      "seen": "2026-12-31",
+      "sector": "State PCS"
     },
     {
       "title": "Important Notice: Integrated 72nd Combined (Preliminary) Competitive Examination.",
@@ -746,9 +745,8 @@
       "name": "BPSC 72nd CCE",
       "level": 3,
       "id": "BPSC 72nd CCE",
-      "seen": "2026-12-30",
-      "sector": "State PCS",
-      "status": "Stale"
+      "seen": "2026-12-31",
+      "sector": "State PCS"
     },
     {
       "title": "Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Conservation)/ Conservation Officer under Art & Culture Dept., Govt. of Bihar. (Advt. No. 27/2026)",
@@ -760,9 +758,8 @@
       "name": "BPSC Archaeology",
       "level": 4,
       "id": "bpsc-27-2026",
-      "seen": "2026-12-30",
-      "sector": "State PCS",
-      "status": "Stale"
+      "seen": "2026-12-31",
+      "sector": "State PCS"
     },
     {
       "title": "Document Verification Program : Integrated 71st Combined Competitive Examination",
@@ -774,9 +771,8 @@
       "name": "BPSC 71st CCE",
       "level": 3,
       "id": "BPSC 71st CCE",
-      "seen": "2026-12-30",
-      "sector": "State PCS",
-      "status": "Stale"
+      "seen": "2026-12-31",
+      "sector": "State PCS"
     },
     {
       "title": "Important Notices :- Regarding raising dispute for refund/chargeback of unsuccessful/pending/failed transactions .",
@@ -788,9 +784,8 @@
       "name": "- Regarding raising dispute for refund/chargeback of uns",
       "level": 0,
       "id": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/04/NB-2024-04-29-01.pdf",
-      "seen": "2026-12-30",
-      "sector": "State PCS",
-      "status": "Stale"
+      "seen": "2026-12-31",
+      "sector": "State PCS"
     },
     {
       "title": "Important Notice: Regarding Introduction of 5th Answer Option ‘E’ in MCQ based examinations to be conducted by BPSC.",
@@ -802,9 +797,8 @@
       "name": "Regarding Introduction of 5th Answer Option ‘E’ in MCQ b",
       "level": 0,
       "id": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Kaagaz_20260502_160639877178_BPSC-20260502-zjmn51.pdf",
-      "seen": "2026-12-30",
-      "sector": "State PCS",
-      "status": "Stale"
+      "seen": "2026-12-31",
+      "sector": "State PCS"
     },
     {
       "title": "Important Notice : Facility to edit GENDER in OTR (One Time Registration)",
@@ -816,9 +810,8 @@
       "name": "Facility to edit GENDER in OTR (One Time Registration)",
       "level": 0,
       "id": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-06-26-02_BPSC-20250626-vmnwcx.pdf",
-      "seen": "2026-12-30",
-      "sector": "State PCS",
-      "status": "Stale"
+      "seen": "2026-12-31",
+      "sector": "State PCS"
     },
     {
       "title": "Important Notice: 146 Disabled (VI, DD & OH) Candidates successful in Integrated 71st Combined Main (Written) Competitive Examination have to appear for Disability Test at IGIMS, Patna as per Schedule mentioned in Notice.",
@@ -830,9 +823,8 @@
       "name": "BPSC 71st CCE",
       "level": 3,
       "id": "BPSC 71st CCE",
-      "seen": "2026-12-30",
-      "sector": "State PCS",
-      "status": "Stale"
+      "seen": "2026-12-31",
+      "sector": "State PCS"
     },
     {
       "title": "Results : Prosecution Officer (Preliminary) Competitive Examination. (Advt. No. 13/2026)",
@@ -844,9 +836,8 @@
       "name": "Prosecution Officer (Preliminary) Competitive Examinatio",
       "level": 0,
       "id": "bpsc-13-2026",
-      "seen": "2026-12-30",
-      "sector": "State PCS",
-      "status": "Stale"
+      "seen": "2026-12-31",
+      "sector": "State PCS"
     },
     {
       "title": "Results : Research Officer (Preliminary) Competitive Examination. (Advt. No. 08/2026)",
@@ -858,9 +849,8 @@
       "name": "Research Officer (Preliminary) Competitive Examination. ",
       "level": 0,
       "id": "bpsc-08-2026",
-      "seen": "2026-12-30",
-      "sector": "State PCS",
-      "status": "Stale"
+      "seen": "2026-12-31",
+      "sector": "State PCS"
     },
     {
       "title": "Facility to Candidates to update data in Profile Tab in Online Application System.",
@@ -872,121 +862,50 @@
       "name": "Facility to Candidates to update data in Profile Tab in ",
       "level": 0,
       "id": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/NB-2025-06-10-01.pdf",
-      "seen": "2026-12-30",
-      "sector": "State PCS",
-      "status": "Stale"
-    },
-    {
-      "id": "https://www.jpsc.gov.in/data/Exam_Calendar_2026_dtd_09_07_2026.pdf",
-      "title": "Examination Calendar-2026",
-      "url": "https://www.jpsc.gov.in/data/Exam_Calendar_2026_dtd_09_07_2026.pdf",
-      "site": "Jharkhand PSC",
-      "state": "Jharkhand",
-      "name": "Jharkhand PSC • Examination Calendar-2026",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official listing • Check PDF for dates",
       "seen": "2026-12-31",
       "sector": "State PCS"
     },
     {
-      "id": "https://www.jpsc.gov.in/data/Press_Release_01_26_dated_09_07_2026.pdf",
-      "title": "Press Release regarding Combined Civil Services Main Examination Uploaded date:-09-07-2026",
-      "url": "https://www.jpsc.gov.in/data/Press_Release_01_26_dated_09_07_2026.pdf",
-      "site": "Jharkhand PSC",
-      "state": "Jharkhand",
-      "name": "Jharkhand PSC • Press Release regarding Combined Civil Services Main Exami",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official listing • Check PDF for dates",
-      "seen": "2026-12-31",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://www.jpsc.gov.in/data/Press_Release_01_26_dated_14_07_2026.pdf",
-      "title": "Press release regarding Combined Civil Services Main Examination Advt.No.01/2026 uploaded date :14-07-2026",
-      "url": "https://www.jpsc.gov.in/data/Press_Release_01_26_dated_14_07_2026.pdf",
-      "site": "Jharkhand PSC",
-      "state": "Jharkhand",
-      "name": "Jharkhand PSC • Press release regarding Combined Civil Services Main Exami",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official listing • Check PDF for dates",
-      "seen": "2026-12-31",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://www.jpsc.gov.in/data/Press_Release_04_24_dated_14_07_2026.pdf",
-      "title": "Press Release regarding Forest Range Officer Advt.No.04/2024 uploaded date :14-07-2026",
-      "url": "https://www.jpsc.gov.in/data/Press_Release_04_24_dated_14_07_2026.pdf",
-      "site": "Jharkhand PSC",
-      "state": "Jharkhand",
-      "name": "Jharkhand PSC • Press Release regarding Forest Range Officer Advt.No.04/20",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official listing • Check PDF for dates",
-      "seen": "2026-12-31",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://www.jpsc.gov.in/data/Press_Release_03_24_dated_14_07_2026.pdf",
-      "title": "Press Release regarding Assistant Conservator of Forest Advt.No.-03/2024 Uploaded date:-14-07-2026",
-      "url": "https://www.jpsc.gov.in/data/Press_Release_03_24_dated_14_07_2026.pdf",
-      "site": "Jharkhand PSC",
-      "state": "Jharkhand",
-      "name": "Jharkhand PSC • Press Release regarding Assistant Conservator of Forest Ad",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official listing • Check PDF for dates",
-      "seen": "2026-12-31",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://www.jpsc.gov.in/data/Press_Release_03_24_dated_10_08_2026.pdf",
-      "title": "Press release regarding Recruitment of Forest Range Officer and Assistant Conservator of Forest (Advt.No.-04/2024 and 03/2024) Dtd.10-08-2026",
-      "url": "https://www.jpsc.gov.in/data/Press_Release_03_24_dated_10_08_2026.pdf",
-      "site": "Jharkhand PSC",
-      "state": "Jharkhand",
-      "name": "Jharkhand PSC • Press release regarding Recruitment of Forest Range Office",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official listing • Check PDF for dates",
-      "seen": "2026-12-31",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://www.jpsc.gov.in/data/Notice.pdf",
-      "title": "Notice regarding recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026 (29-07-2026)",
-      "url": "https://www.jpsc.gov.in/data/Notice.pdf",
-      "site": "Jharkhand PSC",
-      "state": "Jharkhand",
-      "name": "Jharkhand PSC • Notice regarding recruitment of Jharkhand Combined Civil S",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Official listing • Check PDF for dates",
-      "seen": "2026-12-31",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://www.jpsc.gov.in/data/Press_Release_22_23_dated_17_07_2026.pdf",
-      "title": "Press release regarding recruitment of Civil Judge (Junior Division) Main Examination Advt.No.-22/2023 (17-07-2026)",
-      "url": "https://www.jpsc.gov.in/data/Press_Release_22_23_dated_17_07_2026.pdf",
-      "site": "Jharkhand PSC",
-      "state": "Jharkhand",
-      "name": "Jharkhand PSC • Press release regarding recruitment of Civil Judge (Junior",
-      "stage": "Notice",
+      "id": "bpsc-16-2026",
+      "name": "BPSC AEDO",
+      "title": "Assistant Education Development Officer • 16/2026",
       "level": 3,
+      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
+      "opens": "2026-12-01",
+      "close": "2026-12-31",
+      "pay": "2026-12-30",
+      "secondary": "https://www.sarkariresult.com/2026/bpsc-aedo-16-2026/",
+      "detail": "935 posts • Pay level 5, starting at ₹29,200. A recognised bachelor’s degree or equivalent is required. Read pages 1 and 6 for qualifications and dates.",
+      "site": "BPSC",
       "category": "Jobs",
-      "status": "Official listing • Check PDF for dates",
+      "stage": "Applications",
+      "state": "Bihar",
+      "apply": "https://bpsconline.bihar.gov.in/candidate/login",
+      "status": "Official dates match Sarkari Result",
+      "eligibility": "Age on 1 August 2026 • 21–37 for unreserved men. Category and gender relaxations apply. ₹100 exam fee plus any applicable charges. Register on the BPSC portal, complete your profile, pay and save the submitted form.",
       "seen": "2026-12-31",
-      "sector": "Judiciary"
+      "sector": "State PCS"
+    },
+    {
+      "id": "bpsc-27-2026",
+      "name": "BPSC Archaeology",
+      "title": "Exploration & Excavation Officer / Assistant Director (Conservation) / Conservation Officer • 27/2026",
+      "level": 4,
+      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-1oeckq.pdf",
+      "opens": "2026-12-23",
+      "close": "2027-01-22",
+      "pay": "2027-01-21",
+      "secondary": "https://www.sarkariresult.com/2026/bpsc-assistant-director-27-2026/",
+      "detail": "2 posts • Pay level 6, ₹35,400–1,12,400. A specified postgraduate degree in ancient history, archaeology or related studies is required, plus a qualifying diploma with at least 55% or three years of relevant experience. Read pages 1 and 4.",
+      "site": "BPSC",
+      "category": "Jobs",
+      "stage": "Applications",
+      "state": "Bihar",
+      "apply": "https://bpsconline.bihar.gov.in/candidate/login",
+      "status": "Official dates match Sarkari Result",
+      "eligibility": "Age on 1 August 2026 • 21–37 for unreserved men. Category and gender relaxations apply. ₹100 exam fee plus any applicable charges. Register on the BPSC portal, complete your profile, pay and save the submitted form.",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
     },
     {
       "id": "https://mpscmanipur.gov.in/files/MPSC_26123017110.pdf",
@@ -1107,6 +1026,230 @@
       "site": "Manipur PSC",
       "state": "Manipur",
       "name": "Manipur PSC • Notification Regarding Rescheduling of the Recruitment Exa",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice15Dec2026a.pdf",
+      "title": "PROGRAMME OF PERSONAL INTERVIEW Lower Division Assistant under the Heads of Department [July 2025]",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice15Dec2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • PROGRAMME OF PERSONAL INTERVIEW Lower Division Assistant u",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice07Dec2026a.pdf",
+      "title": "PROGRAMME FOR EXAMINATION. Tourist Officer under Tourism Department (April, 2026)",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice07Dec2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • PROGRAMME FOR EXAMINATION. Tourist Officer under Tourism D",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice26Nov2026a.pdf",
+      "title": "TENTATIVE PROGRAMME FOR EXAMINATION. Tourist Officer under Tourism Department[ April 2026]",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice26Nov2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • TENTATIVE PROGRAMME FOR EXAMINATION. Tourist Officer under",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice18Nov2026a.pdf",
+      "title": "PROGRAMME FOR EXAMINATION. Foreman under The Directorate of Printing and Stationery, Meghalaya [Dec 2025] Junior Football Coach under The Directorate of Sports and Youth Affairs Department [May 2026]",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice18Nov2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • PROGRAMME FOR EXAMINATION. Foreman under The Directorate o",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice11Nov2026a.pdf",
+      "title": "NOTICE TENTATIVE PROGRAMME FOR EXAMINATION Foreman under The Directorate of Printing and Stationery, Meghalaya [Dec 2025] Junior Football Coach under The Directorate of Sports and Youth Affairs Department [May 2026]",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice11Nov2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • NOTICE TENTATIVE PROGRAMME FOR EXAMINATION Foreman under T",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice03Nov2026a.pdf",
+      "title": "NOTICE PROGRAMME OF PERSONAL INTERVIEW Wireman Instructor under the Directorate of Employment & Craftsmen Training, Department of Labour Employment and Skill Development [March 2026] Publicity Assistant-cum-Khasi Translator under the Directorate of Sericulture & Weaving Department of Textiles [March 2026] Librarian in the Directorate of Soil and Water Conservation Deptt [Dec 2025] JUNIOR ENGINEER (ELECTRICAL) UNDER P.W.D (DEC 2021)",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice03Nov2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • NOTICE PROGRAMME OF PERSONAL INTERVIEW Wireman Instructor ",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice09Oct2026a.pdf",
+      "title": "NOTICE PROGRAMME FOR THE HALF YEARLY DEPARTMENTAL EXAMINATION FOR THE MEGHALAYA CIVIL SERVICES, MEGHALAYA POLICE SERVICES, MEGHALAYA FOREST SERVICES,CO-OPERATION, EXCISE AND LABOUR and INFORMATION AND PUBLIC RELATIONS DEPARTMENT OFFICERS November - December, 2026.",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice09Oct2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • NOTICE PROGRAMME FOR THE HALF YEARLY DEPARTMENTAL EXAMINAT",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice30Sep2026a.pdf",
+      "title": "NOTICE PROGRAMME OF PERSONAL INTERVIEW Sub Divisional Officer / Assistant Engineer (Electrical) under P.H.E Department [May 2025] Research Assistant under P.H.E. Department (July 2019)",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice30Sep2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • NOTICE PROGRAMME OF PERSONAL INTERVIEW Sub Divisional Offi",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice25Sep2026a.pdf",
+      "title": "PROGRAMME FOR EXAMINATION. LABOUR INSPECTORS UNDER THE ADMINISTRATIVE CONTROL OF LABOUR DEPARTMENT (DEC 2021) Draftsman Grade-II Group-C in the Office of the Chief Engineer Water Resources Department [May 2025] INDUSTRIAL PROMOTION OFFICER OR ASSISTANT INDUSTRIES OFFICER OR ASSISTANT MANAGER,CFSW OR SUPERINTENDENT OF INDUSTRIES IN COMMERCE & INDUSTRIES DEPARTMENT [JAN 2024]",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice25Sep2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • PROGRAMME FOR EXAMINATION. LABOUR INSPECTORS UNDER THE ADM",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice17Sep2026a.pdf",
+      "title": "TENTATIVE PROGRAMME FOR EXAMINATION. LABOUR INSPECTORS UNDER THE ADMINISTRATIVE CONTROL OF LABOUR DEPARTMENT (DEC 2021) Draftsman Grade-II Group-C in the Office of the Chief Engineer Water Resources Department [May 2025] INDUSTRIAL PROMOTION OFFICER OR ASSISTANT INDUSTRIES OFFICER OR ASSISTANT MANAGER,CFSW OR SUPERINTENDENT OF INDUSTRIES IN COMMERCE & INDUSTRIES DEPARTMENT [JAN 2024]",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice17Sep2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • TENTATIVE PROGRAMME FOR EXAMINATION. LABOUR INSPECTORS UND",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice11Sep2026a.pdf",
+      "title": "PROGRAMME FOR EXAMINATION. Investigator in the Directorate of Housing [March 2026] Sub Inspector of Supply in the Directorate of Food Civil Supplies and Consumer Affairs [Sep 2025]",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice11Sep2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • PROGRAMME FOR EXAMINATION. Investigator in the Directorate",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice10Sep2026a.pdf",
+      "title": "PROGRAMME FOR THE HALF YEARLY DEPARTMENTAL EXAMINATION FOR IAS & IPS OFFICERS NOVEMBER, 2026.",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice10Sep2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • PROGRAMME FOR THE HALF YEARLY DEPARTMENTAL EXAMINATION FOR",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice07Sep2026a.pdf",
+      "title": "PROGRAMME FOR EXAMINATION. Scientific Officer for (Chemistry Division) under the Directorate of Forensic Science [May 2025] Senior Scientific Assistant in the Documents Division of the Directorate of Forensic Sciences [ April 2025)",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice07Sep2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • PROGRAMME FOR EXAMINATION. Scientific Officer for (Chemist",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice02Sep2026a.pdf",
+      "title": "NOTICE PROGRAMME OF PERSONAL INTERVIEW Mechanic Motor Vehicle (M.V) Instructor under the Directorate of Employment & Craftsmen Training, Department of Labour, Employment & Skill Development [June 2025]",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice02Sep2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • NOTICE PROGRAMME OF PERSONAL INTERVIEW Mechanic Motor Vehi",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice31Aug2026a.pdf",
+      "title": "TENTATIVE PROGRAMME FOR EXAMINATION. Scientific Officer for (Chemistry Division) under the Directorate of Forensic Science [May 2025] Senior Scientific Assistant in the Documents Division of the Directorate of Forensic Sciences [ April 2025) Investigator in the Directorate of Housing [March 2026]",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice31Aug2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • TENTATIVE PROGRAMME FOR EXAMINATION. Scientific Officer fo",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "seen": "2026-12-31",
+      "sector": "State PCS"
+    },
+    {
+      "id": "https://mpsc.meghalaya.gov.in/programme/Notice25Aug2026a.pdf",
+      "title": "PROGRAMME FOR EXAMINATION. Assistant Librarian under Meghalaya Administrative Training Institute (December 2025)",
+      "url": "https://mpsc.meghalaya.gov.in/programme/Notice25Aug2026a.pdf",
+      "site": "Meghalaya PSC",
+      "state": "Meghalaya",
+      "name": "Meghalaya PSC • PROGRAMME FOR EXAMINATION. Assistant Librarian under Megha",
       "stage": "Notice",
       "level": 0,
       "category": "Jobs",
@@ -1541,6 +1684,146 @@
       "stage": "Notice",
       "level": 0,
       "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2026-12-31"
+    },
+    {
+      "id": "https://csbc.bihar.gov.in/Advt/Results-02-2026-PET-18-08-2026.pdf",
+      "title": "Results: Written Examination Results for Shortlisting of Candidates for PET for the Post of Constable (Operator) in Bihar Police.",
+      "url": "https://csbc.bihar.gov.in/Advt/Results-02-2026-PET-18-08-2026.pdf",
+      "site": "Bihar Central Selection Board of Constable",
+      "state": "Bihar",
+      "name": "Results: Written Examination Results for Shortlisting of Candidates for PET fo",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2026-12-31"
+    },
+    {
+      "id": "https://csbc.bihar.gov.in/Advt/Results-01-2026-PST-18-08-2026.pdf",
+      "title": "Results: Written Examination Results for Shortlisting of Candidates for PST for the Post of Constable (General Duty Close Cadre) in Special Branch of Bihar Police .",
+      "url": "https://csbc.bihar.gov.in/Advt/Results-01-2026-PST-18-08-2026.pdf",
+      "site": "Bihar Central Selection Board of Constable",
+      "state": "Bihar",
+      "name": "Results: Written Examination Results for Shortlisting of Candidates for PST fo",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2026-12-31"
+    },
+    {
+      "id": "https://csbc.bihar.gov.in/Advt/Notice-01-2025-BM&WL-04-07-2026.pdf",
+      "title": "Important Notice: Regarding Applications Received from Candidates, Placed Below the Merit List, for the Preparation of a Waiting List or Reconsideration of Their Selection.",
+      "url": "https://csbc.bihar.gov.in/Advt/Notice-01-2025-BM&WL-04-07-2026.pdf",
+      "site": "Bihar Central Selection Board of Constable",
+      "state": "Bihar",
+      "name": "Important Notice: Regarding Applications Received from Candidates, Placed Belo",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2026-12-31"
+    },
+    {
+      "id": "https://csbc.bihar.gov.in/Advt/Notice-03-2025-Rebuttal-FakeNews-16-06-2026.pdf",
+      "title": "Important Notice: Regarding Rebuttal of Fake News Related to Prohibition Constable, Jail Warder & Mobile Squad Constable Recruitment",
+      "url": "https://csbc.bihar.gov.in/Advt/Notice-03-2025-Rebuttal-FakeNews-16-06-2026.pdf",
+      "site": "Bihar Central Selection Board of Constable",
+      "state": "Bihar",
+      "name": "Important Notice: Regarding Rebuttal of Fake News Related to Prohibition Const",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2026-12-31"
+    },
+    {
+      "id": "https://csbc.bihar.gov.in/Advt/Notice-02-2026-Change-in-ExamDate-26-05-2026.pdf",
+      "title": "Important Notice: Regarding Change in Date of Written Examination & e-Admit Card for the Post of Constable (Operator) in Bihar Police.",
+      "url": "https://csbc.bihar.gov.in/Advt/Notice-02-2026-Change-in-ExamDate-26-05-2026.pdf",
+      "site": "Bihar Central Selection Board of Constable",
+      "state": "Bihar",
+      "name": "Important Notice: Regarding Change in Date of Written Examination & e-Admit Ca",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2026-12-31"
+    },
+    {
+      "id": "https://bceceboard.bihar.gov.in/pdf_Seat/PGAAC26_SM_R5.pdf",
+      "title": "Seat Matrix of PGMAC[AYUSH]-2026 Stray Vacancy Round-II",
+      "url": "https://bceceboard.bihar.gov.in/pdf_Seat/PGAAC26_SM_R5.pdf",
+      "site": "Bihar Combined Entrance Competitive Examination Board",
+      "state": "Bihar",
+      "name": "Seat Matrix of PGMAC[AYUSH]-2026 Stray Vacancy Round-II",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Entrance",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2026-12-31"
+    },
+    {
+      "id": "https://bceceboard.bihar.gov.in/pdf_Web/PGAAC26_OCR_R4.pdf",
+      "title": "Opening and Closing Rank of PGMAC[AYUSH]-2026 Stray Vacancy Round-I",
+      "url": "https://bceceboard.bihar.gov.in/pdf_Web/PGAAC26_OCR_R4.pdf",
+      "site": "Bihar Combined Entrance Competitive Examination Board",
+      "state": "Bihar",
+      "name": "Opening and Closing Rank of PGMAC[AYUSH]-2026 Stray Vacancy Round-I",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Entrance",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2026-12-31"
+    },
+    {
+      "id": "https://bceceboard.bihar.gov.in/pdf_Result/PGAAC26_ALT_R4.pdf",
+      "title": "Seat Allotment Result of PGMAC[AYUSH]-2026 Stray Vacancy Round-I",
+      "url": "https://bceceboard.bihar.gov.in/pdf_Result/PGAAC26_ALT_R4.pdf",
+      "site": "Bihar Combined Entrance Competitive Examination Board",
+      "state": "Bihar",
+      "name": "Seat Allotment Result of PGMAC[AYUSH]-2026 Stray Vacancy Round-I",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Entrance",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2026-12-31"
+    },
+    {
+      "id": "https://bceceboard.bihar.gov.in/pdf_Result/UGMAC26_ALT_R6.pdf",
+      "title": "Seat Allotment Result of UGMAC-2026 Special Stray Vacancy Round-II",
+      "url": "https://bceceboard.bihar.gov.in/pdf_Result/UGMAC26_ALT_R6.pdf",
+      "site": "Bihar Combined Entrance Competitive Examination Board",
+      "state": "Bihar",
+      "name": "Seat Allotment Result of UGMAC-2026 Special Stray Vacancy Round-II",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Entrance",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2026-12-31"
+    },
+    {
+      "id": "https://bceceboard.bihar.gov.in/pdf_Web/UGMAC26_OCR_R6.pdf",
+      "title": "Opening and Closing Rank of UGMAC-2026 Special Stray Vacancy Round-II",
+      "url": "https://bceceboard.bihar.gov.in/pdf_Web/UGMAC26_OCR_R6.pdf",
+      "site": "Bihar Combined Entrance Competitive Examination Board",
+      "state": "Bihar",
+      "name": "Opening and Closing Rank of UGMAC-2026 Special Stray Vacancy Round-II",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Entrance",
       "status": "Official listing • Check PDF for dates",
       "sourceType": "regional",
       "seen": "2026-12-31"
@@ -2651,32 +2934,6 @@
       "seen": "2026-12-31"
     },
     {
-      "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-PO_MT-XVI_Vacancy_Update3.pdf",
-      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-PO_MT-XVI_Vacancy_Update3.pdf",
-      "name": "IBPS • Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
-      "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
-      "site": "IBPS",
-      "category": "Jobs",
-      "state": "Central",
-      "level": 0,
-      "stage": "Notice",
-      "status": "Official notice • Check dates on the portal",
-      "seen": "2026-12-31"
-    },
-    {
-      "id": "https://www.ibps.in/wp-content/uploads/Annexure-I_PO_Updated-on-24.12.2026.pdf",
-      "url": "https://www.ibps.in/wp-content/uploads/Annexure-I_PO_Updated-on-24.12.2026.pdf",
-      "name": "IBPS • Updated Vacancies as on 24.12.2026 for Common Recruitment Process for ",
-      "title": "Updated Vacancies as on 24.12.2026 for Common Recruitment Process for CRP-PO/MTs-XVI",
-      "site": "IBPS",
-      "category": "Jobs",
-      "state": "Central",
-      "level": 0,
-      "stage": "Notice",
-      "status": "Official notice • Check dates on the portal",
-      "seen": "2026-12-31"
-    },
-    {
       "id": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-SPL-XVI_Vacancy_Update3.pdf",
       "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-SPL-XVI_Vacancy_Update3.pdf",
       "name": "IBPS • Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
@@ -3301,6 +3558,141 @@
       "linkChecked": "2026-12-31"
     },
     {
+      "id": "https://www.sarkariresult.com/2026/lic-hfl-junior-assistant-dec26/",
+      "name": "LIC HFL Junior Assistant",
+      "title": "LIC HFL Junior Assistant Online Form 2027",
+      "url": "https://www.sarkariresult.com/2026/lic-hfl-junior-assistant-dec26/",
+      "state": "Central",
+      "site": "Sarkari Result",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2027-01-04",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-31"
+    },
+    {
+      "id": "https://www.sarkariresult.com/2027/cgpsc-state-service-exam-sse-06-2026/",
+      "name": "CGPSC State Service Exam SSE",
+      "title": "CGPSC State Service Exam SSE Online Form 2027",
+      "url": "https://www.sarkariresult.com/2027/cgpsc-state-service-exam-sse-06-2026/",
+      "state": "Chhattisgarh",
+      "site": "Sarkari Result",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2027-02-02",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-31",
+      "officialLinks": [
+        {
+          "url": "https://psc.cg.gov.in/PDFs/advertisement/STATE_SERVICE_EXAMINATION-2026_ADVERTISEMENT%20(29-12-2026).pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.psc.cg.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-31"
+    },
+    {
+      "id": "https://www.sarkariresult.com/2027/ncs-young-professional-dec-2027/",
+      "name": "DGE NCS Young Professional",
+      "title": "DGE NCS Young Professional Online Form 2027",
+      "url": "https://www.sarkariresult.com/2027/ncs-young-professional-dec-2027/",
+      "state": "Other",
+      "site": "Sarkari Result",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2027-01-25",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-31",
+      "officialLinks": [
+        {
+          "url": "https://dge.gov.in/sites/default/files/2026-12/Guidelines_for_Engagement_of_YPs_2026.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://ncs.gov.in/assets/pdf/yp-annexure-i-state-wise-vacancies.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://ncs.gov.in/yp-registration",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://dge.gov.in/whats-new",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-31"
+    },
+    {
+      "id": "https://www.sarkariresult.com/2027/iocl-gujarat-apprentice-dec26/",
+      "name": "IOCL Gujarat Refinery Apprentice",
+      "title": "IOCL Gujarat Refinery Apprentice Online Form 2027",
+      "url": "https://www.sarkariresult.com/2027/iocl-gujarat-apprentice-dec26/",
+      "state": "Central",
+      "site": "Sarkari Result",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2027-01-11",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-31",
+      "officialLinks": [
+        {
+          "url": "https://iocl.com/admin/img/Apprenticeships/Files/1121f9ee26b04c3f8504ea9c9d8bf136.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://iocl.com/latest-job-opening",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-31",
+      "sector": "Central PSU",
+      "employer": "IOCL",
+      "origin": "https://iocl.com/latest-job-opening"
+    },
+    {
+      "id": "https://www.sarkariresult.com/2027/madras-hc-various-post-dec/",
+      "name": "Madras High Court Various Post",
+      "title": "Madras High Court Various Post Online Form 2027",
+      "url": "https://www.sarkariresult.com/2027/madras-hc-various-post-dec/",
+      "state": "Other",
+      "site": "Sarkari Result",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2027-01-27",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-31",
+      "officialLinks": [
+        {
+          "url": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION%20for%20Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.mhc.tn.gov.in/recruitment/login",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://www.mhc.tn.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-31",
+      "sector": "Judiciary"
+    },
+    {
       "id": "https://www.sarkariresult.com/2026/up-special-educator-dec26/",
       "name": "UP Special Educator Various Districts Post",
       "title": "UP Special Educator Various Districts Post Online Form 2026",
@@ -3312,9 +3704,8 @@
       "level": 0,
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://sewayojan.up.nic.in/IEP/Login.aspx",
@@ -3324,7 +3715,8 @@
           "url": "https://sewayojan.up.nic.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/up-special-educator-sep26/",
@@ -3338,9 +3730,8 @@
       "level": 0,
       "reportedClose": "2027-01-01",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://sewayojan.up.nic.in/IEP/Login.aspx",
@@ -3350,7 +3741,8 @@
           "url": "https://sewayojan.up.nic.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/up-firozabad-ecce-educator-dec26/",
@@ -3364,9 +3756,8 @@
       "level": 0,
       "reportedClose": "2027-01-01",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://sewayojan.up.nic.in/IEP/Login.aspx",
@@ -3376,7 +3767,8 @@
           "url": "https://sewayojan.up.nic.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2027/rrb-group-d-cen-10-2026/",
@@ -3390,30 +3782,15 @@
       "level": 0,
       "reportedClose": "2027-02-03",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://indianrailways.gov.in/",
           "kind": "Official site"
         }
-      ]
-    },
-    {
-      "id": "https://www.sarkariresult.com/2026/lic-hfl-junior-assistant-dec26/",
-      "name": "LIC HFL Junior Assistant",
-      "title": "LIC HFL Junior Assistant Online Form 2027",
-      "url": "https://www.sarkariresult.com/2026/lic-hfl-junior-assistant-dec26/",
-      "state": "Central",
-      "site": "Sarkari Result",
-      "stage": "Check dates",
-      "category": "Jobs",
-      "level": 0,
-      "reportedClose": "2027-01-10",
-      "sourceType": "publisher",
-      "status": "Cached listing • check dates",
-      "seen": "2026-12-31"
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2027/mppsc-pre-15-2026/",
@@ -3427,9 +3804,8 @@
       "level": 0,
       "reportedClose": "2027-01-08",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-28",
       "officialLinks": [
         {
           "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
@@ -3439,7 +3815,8 @@
           "url": "https://mppsc.mp.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2027/mppsc-state-forest-service-16-2026/",
@@ -3453,9 +3830,8 @@
       "level": 0,
       "reportedClose": "2027-01-08",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-28",
       "officialLinks": [
         {
           "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Forest_Service_Examination_2027_Dated_24_12_2026.pdf",
@@ -3469,7 +3845,8 @@
           "url": "https://mppsc.mp.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2027/upsrtc-conductor-all-district/",
@@ -3483,12 +3860,8 @@
       "level": 0,
       "reportedClose": "2027-01-08",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
-      "sector": "State PSU",
-      "employer": "UPSRTC",
-      "origin": "https://upsrtc.up.gov.in/",
       "officialLinks": [
         {
           "url": "https://upsrtc.up.gov.in/site/writereaddata/UploadNews/corrigendum/pdf/C_202612241646559255.pdf",
@@ -3498,7 +3871,11 @@
           "url": "https://upsrtc.up.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31",
+      "sector": "State PSU",
+      "employer": "UPSRTC",
+      "origin": "https://upsrtc.up.gov.in/"
     },
     {
       "id": "https://www.sarkariresult.com/2026/iim-sambalpur-various-dec-2026/",
@@ -3512,9 +3889,8 @@
       "level": 0,
       "reportedClose": "2027-01-11",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://iimsambalpur.ac.in/uploads/documents/20261218055755_08dedc48fae70446.pdf",
@@ -3528,7 +3904,8 @@
           "url": "https://iimsambalpur.ac.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/du-non-teaching-post-dec-2026/",
@@ -3542,9 +3919,8 @@
       "level": 0,
       "reportedClose": "2027-01-02",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://dunt.uod.ac.in/index.php/site/login",
@@ -3558,7 +3934,8 @@
           "url": "https://www.du.ac.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2027/navy-ssc-officer-st28/",
@@ -3572,9 +3949,8 @@
       "level": 0,
       "reportedClose": "2027-02-04",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://www.joinindiannavy.gov.in/en/account/account/state",
@@ -3584,7 +3960,8 @@
           "url": "https://www.joinindiannavy.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/ahc-uphjs-2026/",
@@ -3598,10 +3975,8 @@
       "level": 3,
       "reportedClose": "2027-03-15",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
-      "sector": "Judiciary",
       "officialLinks": [
         {
           "url": "https://www.allahabadhighcourt.in/event/event_28021_24-12-2026.pdf",
@@ -3611,7 +3986,9 @@
           "url": "https://www.allahabadhighcourt.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31",
+      "sector": "Judiciary"
     },
     {
       "id": "https://www.sarkariresult.com/2026/rrc-wr-apprentices-dec26/",
@@ -3625,7 +4002,7 @@
       "level": 0,
       "reportedClose": "2027-01-23",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31"
     },
     {
@@ -3640,13 +4017,8 @@
       "level": 0,
       "reportedClose": "2027-01-07",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
-      "sector": "Central PSU",
-      "employer": "IOCL",
-      "origin": "https://iocl.com/latest-job-opening",
-      "reportedPosts": "59",
       "officialLinks": [
         {
           "url": "https://iocl.com/admin/img/Apprenticeships/Files/bc334300ac644b23abc8e3954c4f2580.pdf",
@@ -3660,7 +4032,12 @@
           "url": "https://iocl.com/latest-job-opening",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31",
+      "sector": "Central PSU",
+      "employer": "IOCL",
+      "origin": "https://iocl.com/latest-job-opening",
+      "reportedPosts": "59"
     },
     {
       "id": "https://www.sarkariresult.com/2026/bpsc-art-and-culture-dec206/",
@@ -3674,9 +4051,8 @@
       "level": 0,
       "reportedClose": "2027-01-22",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-262026-District-Art-Culture-Officer-Art-Culture-Dept_BPSC-20261207-t6ar0e.pdf",
@@ -3690,7 +4066,8 @@
           "url": "https://bpsc.bihar.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/iiit-kota-recruitment-dec26/",
@@ -3704,9 +4081,8 @@
       "level": 0,
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://cdn.iiitkota.ac.in/recruitment/2026-12-11_Non-Faculty%20Advertisement%202026.pdf",
@@ -3724,7 +4100,8 @@
           "url": "https://iiitkota.ac.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/hppsc-various-post-dec-2026/",
@@ -3738,9 +4115,8 @@
       "level": 0,
       "reportedClose": "2027-01-18",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://hppsconline.hp.gov.in/HPPSC/ApplicantRegistration/Home/Login",
@@ -3754,7 +4130,8 @@
           "url": "https://hppsc.hp.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/crpf-paramedical-staff-jan27/",
@@ -3768,9 +4145,8 @@
       "level": 0,
       "reportedClose": "2027-01-30",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
@@ -3780,7 +4156,8 @@
           "url": "https://crpf.mha.gov.in/",
           "kind": "Application portal"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/bpsc-asso-prof-advt23-25-2026/",
@@ -3794,9 +4171,8 @@
       "level": 0,
       "reportedClose": "2027-01-21",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-23-252026-Associate-Professor-Phy-Math-Chem-in-EC_BPSC-20261127-8o94lb.pdf",
@@ -3810,7 +4186,8 @@
           "url": "https://bpsc.bihar.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/apsc-14-2026/",
@@ -3824,9 +4201,8 @@
       "level": 0,
       "reportedClose": "2027-01-20",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://apsc.nic.in/advt_2026/Advt_14_2026_APGCL.pdf",
@@ -3836,7 +4212,8 @@
           "url": "https://www.apsc.nic.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/hprca-clerk-ldr-advt-16-2026/",
@@ -3850,16 +4227,16 @@
       "level": 0,
       "reportedClose": "2027-01-15",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
-      "sector": "Staff selection",
       "officialLinks": [
         {
           "url": "https://hprca.hp.gov.in/homepage",
           "kind": "Application portal"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31",
+      "sector": "Staff selection"
     },
     {
       "id": "https://www.sarkariresult.com/2026/mdl-mazagon-apprentices-dec26/",
@@ -3873,12 +4250,8 @@
       "level": 0,
       "reportedClose": "2027-01-06",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
-      "sector": "Central PSU",
-      "employer": "Mazagon Dock Shipbuilders MDL",
-      "origin": "https://mazagondock.in/",
       "officialLinks": [
         {
           "url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
@@ -3892,7 +4265,11 @@
           "url": "https://mazagondock.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31",
+      "sector": "Central PSU",
+      "employer": "Mazagon Dock Shipbuilders MDL",
+      "origin": "https://mazagondock.in/"
     },
     {
       "id": "https://www.sarkariresult.com/2026/ippb-ja-am-dec-2026/",
@@ -3906,7 +4283,7 @@
       "level": 0,
       "reportedClose": "2027-01-10",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
       "sector": "Central PSU",
       "employer": "India Post Payments Bank IPPB",
@@ -3930,9 +4307,8 @@
       "level": 0,
       "reportedClose": "2027-01-10",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://niperhyd.ac.in/PDFFiles/Non-Faculty%20Notification_2026_Final.pdf",
@@ -3942,7 +4318,8 @@
           "url": "https://niperhyd.ac.in/index.html",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/cgssb-sub-engineer-dec26/",
@@ -3956,9 +4333,8 @@
       "level": 0,
       "reportedClose": "2027-01-08",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://cgssb.cgstate.gov.in/uploads/posts/1797330054286-407774679.pdf",
@@ -3972,7 +4348,8 @@
           "url": "https://cgssb.cgstate.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/bihar-bseidc-ae-je-dec26/",
@@ -3986,12 +4363,8 @@
       "level": 0,
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
-      "sector": "State PSU",
-      "employer": "Bihar Education Infrastructure BSEIDC",
-      "origin": "https://bseidc.bihar.gov.in/",
       "officialLinks": [
         {
           "url": "https://bseidc.bihar.gov.in/media/public_content/homepage_notices/Requirement_JE_AE_Advt_04_2026.pdf",
@@ -4001,7 +4374,11 @@
           "url": "https://bseidc.bihar.gov.in/",
           "kind": "Application portal"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31",
+      "sector": "State PSU",
+      "employer": "Bihar Education Infrastructure BSEIDC",
+      "origin": "https://bseidc.bihar.gov.in/"
     },
     {
       "id": "https://www.sarkariresult.com/2026/hprca-fireman-dec26/",
@@ -4015,16 +4392,16 @@
       "level": 0,
       "reportedClose": "2027-01-15",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
-      "sector": "Staff selection",
       "officialLinks": [
         {
           "url": "https://hprca.hp.gov.in/homepage",
           "kind": "Application portal"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31",
+      "sector": "Staff selection"
     },
     {
       "id": "https://www.sarkariresult.com/2026/navy-btech-entry-july2027/",
@@ -4038,9 +4415,8 @@
       "level": 0,
       "reportedClose": "2027-01-11",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf",
@@ -4054,7 +4430,8 @@
           "url": "https://www.joinindiannavy.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/goa-gssc-advt-05-06-2026/",
@@ -4068,9 +4445,8 @@
       "level": 0,
       "reportedClose": "2027-01-04",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://cbes.goa.gov.in/advertisement",
@@ -4080,7 +4456,8 @@
           "url": "https://cbes.goa.gov.in/landing",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/asrb-icar-technical-assistant-nov26/",
@@ -4094,9 +4471,8 @@
       "level": 0,
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://asrb.gov.in/UserDocs/__/__9667ca70-b8b3-4269-88f2-6c495401f63d_doc01689820261217193516_.pdf",
@@ -4110,7 +4486,8 @@
           "url": "https://asrb.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2027/up-police-si-asi-01-2026/",
@@ -4124,9 +4501,8 @@
       "level": 0,
       "reportedClose": "2027-01-17",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
@@ -4136,7 +4512,8 @@
           "url": "https://uppbpb.gov.in/Home/Index",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/bom-specialist-officer-dec26/",
@@ -4150,15 +4527,15 @@
       "level": 0,
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://ibpsreg.ibps.in/bomgeooct26/",
           "kind": "Application portal"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/bpsc-ag-assistant-director-nov26/",
@@ -4172,9 +4549,8 @@
       "level": 0,
       "reportedClose": "2027-01-12",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Agriculture-Advt-No.-17-to-21-2026_BPSC-20261126-mj9cbs.pdf",
@@ -4192,7 +4568,8 @@
           "url": "https://bpsc.bihar.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/pgimer-group-b-and-c-dec26/",
@@ -4206,7 +4583,7 @@
       "level": 0,
       "reportedClose": "2027-01-30",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31"
     },
     {
@@ -4221,9 +4598,8 @@
       "level": 0,
       "reportedClose": "2027-01-01",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf",
@@ -4241,7 +4617,8 @@
           "url": "https://www.drdo.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/uksssc-graduate-advt-87-2026/",
@@ -4255,9 +4632,8 @@
       "level": 0,
       "reportedClose": "2027-01-10",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011736894850.pdf",
@@ -4267,7 +4643,8 @@
           "url": "https://sssc.uk.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/sb-junior-officer-dec2026/",
@@ -4281,15 +4658,15 @@
       "level": 0,
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://ibpsreg.ibps.in/crnssbloct26/",
           "kind": "Application portal"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/biada-various-post-dec2026/",
@@ -4303,9 +4680,8 @@
       "level": 0,
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://biada1.bihar.gov.in/UploadFile/LatestNews/2026/Dec/09-Dec-2026/IMG_c740dc4e-4cf1-4d54-831e-3c78c0174d4e.pdf",
@@ -4319,7 +4695,8 @@
           "url": "https://biada1.bihar.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2027/up-police-constable-dec26/",
@@ -4333,15 +4710,15 @@
       "level": 0,
       "reportedClose": "2027-01-10",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://uppbpb.gov.in/Home/Index",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/mdnl-various-post-dec2026/",
@@ -4355,9 +4732,8 @@
       "level": 0,
       "reportedClose": "2027-01-08",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf",
@@ -4367,7 +4743,8 @@
           "url": "https://midhani-india.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/nsc-various-post-dec26/",
@@ -4381,12 +4758,8 @@
       "level": 0,
       "reportedClose": "2027-01-08",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
-      "sector": "Central PSU",
-      "employer": "National Seeds Corporation NSC",
-      "origin": "https://www.indiaseeds.com/",
       "officialLinks": [
         {
           "url": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
@@ -4400,7 +4773,11 @@
           "url": "https://www.indiaseeds.com/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31",
+      "sector": "Central PSU",
+      "employer": "National Seeds Corporation NSC",
+      "origin": "https://www.indiaseeds.com/"
     },
     {
       "id": "https://www.sarkariresult.com/2026/uksssc-sub-inspector-nov26/",
@@ -4414,9 +4791,8 @@
       "level": 0,
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf",
@@ -4426,7 +4802,8 @@
           "url": "https://sssc.uk.gov.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/nlc-india-paramedical-dec26/",
@@ -4440,12 +4817,8 @@
       "level": 0,
       "reportedClose": "2027-01-04",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
-      "sector": "Central PSU",
-      "employer": "NLC India",
-      "origin": "https://www.nlcindia.in/",
       "officialLinks": [
         {
           "url": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/99406",
@@ -4459,7 +4832,11 @@
           "url": "https://www.nlcindia.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31",
+      "sector": "Central PSU",
+      "employer": "NLC India",
+      "origin": "https://www.nlcindia.in/"
     },
     {
       "id": "https://www.sarkariresult.com/2027/up-police-sub-inspector-dec26/",
@@ -4473,15 +4850,15 @@
       "level": 0,
       "reportedClose": "2027-01-04",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://uppbpb.gov.in/Home/Index",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/rrc-ncr-scouts-dec-2026/",
@@ -4495,7 +4872,7 @@
       "level": 0,
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31"
     },
     {
@@ -4510,9 +4887,8 @@
       "level": 0,
       "reportedClose": "2027-01-31",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://iiitl.ac.in/wp-content/uploads/2026/11/Non-Teaching-Advt.pdf",
@@ -4526,7 +4902,50 @@
           "url": "https://iiitl.ac.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
+    },
+    {
+      "id": "https://www.sarkariresult.com/2027/nta-cmat-nov26/",
+      "name": "NTA CMAT Edit/ Correction Form 2027",
+      "title": "NTA CMAT Edit/ Correction Form 2027",
+      "url": "https://www.sarkariresult.com/2027/nta-cmat-nov26/",
+      "state": "Central",
+      "site": "Sarkari Result",
+      "stage": "Check dates",
+      "category": "Entrance",
+      "level": 0,
+      "reportedClose": "2026-12-31",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2026-12-31",
+      "officialLinks": [
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/20261228372764667.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/12/202612191487561391.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611231540740915.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFU3Rihn/LCw46teQC5bcj4oiu/CnFSdpnIlae3eSeer3",
+          "kind": "Application portal"
+        },
+        {
+          "url": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFU3Rihn/LCw46teQC5bcj4oiu/CnFSdpnIlae3eSeer3",
+          "kind": "Official site"
+        },
+        {
+          "url": "https://cmat.nta.nic.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2027/nta-jeemain-session-ii-2027/",
@@ -4540,9 +4959,8 @@
       "level": 0,
       "reportedClose": "2027-02-03",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
@@ -4552,7 +4970,8 @@
           "url": "https://jeemain.nta.nic.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2027/awes-army-public-school-cet-jan27/",
@@ -4566,7 +4985,7 @@
       "level": 0,
       "reportedClose": "2027-01-20",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31"
     },
     {
@@ -4581,9 +5000,8 @@
       "level": 0,
       "reportedClose": "2027-04-08",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://kiitee.kiit.ac.in/wp-content/uploads/2026/11/Information-Brochure-17th-November-2027.pdf",
@@ -4593,7 +5011,8 @@
           "url": "https://kiitee.kiit.ac.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2027/bihar-bseb-deled-dec27/",
@@ -4607,7 +5026,7 @@
       "level": 0,
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31"
     },
     {
@@ -4622,9 +5041,8 @@
       "level": 0,
       "reportedClose": "2027-01-10",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://edudel.nic.in/CMShriApp/CMSHRIbranch_GuidelinesforAdmissionstoClassesVIandIXandXI_dt_18122026_1039_45.pdf",
@@ -4638,7 +5056,8 @@
           "url": "https://www.edudel.nic.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2027/up-polytechnic-jeecup-2027/",
@@ -4652,9 +5071,8 @@
       "level": 0,
       "reportedClose": "2027-04-20",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://cdnbbsr.s3waas.gov.in/s325db67c5657914454081c6a18e93d6dd/uploads/2026/11/20261130479036053.pdf",
@@ -4668,7 +5086,8 @@
           "url": "https://jeecup.admissions.nic.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.sarkariresult.com/2026/atal-samiti-prayagraj-nov-2026/",
@@ -4682,15 +5101,15 @@
       "level": 0,
       "reportedClose": "2027-01-05",
       "sourceType": "publisher",
-      "status": "Cached listing • check dates",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "linkChecked": "2026-12-29",
       "officialLinks": [
         {
           "url": "https://prayagraj.nic.in/",
           "kind": "Official site"
         }
-      ]
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/dpcc-various-posts-recruitment.html",
@@ -4727,7 +5146,18 @@
       "reportedClose": "2026-12-31",
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2026-12-31"
+      "seen": "2026-12-31",
+      "officialLinks": [
+        {
+          "url": "https://biada1.bihar.gov.in/UploadFile/LatestNews/2026/Dec/09-Dec-2026/IMG_c740dc4e-4cf1-4d54-831e-3c78c0174d4e.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://biada1.bihar.gov.in/Recruitment.aspx",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/11/bric-cdfd-scientist-recruitment.html",
@@ -4768,7 +5198,7 @@
           "kind": "Application portal"
         }
       ],
-      "linkChecked": "2026-12-29"
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/sbi-analyst-recruitment.html",
@@ -4799,13 +5229,22 @@
       "sourceType": "publisher",
       "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
       "seen": "2026-12-31",
-      "sector": "Central PSU",
       "officialLinks": [
+        {
+          "url": "https://www.nmdc.co.in/cms-admin/Upload/Career_Documents/e69e34856472473581c2f9f74c1090d1_20261224125814568.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.nmdc.co.in/careers",
+          "kind": "Official site"
+        },
         {
           "url": "https://www.nmdc.co.in/",
           "kind": "Official site"
         }
       ],
+      "linkChecked": "2026-12-31",
+      "sector": "Central PSU",
       "employer": "NMDC",
       "origin": "https://www.nmdc.co.in/",
       "reportedPosts": "110"
@@ -4934,7 +5373,7 @@
           "kind": "Application portal"
         }
       ],
-      "linkChecked": "2026-12-29"
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/deendayal-port-authority-engineer.html",
@@ -4990,7 +5429,7 @@
           "kind": "Official site"
         }
       ],
-      "linkChecked": "2026-12-29",
+      "linkChecked": "2026-12-31",
       "sector": "Central PSU",
       "employer": "India Post Payments Bank IPPB",
       "origin": "https://www.ippbonline.com/",
@@ -5016,7 +5455,7 @@
           "kind": "Application portal"
         }
       ],
-      "linkChecked": "2026-12-29"
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/nabard-assistant-manager-recruitment.html",
@@ -5038,7 +5477,7 @@
           "kind": "Application portal"
         }
       ],
-      "linkChecked": "2026-12-29"
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/rcfl-operator-chemical-trainee.html",
@@ -5060,7 +5499,7 @@
           "kind": "Application portal"
         }
       ],
-      "linkChecked": "2026-12-29"
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/iit-bombay-junior-mechanic-recruitment.html",
@@ -5153,7 +5592,7 @@
           "kind": "Application portal"
         }
       ],
-      "linkChecked": "2026-12-29",
+      "linkChecked": "2026-12-31",
       "sector": "Judiciary"
     },
     {
@@ -5221,7 +5660,7 @@
           "kind": "Application portal"
         }
       ],
-      "linkChecked": "2026-12-28"
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/nit-arunachal-pradesh-faculty.html",
@@ -5475,7 +5914,7 @@
           "kind": "Official site"
         }
       ],
-      "linkChecked": "2026-12-29"
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/drdo-arde-iti-apprentice-recruitment.html",
@@ -5557,7 +5996,7 @@
           "kind": "Official site"
         }
       ],
-      "linkChecked": "2026-12-29"
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/sainik-school-amethi-recruitment-2027.html",
@@ -5636,7 +6075,7 @@
           "kind": "Official site"
         }
       ],
-      "linkChecked": "2026-12-29",
+      "linkChecked": "2026-12-31",
       "sector": "Central PSU",
       "employer": "NHPC",
       "origin": "https://www.nhpcindia.com/",
@@ -5681,7 +6120,7 @@
           "kind": "Official site"
         }
       ],
-      "linkChecked": "2026-12-29",
+      "linkChecked": "2026-12-31",
       "sector": "Central PSU",
       "employer": "BEL",
       "origin": "https://bel-india.in/job-notifications/"
@@ -5710,7 +6149,7 @@
           "kind": "Official site"
         }
       ],
-      "linkChecked": "2026-12-27",
+      "linkChecked": "2026-12-31",
       "sector": "Central PSU",
       "employer": "NTPC Limited",
       "origin": "https://careers.ntpc.co.in/",
@@ -5740,7 +6179,7 @@
           "kind": "Official site"
         }
       ],
-      "linkChecked": "2026-12-29"
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/cihts-non-teaching-recruitment.html",
@@ -5796,7 +6235,7 @@
           "kind": "Official site"
         }
       ],
-      "linkChecked": "2026-12-29"
+      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/seci-experienced-professionals.html",
@@ -5882,7 +6321,7 @@
           "kind": "Official site"
         }
       ],
-      "linkChecked": "2026-12-29",
+      "linkChecked": "2026-12-31",
       "sector": "Central PSU",
       "employer": "NLC India",
       "origin": "https://www.nlcindia.in/",
@@ -5922,368 +6361,116 @@
       "seen": "2026-12-31"
     },
     {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice15Dec2026a.pdf",
-      "title": "PROGRAMME OF PERSONAL INTERVIEW Lower Division Assistant under the Heads of Department [July 2025]",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice15Dec2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • PROGRAMME OF PERSONAL INTERVIEW Lower Division Assistant u",
+      "id": "https://www.jpsc.gov.in/data/Exam_Calendar_2026_dtd_09_07_2026.pdf",
+      "title": "Examination Calendar-2026",
+      "url": "https://www.jpsc.gov.in/data/Exam_Calendar_2026_dtd_09_07_2026.pdf",
+      "site": "Jharkhand PSC",
+      "state": "Jharkhand",
+      "name": "Jharkhand PSC • Examination Calendar-2026",
       "stage": "Notice",
       "level": 0,
       "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
+      "status": "Cached notice • last seen 2026-12-31",
+      "seen": "2026-12-31",
       "sector": "State PCS"
     },
     {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice07Dec2026a.pdf",
-      "title": "PROGRAMME FOR EXAMINATION. Tourist Officer under Tourism Department (April, 2026)",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice07Dec2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • PROGRAMME FOR EXAMINATION. Tourist Officer under Tourism D",
+      "id": "https://www.jpsc.gov.in/data/Press_Release_01_26_dated_09_07_2026.pdf",
+      "title": "Press Release regarding Combined Civil Services Main Examination Uploaded date:-09-07-2026",
+      "url": "https://www.jpsc.gov.in/data/Press_Release_01_26_dated_09_07_2026.pdf",
+      "site": "Jharkhand PSC",
+      "state": "Jharkhand",
+      "name": "Jharkhand PSC • Press Release regarding Combined Civil Services Main Exami",
       "stage": "Notice",
       "level": 0,
       "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
+      "status": "Cached notice • last seen 2026-12-31",
+      "seen": "2026-12-31",
       "sector": "State PCS"
     },
     {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice26Nov2026a.pdf",
-      "title": "TENTATIVE PROGRAMME FOR EXAMINATION. Tourist Officer under Tourism Department[ April 2026]",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice26Nov2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • TENTATIVE PROGRAMME FOR EXAMINATION. Tourist Officer under",
+      "id": "https://www.jpsc.gov.in/data/Press_Release_01_26_dated_14_07_2026.pdf",
+      "title": "Press release regarding Combined Civil Services Main Examination Advt.No.01/2026 uploaded date :14-07-2026",
+      "url": "https://www.jpsc.gov.in/data/Press_Release_01_26_dated_14_07_2026.pdf",
+      "site": "Jharkhand PSC",
+      "state": "Jharkhand",
+      "name": "Jharkhand PSC • Press release regarding Combined Civil Services Main Exami",
       "stage": "Notice",
       "level": 0,
       "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
+      "status": "Cached notice • last seen 2026-12-31",
+      "seen": "2026-12-31",
       "sector": "State PCS"
     },
     {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice18Nov2026a.pdf",
-      "title": "PROGRAMME FOR EXAMINATION. Foreman under The Directorate of Printing and Stationery, Meghalaya [Dec 2025] Junior Football Coach under The Directorate of Sports and Youth Affairs Department [May 2026]",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice18Nov2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • PROGRAMME FOR EXAMINATION. Foreman under The Directorate o",
+      "id": "https://www.jpsc.gov.in/data/Press_Release_04_24_dated_14_07_2026.pdf",
+      "title": "Press Release regarding Forest Range Officer Advt.No.04/2024 uploaded date :14-07-2026",
+      "url": "https://www.jpsc.gov.in/data/Press_Release_04_24_dated_14_07_2026.pdf",
+      "site": "Jharkhand PSC",
+      "state": "Jharkhand",
+      "name": "Jharkhand PSC • Press Release regarding Forest Range Officer Advt.No.04/20",
       "stage": "Notice",
       "level": 0,
       "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
+      "status": "Cached notice • last seen 2026-12-31",
+      "seen": "2026-12-31",
       "sector": "State PCS"
     },
     {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice11Nov2026a.pdf",
-      "title": "NOTICE TENTATIVE PROGRAMME FOR EXAMINATION Foreman under The Directorate of Printing and Stationery, Meghalaya [Dec 2025] Junior Football Coach under The Directorate of Sports and Youth Affairs Department [May 2026]",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice11Nov2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • NOTICE TENTATIVE PROGRAMME FOR EXAMINATION Foreman under T",
+      "id": "https://www.jpsc.gov.in/data/Press_Release_03_24_dated_14_07_2026.pdf",
+      "title": "Press Release regarding Assistant Conservator of Forest Advt.No.-03/2024 Uploaded date:-14-07-2026",
+      "url": "https://www.jpsc.gov.in/data/Press_Release_03_24_dated_14_07_2026.pdf",
+      "site": "Jharkhand PSC",
+      "state": "Jharkhand",
+      "name": "Jharkhand PSC • Press Release regarding Assistant Conservator of Forest Ad",
       "stage": "Notice",
       "level": 0,
       "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
+      "status": "Cached notice • last seen 2026-12-31",
+      "seen": "2026-12-31",
       "sector": "State PCS"
     },
     {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice03Nov2026a.pdf",
-      "title": "NOTICE PROGRAMME OF PERSONAL INTERVIEW Wireman Instructor under the Directorate of Employment & Craftsmen Training, Department of Labour Employment and Skill Development [March 2026] Publicity Assistant-cum-Khasi Translator under the Directorate of Sericulture & Weaving Department of Textiles [March 2026] Librarian in the Directorate of Soil and Water Conservation Deptt [Dec 2025] JUNIOR ENGINEER (ELECTRICAL) UNDER P.W.D (DEC 2021)",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice03Nov2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • NOTICE PROGRAMME OF PERSONAL INTERVIEW Wireman Instructor ",
+      "id": "https://www.jpsc.gov.in/data/Press_Release_03_24_dated_10_08_2026.pdf",
+      "title": "Press release regarding Recruitment of Forest Range Officer and Assistant Conservator of Forest (Advt.No.-04/2024 and 03/2024) Dtd.10-08-2026",
+      "url": "https://www.jpsc.gov.in/data/Press_Release_03_24_dated_10_08_2026.pdf",
+      "site": "Jharkhand PSC",
+      "state": "Jharkhand",
+      "name": "Jharkhand PSC • Press release regarding Recruitment of Forest Range Office",
       "stage": "Notice",
       "level": 0,
       "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
+      "status": "Cached notice • last seen 2026-12-31",
+      "seen": "2026-12-31",
       "sector": "State PCS"
     },
     {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice09Oct2026a.pdf",
-      "title": "NOTICE PROGRAMME FOR THE HALF YEARLY DEPARTMENTAL EXAMINATION FOR THE MEGHALAYA CIVIL SERVICES, MEGHALAYA POLICE SERVICES, MEGHALAYA FOREST SERVICES,CO-OPERATION, EXCISE AND LABOUR and INFORMATION AND PUBLIC RELATIONS DEPARTMENT OFFICERS November - December, 2026.",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice09Oct2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • NOTICE PROGRAMME FOR THE HALF YEARLY DEPARTMENTAL EXAMINAT",
+      "id": "https://www.jpsc.gov.in/data/Notice.pdf",
+      "title": "Notice regarding recruitment of Jharkhand Combined Civil Services Examination-2025 Advt.No.-01/2026 (29-07-2026)",
+      "url": "https://www.jpsc.gov.in/data/Notice.pdf",
+      "site": "Jharkhand PSC",
+      "state": "Jharkhand",
+      "name": "Jharkhand PSC • Notice regarding recruitment of Jharkhand Combined Civil S",
       "stage": "Notice",
       "level": 0,
       "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
+      "status": "Cached notice • last seen 2026-12-31",
+      "seen": "2026-12-31",
       "sector": "State PCS"
     },
     {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice30Sep2026a.pdf",
-      "title": "NOTICE PROGRAMME OF PERSONAL INTERVIEW Sub Divisional Officer / Assistant Engineer (Electrical) under P.H.E Department [May 2025] Research Assistant under P.H.E. Department (July 2019)",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice30Sep2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • NOTICE PROGRAMME OF PERSONAL INTERVIEW Sub Divisional Offi",
+      "id": "https://www.jpsc.gov.in/data/Press_Release_22_23_dated_17_07_2026.pdf",
+      "title": "Press release regarding recruitment of Civil Judge (Junior Division) Main Examination Advt.No.-22/2023 (17-07-2026)",
+      "url": "https://www.jpsc.gov.in/data/Press_Release_22_23_dated_17_07_2026.pdf",
+      "site": "Jharkhand PSC",
+      "state": "Jharkhand",
+      "name": "Jharkhand PSC • Press release regarding recruitment of Civil Judge (Junior",
       "stage": "Notice",
-      "level": 0,
+      "level": 3,
       "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice25Sep2026a.pdf",
-      "title": "PROGRAMME FOR EXAMINATION. LABOUR INSPECTORS UNDER THE ADMINISTRATIVE CONTROL OF LABOUR DEPARTMENT (DEC 2021) Draftsman Grade-II Group-C in the Office of the Chief Engineer Water Resources Department [May 2025] INDUSTRIAL PROMOTION OFFICER OR ASSISTANT INDUSTRIES OFFICER OR ASSISTANT MANAGER,CFSW OR SUPERINTENDENT OF INDUSTRIES IN COMMERCE & INDUSTRIES DEPARTMENT [JAN 2024]",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice25Sep2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • PROGRAMME FOR EXAMINATION. LABOUR INSPECTORS UNDER THE ADM",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice17Sep2026a.pdf",
-      "title": "TENTATIVE PROGRAMME FOR EXAMINATION. LABOUR INSPECTORS UNDER THE ADMINISTRATIVE CONTROL OF LABOUR DEPARTMENT (DEC 2021) Draftsman Grade-II Group-C in the Office of the Chief Engineer Water Resources Department [May 2025] INDUSTRIAL PROMOTION OFFICER OR ASSISTANT INDUSTRIES OFFICER OR ASSISTANT MANAGER,CFSW OR SUPERINTENDENT OF INDUSTRIES IN COMMERCE & INDUSTRIES DEPARTMENT [JAN 2024]",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice17Sep2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • TENTATIVE PROGRAMME FOR EXAMINATION. LABOUR INSPECTORS UND",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice11Sep2026a.pdf",
-      "title": "PROGRAMME FOR EXAMINATION. Investigator in the Directorate of Housing [March 2026] Sub Inspector of Supply in the Directorate of Food Civil Supplies and Consumer Affairs [Sep 2025]",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice11Sep2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • PROGRAMME FOR EXAMINATION. Investigator in the Directorate",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice10Sep2026a.pdf",
-      "title": "PROGRAMME FOR THE HALF YEARLY DEPARTMENTAL EXAMINATION FOR IAS & IPS OFFICERS NOVEMBER, 2026.",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice10Sep2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • PROGRAMME FOR THE HALF YEARLY DEPARTMENTAL EXAMINATION FOR",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice07Sep2026a.pdf",
-      "title": "PROGRAMME FOR EXAMINATION. Scientific Officer for (Chemistry Division) under the Directorate of Forensic Science [May 2025] Senior Scientific Assistant in the Documents Division of the Directorate of Forensic Sciences [ April 2025)",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice07Sep2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • PROGRAMME FOR EXAMINATION. Scientific Officer for (Chemist",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice02Sep2026a.pdf",
-      "title": "NOTICE PROGRAMME OF PERSONAL INTERVIEW Mechanic Motor Vehicle (M.V) Instructor under the Directorate of Employment & Craftsmen Training, Department of Labour, Employment & Skill Development [June 2025]",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice02Sep2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • NOTICE PROGRAMME OF PERSONAL INTERVIEW Mechanic Motor Vehi",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice31Aug2026a.pdf",
-      "title": "TENTATIVE PROGRAMME FOR EXAMINATION. Scientific Officer for (Chemistry Division) under the Directorate of Forensic Science [May 2025] Senior Scientific Assistant in the Documents Division of the Directorate of Forensic Sciences [ April 2025) Investigator in the Directorate of Housing [March 2026]",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice31Aug2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • TENTATIVE PROGRAMME FOR EXAMINATION. Scientific Officer fo",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://mpsc.meghalaya.gov.in/programme/Notice25Aug2026a.pdf",
-      "title": "PROGRAMME FOR EXAMINATION. Assistant Librarian under Meghalaya Administrative Training Institute (December 2025)",
-      "url": "https://mpsc.meghalaya.gov.in/programme/Notice25Aug2026a.pdf",
-      "site": "Meghalaya PSC",
-      "state": "Meghalaya",
-      "name": "Meghalaya PSC • PROGRAMME FOR EXAMINATION. Assistant Librarian under Megha",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "seen": "2026-12-30",
-      "sector": "State PCS"
-    },
-    {
-      "id": "https://csbc.bihar.gov.in/Advt/Results-02-2026-PET-18-08-2026.pdf",
-      "title": "Results: Written Examination Results for Shortlisting of Candidates for PET for the Post of Constable (Operator) in Bihar Police.",
-      "url": "https://csbc.bihar.gov.in/Advt/Results-02-2026-PET-18-08-2026.pdf",
-      "site": "Bihar Central Selection Board of Constable",
-      "state": "Bihar",
-      "name": "Results: Written Examination Results for Shortlisting of Candidates for PET fo",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "sourceType": "regional",
-      "seen": "2026-12-30"
-    },
-    {
-      "id": "https://csbc.bihar.gov.in/Advt/Results-01-2026-PST-18-08-2026.pdf",
-      "title": "Results: Written Examination Results for Shortlisting of Candidates for PST for the Post of Constable (General Duty Close Cadre) in Special Branch of Bihar Police .",
-      "url": "https://csbc.bihar.gov.in/Advt/Results-01-2026-PST-18-08-2026.pdf",
-      "site": "Bihar Central Selection Board of Constable",
-      "state": "Bihar",
-      "name": "Results: Written Examination Results for Shortlisting of Candidates for PST fo",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "sourceType": "regional",
-      "seen": "2026-12-30"
-    },
-    {
-      "id": "https://csbc.bihar.gov.in/Advt/Notice-01-2025-BM&WL-04-07-2026.pdf",
-      "title": "Important Notice: Regarding Applications Received from Candidates, Placed Below the Merit List, for the Preparation of a Waiting List or Reconsideration of Their Selection.",
-      "url": "https://csbc.bihar.gov.in/Advt/Notice-01-2025-BM&WL-04-07-2026.pdf",
-      "site": "Bihar Central Selection Board of Constable",
-      "state": "Bihar",
-      "name": "Important Notice: Regarding Applications Received from Candidates, Placed Belo",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "sourceType": "regional",
-      "seen": "2026-12-30"
-    },
-    {
-      "id": "https://csbc.bihar.gov.in/Advt/Notice-03-2025-Rebuttal-FakeNews-16-06-2026.pdf",
-      "title": "Important Notice: Regarding Rebuttal of Fake News Related to Prohibition Constable, Jail Warder & Mobile Squad Constable Recruitment",
-      "url": "https://csbc.bihar.gov.in/Advt/Notice-03-2025-Rebuttal-FakeNews-16-06-2026.pdf",
-      "site": "Bihar Central Selection Board of Constable",
-      "state": "Bihar",
-      "name": "Important Notice: Regarding Rebuttal of Fake News Related to Prohibition Const",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "sourceType": "regional",
-      "seen": "2026-12-30"
-    },
-    {
-      "id": "https://csbc.bihar.gov.in/Advt/Notice-02-2026-Change-in-ExamDate-26-05-2026.pdf",
-      "title": "Important Notice: Regarding Change in Date of Written Examination & e-Admit Card for the Post of Constable (Operator) in Bihar Police.",
-      "url": "https://csbc.bihar.gov.in/Advt/Notice-02-2026-Change-in-ExamDate-26-05-2026.pdf",
-      "site": "Bihar Central Selection Board of Constable",
-      "state": "Bihar",
-      "name": "Important Notice: Regarding Change in Date of Written Examination & e-Admit Ca",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Jobs",
-      "status": "Cached notice • last seen 2026-12-30",
-      "sourceType": "regional",
-      "seen": "2026-12-30"
-    },
-    {
-      "id": "https://bceceboard.bihar.gov.in/pdf_Seat/PGAAC26_SM_R5.pdf",
-      "title": "Seat Matrix of PGMAC[AYUSH]-2026 Stray Vacancy Round-II",
-      "url": "https://bceceboard.bihar.gov.in/pdf_Seat/PGAAC26_SM_R5.pdf",
-      "site": "Bihar Combined Entrance Competitive Examination Board",
-      "state": "Bihar",
-      "name": "Seat Matrix of PGMAC[AYUSH]-2026 Stray Vacancy Round-II",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Entrance",
-      "status": "Cached notice • last seen 2026-12-30",
-      "sourceType": "regional",
-      "seen": "2026-12-30"
-    },
-    {
-      "id": "https://bceceboard.bihar.gov.in/pdf_Web/PGAAC26_OCR_R4.pdf",
-      "title": "Opening and Closing Rank of PGMAC[AYUSH]-2026 Stray Vacancy Round-I",
-      "url": "https://bceceboard.bihar.gov.in/pdf_Web/PGAAC26_OCR_R4.pdf",
-      "site": "Bihar Combined Entrance Competitive Examination Board",
-      "state": "Bihar",
-      "name": "Opening and Closing Rank of PGMAC[AYUSH]-2026 Stray Vacancy Round-I",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Entrance",
-      "status": "Cached notice • last seen 2026-12-30",
-      "sourceType": "regional",
-      "seen": "2026-12-30"
-    },
-    {
-      "id": "https://bceceboard.bihar.gov.in/pdf_Result/PGAAC26_ALT_R4.pdf",
-      "title": "Seat Allotment Result of PGMAC[AYUSH]-2026 Stray Vacancy Round-I",
-      "url": "https://bceceboard.bihar.gov.in/pdf_Result/PGAAC26_ALT_R4.pdf",
-      "site": "Bihar Combined Entrance Competitive Examination Board",
-      "state": "Bihar",
-      "name": "Seat Allotment Result of PGMAC[AYUSH]-2026 Stray Vacancy Round-I",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Entrance",
-      "status": "Cached notice • last seen 2026-12-30",
-      "sourceType": "regional",
-      "seen": "2026-12-30"
-    },
-    {
-      "id": "https://bceceboard.bihar.gov.in/pdf_Result/UGMAC26_ALT_R6.pdf",
-      "title": "Seat Allotment Result of UGMAC-2026 Special Stray Vacancy Round-II",
-      "url": "https://bceceboard.bihar.gov.in/pdf_Result/UGMAC26_ALT_R6.pdf",
-      "site": "Bihar Combined Entrance Competitive Examination Board",
-      "state": "Bihar",
-      "name": "Seat Allotment Result of UGMAC-2026 Special Stray Vacancy Round-II",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Entrance",
-      "status": "Cached notice • last seen 2026-12-30",
-      "sourceType": "regional",
-      "seen": "2026-12-30"
-    },
-    {
-      "id": "https://bceceboard.bihar.gov.in/pdf_Web/UGMAC26_OCR_R6.pdf",
-      "title": "Opening and Closing Rank of UGMAC-2026 Special Stray Vacancy Round-II",
-      "url": "https://bceceboard.bihar.gov.in/pdf_Web/UGMAC26_OCR_R6.pdf",
-      "site": "Bihar Combined Entrance Competitive Examination Board",
-      "state": "Bihar",
-      "name": "Opening and Closing Rank of UGMAC-2026 Special Stray Vacancy Round-II",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Entrance",
-      "status": "Cached notice • last seen 2026-12-30",
-      "sourceType": "regional",
-      "seen": "2026-12-30"
+      "status": "Cached notice • last seen 2026-12-31",
+      "seen": "2026-12-31",
+      "sector": "Judiciary"
     },
     {
       "id": "CHSL-2026",
@@ -8377,23 +8564,21 @@
       "sourceType": "guide",
       "detail": "Check the official notices below for dates and course requirements.",
       "status": "Directory listing",
-      "portalCheck": null,
+      "portalCheck": "2026-12-31",
       "notices": [
         {
           "title": "KEAM 2027 : Collecting Certificates",
           "url": "https://cee.kerala.gov.in/KEAM",
           "stage": "Notice",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
+          "seen": "2026-12-31",
+          "archive": false
         },
         {
           "title": "KEAM 2026-Government Order relating to Scheduled Castes (SC) and Scheduled Tribes(ST)",
           "url": "https://cee.kerala.gov.in/otherlinks/GO-CASTE_RELATED.pdf",
           "stage": "Schedule",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
+          "seen": "2026-12-31",
+          "archive": false
         }
       ]
     },
@@ -9224,142 +9409,126 @@
       "sourceType": "guide",
       "detail": "Check your subject group before using the rank card or counselling link.",
       "status": "Directory listing",
-      "portalCheck": null,
+      "portalCheck": "2026-12-31",
       "notices": [
+        {
+          "title": "online Counselling Portal of BCECE[ENGINEERING]-2026",
+          "url": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWvvSsCkKcG+Kcizck0pVdCvJE10jNAB9fCwdCq9SngLzU04BhEqfRCOVOMvxuXnrYg==",
+          "stage": "Counselling",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "online Counselling Portal of BCECE[PCM/PCB/PCMB]-2026",
+          "url": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc5wulgtLg9pWGm9omP884uPShiS0dtQRvyXb/8/Nx4DK",
+          "stage": "Counselling",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "online Counselling Portal of BCECE[CBA/MBA/MCA/PCA]-2026",
+          "url": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdcxyUH/pwQgFfmwZZGPHvTo7ncObmEq4fTE92BPm3sEfF",
+          "stage": "Counselling",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "Rank Card of BCECE-2026",
+          "url": "https://bceceboard.bihar.gov.in/web_RankCard/BCECE2026_RANK_CARD/",
+          "stage": "Result",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "REVISED MOP-UP Round Seat Allotment Result of BCECE[ENGINEERING]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/REV_PCM26_ALT_R3.pdf",
+          "stage": "Result",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "MOP-UP Round Seat Allotment Result of BCECE-JOINT[PCM/PCB/PCMB]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_JT26_ALT_R3.pdf",
+          "stage": "Result",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "MOP-UP Round Seat Allotment Result of BCECE-AGRICULTURE[CBA/MBA/MCA/PCA]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_AGR26_ALT_R3.pdf",
+          "stage": "Result",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "MOP-UP Round Seat Matrix of BCECE[Engineering]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Seat/BC_PCM26_SM_R3.pdf",
+          "stage": "Counselling",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "MOP-UP Round Seat Matrix for BCECE[PCM/PCB/PCMB]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Seat/BC_JT26_SM_R3.pdf",
+          "stage": "Counselling",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "MOP-UP Round Seat Matrix for BCECE[CBA/MBA/MCA/PCA]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Seat/BC_AGR26_SM_R3.pdf",
+          "stage": "Counselling",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "Revised Second Round Seat Allotment Result of BCECE[ENGINEERING]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/PCM26_ALT_REV_R2.pdf",
+          "stage": "Result",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "Second Round Seat Allotment Result of BCECE[ENGINEERING]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/PCM26_ALT_R2.pdf",
+          "stage": "Result",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "Second Round Seat Allotment Result of BCECE-JOINT[PCM/PCB/PCMB]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_JT26_ALT_R2.pdf",
+          "stage": "Result",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "Second Round Seat Allotment Result of BCECE-AGRICULTURE[CBA/MBA/MCA/PCA]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_AGR26_ALT_R2.pdf",
+          "stage": "Result",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "First Round Seat Allotment Result of BCECE[ENGINEERING]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/PCM26_ALT_R1.pdf",
+          "stage": "Result",
+          "seen": "2026-12-31",
+          "archive": false
+        },
+        {
+          "title": "First Round Seat Allotment Result of BCECE-JOINT[PCM/PCB/PCMB]-2026",
+          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_JT26_ALT_R1.pdf",
+          "stage": "Result",
+          "seen": "2026-12-31",
+          "archive": false
+        },
         {
           "title": "BCECE 2026 prospectus",
           "url": "https://bceceboard.bihar.gov.in/pdf_Pros/PROS_BC26.pdf",
           "stage": "Information",
           "seen": "2026-12-26",
           "archive": false
-        },
-        {
-          "title": "online Counselling Portal of BCECE[ENGINEERING]-2026",
-          "url": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWvvSsCkKcG+Kcizck0pVdCvJE10jNAB9fCwdCq9SngLzU04BhEqfRCOVOMvxuXnrYg==",
-          "stage": "Counselling",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "online Counselling Portal of BCECE[PCM/PCB/PCMB]-2026",
-          "url": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc5wulgtLg9pWGm9omP884uPShiS0dtQRvyXb/8/Nx4DK",
-          "stage": "Counselling",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "online Counselling Portal of BCECE[CBA/MBA/MCA/PCA]-2026",
-          "url": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdcxyUH/pwQgFfmwZZGPHvTo7ncObmEq4fTE92BPm3sEfF",
-          "stage": "Counselling",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "Rank Card of BCECE-2026",
-          "url": "https://bceceboard.bihar.gov.in/web_RankCard/BCECE2026_RANK_CARD/",
-          "stage": "Result",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "REVISED MOP-UP Round Seat Allotment Result of BCECE[ENGINEERING]-2026",
-          "url": "https://bceceboard.bihar.gov.in/pdf_Result/REV_PCM26_ALT_R3.pdf",
-          "stage": "Result",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "MOP-UP Round Seat Allotment Result of BCECE-JOINT[PCM/PCB/PCMB]-2026",
-          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_JT26_ALT_R3.pdf",
-          "stage": "Result",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "MOP-UP Round Seat Allotment Result of BCECE-AGRICULTURE[CBA/MBA/MCA/PCA]-2026",
-          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_AGR26_ALT_R3.pdf",
-          "stage": "Result",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "MOP-UP Round Seat Matrix of BCECE[Engineering]-2026",
-          "url": "https://bceceboard.bihar.gov.in/pdf_Seat/BC_PCM26_SM_R3.pdf",
-          "stage": "Counselling",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "MOP-UP Round Seat Matrix for BCECE[PCM/PCB/PCMB]-2026",
-          "url": "https://bceceboard.bihar.gov.in/pdf_Seat/BC_JT26_SM_R3.pdf",
-          "stage": "Counselling",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "MOP-UP Round Seat Matrix for BCECE[CBA/MBA/MCA/PCA]-2026",
-          "url": "https://bceceboard.bihar.gov.in/pdf_Seat/BC_AGR26_SM_R3.pdf",
-          "stage": "Counselling",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "Revised Second Round Seat Allotment Result of BCECE[ENGINEERING]-2026",
-          "url": "https://bceceboard.bihar.gov.in/pdf_Result/PCM26_ALT_REV_R2.pdf",
-          "stage": "Result",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "Second Round Seat Allotment Result of BCECE[ENGINEERING]-2026",
-          "url": "https://bceceboard.bihar.gov.in/pdf_Result/PCM26_ALT_R2.pdf",
-          "stage": "Result",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "Second Round Seat Allotment Result of BCECE-JOINT[PCM/PCB/PCMB]-2026",
-          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_JT26_ALT_R2.pdf",
-          "stage": "Result",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "Second Round Seat Allotment Result of BCECE-AGRICULTURE[CBA/MBA/MCA/PCA]-2026",
-          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_AGR26_ALT_R2.pdf",
-          "stage": "Result",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "First Round Seat Allotment Result of BCECE[ENGINEERING]-2026",
-          "url": "https://bceceboard.bihar.gov.in/pdf_Result/PCM26_ALT_R1.pdf",
-          "stage": "Result",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
-        },
-        {
-          "title": "First Round Seat Allotment Result of BCECE-JOINT[PCM/PCB/PCMB]-2026",
-          "url": "https://bceceboard.bihar.gov.in/pdf_Result/BC_JT26_ALT_R1.pdf",
-          "stage": "Result",
-          "seen": "2026-12-30",
-          "archive": false,
-          "cached": true
         }
       ]
     },
@@ -9538,13 +9707,13 @@
       "sourceType": "guide",
       "detail": "Use the integrated five-year LLB portal for undergraduate admissions.",
       "status": "Directory listing",
-      "portalCheck": null,
+      "portalCheck": "2026-12-31",
       "notices": [
         {
-          "title": "Kerala five-year LLB • 2026 candidate portal",
+          "title": "Integrated Five Year LL.B 2026 - Candidate Portal",
           "url": "https://cee.kerala.gov.in/llb52026/",
           "stage": "Information",
-          "seen": "2026-12-26",
+          "seen": "2026-12-31",
           "archive": false
         }
       ]
@@ -9565,13 +9734,13 @@
       "sourceType": "guide",
       "detail": "The three-year LLB is a separate graduate-entry route. Check candidate notices on the CEE site.",
       "status": "Directory listing",
-      "portalCheck": null,
+      "portalCheck": "2026-12-31",
       "notices": [
         {
-          "title": "Kerala three-year LLB • 2026 candidate portal",
+          "title": "Three Year LL.B 2026 - Candidate Portal",
           "url": "https://cee.kerala.gov.in/llb32026/",
           "stage": "Information",
-          "seen": "2026-12-26",
+          "seen": "2026-12-31",
           "archive": false
         }
       ]
@@ -9888,9 +10057,9 @@
     }
   ],
   "health": {
-    "NTA": "2026-12-31T02:32:47+05:30",
-    "BPSC": null,
-    "Sarkari Result": null
+    "NTA": "2026-12-31T05:19:16+05:30",
+    "BPSC": "2026-12-31T05:19:16+05:30",
+    "Sarkari Result": "2026-12-31T05:19:16+05:30"
   },
   "results": {
     "bpsc-38-2025": "2026-11-23"
@@ -9905,13 +10074,13 @@
     "Haryana PSC": "Unavailable",
     "Himachal Pradesh PSC": "Unavailable",
     "Jammu and Kashmir PSC": "Unavailable",
-    "Jharkhand PSC": "Notices found",
+    "Jharkhand PSC": "Unavailable",
     "Karnataka PSC": "Unavailable",
     "Kerala PSC": "Unavailable",
     "Madhya Pradesh PSC": "Unavailable",
     "Maharashtra PSC": "No matching notices",
     "Manipur PSC": "Notices found",
-    "Meghalaya PSC": "Unavailable",
+    "Meghalaya PSC": "Notices found",
     "Mizoram PSC": "Unavailable",
     "Nagaland PSC": "No matching notices",
     "Odisha PSC": "No matching notices",
@@ -9919,7 +10088,7 @@
     "Rajasthan PSC": "Unavailable",
     "Sikkim PSC": "Unavailable",
     "Tamil Nadu PSC": "Unavailable",
-    "Telangana PSC": "Unavailable",
+    "Telangana PSC": "No matching notices",
     "Tripura PSC": "Unavailable",
     "Uttar Pradesh PSC": "No matching notices",
     "Uttarakhand PSC": "Unavailable",
@@ -9960,7 +10129,7 @@
     "Ministry of Home Affairs": "Notices found",
     "Cabinet Secretariat": "No matching notices",
     "NITI Aayog": "No matching notices",
-    "Ministry of External Affairs": "Unavailable",
+    "Ministry of External Affairs": "No matching notices",
     "Supreme Court of India": "No matching notices",
     "National Legal Services Authority": "No matching notices",
     "Indian Council of Medical Research": "Notices found",
@@ -9973,7 +10142,7 @@
     "National Institute of Open Schooling": "Unavailable",
     "Indian Council of Forestry Research and Education": "No matching notices",
     "Indian Bureau of Mines": "No matching notices",
-    "Geological Survey of India": "Unavailable",
+    "Geological Survey of India": "No matching notices",
     "Survey of India": "No matching notices",
     "National Council of Educational Research and Training": "Unavailable",
     "National Institute of Educational Planning and Administration": "No matching notices",
@@ -9984,11 +10153,11 @@
     "National Board of Examinations in Medical Sciences": "Unavailable",
     "National Institute of Fashion Technology": "No matching notices",
     "Bihar Staff Selection Commission": "Unavailable",
-    "Bihar Technical Service Commission": "Unavailable",
+    "Bihar Technical Service Commission": "No matching notices",
     "Bihar Police Subordinate Services Commission": "Unavailable",
-    "Bihar Central Selection Board of Constable": "Unavailable",
+    "Bihar Central Selection Board of Constable": "Notices found",
     "Bihar School Examination Board": "Unavailable",
-    "Bihar Combined Entrance Competitive Examination Board": "Unavailable",
+    "Bihar Combined Entrance Competitive Examination Board": "Notices found",
     "Uttar Pradesh Subordinate Services Selection Commission": "Unavailable",
     "Uttar Pradesh Police Recruitment and Promotion Board": "No matching notices",
     "UP Joint Entrance Examination Council": "No matching notices",
@@ -10014,10 +10183,10 @@
     "Tamil Nadu Medical Services Recruitment Board": "Unavailable",
     "Telangana EAPCET": "Unavailable",
     "Andhra Pradesh State Council of Higher Education": "Unavailable",
-    "Andhra Pradesh EAPCET": "No matching notices",
+    "Andhra Pradesh EAPCET": "Unavailable",
     "Andhra Pradesh Police": "Unavailable",
     "Odisha Staff Selection Commission": "Unavailable",
-    "Odisha Sub-ordinate Staff Selection Commission": "Unavailable",
+    "Odisha Sub-ordinate Staff Selection Commission": "No matching notices",
     "Odisha Joint Entrance Examination": "No matching notices",
     "West Bengal Joint Entrance Examinations Board": "No matching notices",
     "Jharkhand Staff Selection Commission": "Unavailable",
@@ -10113,7 +10282,7 @@
     "Railway Recruitment Board • Thiruvananthapuram": "Unavailable",
     "OJAS Gujarat": "Unavailable",
     "Himachal Pradesh Rajya Chayan Aayog HPRCA": "Unavailable",
-    "Meghalaya Recruitment": "Unavailable",
+    "Meghalaya Recruitment": "No matching notices",
     "Nagaland Staff Selection Board NSSB": "No matching notices",
     "Ladakh Staff Selection Board": "Unavailable",
     "Gujarat High Court": "Notices found",
@@ -10144,7 +10313,7 @@
     "MPPGCL": "Unavailable",
     "Rajasthan Power Companies": "Unavailable",
     "SJVN": "No matching notices",
-    "Bihar Education Infrastructure BSEIDC": "Unavailable",
+    "Bihar Education Infrastructure BSEIDC": "No matching notices",
     "UPSRTC": "Unavailable",
     "DNH and DD recruitment": "Notices found",
     "Kargil recruitment": "Notices found",
@@ -10157,14 +10326,14 @@
     "Nicobar Forest Division": "No matching notices",
     "SSC": "Unavailable",
     "Railway RRB": "Unavailable",
-    "IBPS recruitment pages": "4 new notices",
+    "IBPS recruitment pages": "2 new notices",
     "SarkariExam": "11 new notices",
     "GovExamTracker railway": "4 new notices",
     "GovExamTracker ssc": "3 new notices",
     "GovExamTracker banking": "1 new notices",
     "GovExamTracker defence": "2 new notices",
-    "Sarkari Result Jobs": "Unavailable",
-    "Sarkari Result Entrance": "Unavailable",
+    "Sarkari Result Jobs": "50 listings",
+    "Sarkari Result Entrance": "8 listings",
     "IndGovtJobs": "54 listings",
     "NIT Warangal": "Official notice checked",
     "UIIC": "Review required",
@@ -10181,7 +10350,7 @@
     "MAHATRANSCO": "Unavailable",
     "UPPCL": "Unavailable",
     "BSPHCL": "No matching notices",
-    "WBSEDCL": "Unavailable",
+    "WBSEDCL": "No matching notices",
     "OPTCL": "No matching notices",
     "APDCL": "Unavailable",
     "KSEB": "Unavailable",
@@ -10196,10 +10365,10 @@
     "IOCL": "Unavailable",
     "GAIL": "Unavailable",
     "SAIL": "No matching notices",
-    "Coal India": "Unavailable",
+    "Coal India": "No matching notices",
     "NLC India": "Unavailable",
     "HAL": "No matching notices",
-    "BPCL": "Unavailable",
+    "BPCL": "No matching notices",
     "HPCL": "No matching notices",
     "Oil India": "Unavailable",
     "RITES": "Unavailable",
@@ -10244,7 +10413,7 @@
     "study:WBJEE": "Official notices",
     "study:GUJCET": "Official notices",
     "study:KCET": "Reviewed references",
-    "study:KEAM": "Reviewed references",
+    "study:KEAM": "Official notices",
     "study:MHT CET": "Reviewed references",
     "study:MHCET Law · Five-year LLB": "Reviewed references",
     "study:TS EAMCET · TG EAPCET": "Reviewed references",
@@ -10262,12 +10431,12 @@
     "study:NID Entrance Exam · MDes": "Reviewed references",
     "study:AILET · LLM": "Reviewed references",
     "study:AP EAPCET": "Reviewed references",
-    "study:BCECE": "Reviewed references",
+    "study:BCECE": "Official notices",
     "study:JCECE": "Reviewed references",
     "study:IISER IAT · BS and BS-MS": "Official notices",
     "study:JENPAS UG": "Official notices",
-    "study:Kerala LLB 5 Year": "Reviewed references",
-    "study:Kerala LLB 3 Year": "Reviewed references",
+    "study:Kerala LLB 5 Year": "Official notices",
+    "study:Kerala LLB 3 Year": "Official notices",
     "study:MAH BHMCT CET": "Reviewed references",
     "study:MAH MHMCT CET": "Reviewed references",
     "study:WB JECA": "Official notices",
