@@ -117,10 +117,25 @@ class Checks(unittest.TestCase):
         from recruitment import notices
         b=dict(name='GSECL',state='Gujarat',kind='State PSU',tags='',url='https://www.gsecl.in/career/')
         html='<a href="/jobs2026.pdf">Recruitment of Trainee Engineers</a>'
-        rows=notices(b,html+html.replace('/jobs','https://example.org/jobs'),2026)
+        rows=notices(b,html+html.replace('/jobs','https://example.org/jobs'),date(2026,12,31))
         self.assertEqual(len(rows),1)
         self.assertEqual(rows[0]['stage'],'Notice')
         self.assertEqual(rows[0]['sector'],'State PSU')
+
+    def test_recruitment_year_rollover(self):
+        from recruitment import notices
+        b=dict(name='GSECL',state='Gujarat',kind='State PSU',tags='',url='https://www.gsecl.in/career/')
+        html="""<a href="/jobs2026.pdf">Recruitment of Trainee Engineers</a>
+        <a href="/future.pdf">Recruitment of Trainee Engineers 2027</a>
+        <a href="/jobs2025.pdf">Recruitment of Trainee Engineers</a>"""
+        for day,expected in [(date(2026,12,31),2),(date(2027,1,1),2),
+                             (date(2027,3,1),2),(date(2027,3,2),1)]:
+            with self.subTest(day=day):
+                items=notices(b,html,day)
+                self.assertEqual(len(items),expected)
+                self.assertTrue(all(i['stage']=='Notice' and not
+                    ({'opens','close','deadline','apply'} & i.keys()) for i in items))
+                self.assertFalse(any(i['url'].endswith('/jobs2025.pdf') for i in items))
 
     def test_gujarat_mirrors(self):
         from recruitment import reconcile_gujarat
@@ -141,6 +156,23 @@ class Checks(unittest.TestCase):
         rows=parse_board('Assam PSC','Assam','https://apsc.nic.in/',raw,date(2026,12,24))
         self.assertEqual(len(rows),1)
         self.assertNotIn('close',rows[0])
+
+    def test_official_notice_year_rollover(self):
+        base='https://bceceboard.bihar.gov.in/'
+        html="""<a href="/pdf_Seat/PGAAC26_SM_R5.pdf">Seat Matrix of PGMAC[AYUSH]-2026 Stray Vacancy Round-II</a>
+        <a href="/new.pdf">Examination notification 2027 for candidates</a>
+        <a href="/old.pdf">Examination notification 2025 for candidates</a>
+        <a href="/date2026.pdf">Recruitment notice for application submission</a>
+        <a href="https://example.com/outside.pdf">Recruitment notice 2026 for candidates</a>"""
+        for day,expected in [(date(2026,12,31),3),(date(2027,1,1),3),
+                             (date(2027,3,1),3),(date(2027,3,2),1)]:
+            with self.subTest(day=day):
+                items=parse_board('BCECEB','Bihar',base,html,day)
+                self.assertEqual(len(items),expected)
+                self.assertTrue(all(i['stage']=='Notice' and not
+                    ({'opens','close','deadline','apply'} & i.keys()) for i in items))
+                self.assertEqual(any(i['url'].endswith('/pdf_Seat/PGAAC26_SM_R5.pdf') for i in items),expected==3)
+                self.assertFalse(any(i['url'].endswith('/old.pdf') for i in items))
 
     def test_result_expiry(self):
         rows=[dict(id='cycle',stage='Applications'),dict(id='next',stage='Result',title='Preliminary result')]

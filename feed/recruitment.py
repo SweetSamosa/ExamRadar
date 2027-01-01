@@ -1,9 +1,10 @@
 """Additional authority notices. Directory entries are never open applications."""
 import hashlib,json,re
 from concurrent.futures import ThreadPoolExecutor
+from datetime import date
 from urllib.parse import urljoin,urlparse
 from bs4 import BeautifulSoup
-from national import collect,DIRECTORY
+from national import collect,DIRECTORY,notice_years
 from official import allowed
 
 COURT={
@@ -16,10 +17,11 @@ def sector(b):
     if 'Staff selection' in b['tags'] and b['state']!='Central':return 'Staff selection'
     if b['kind'] in ('Judiciary','Central PSU','State PSU'):return b['kind']
 
-def notices(b,raw,year):
+def notices(b,raw,today):
     base=b['url']
     soup=BeautifulSoup(raw,'html.parser')
     out={}
+    eligible=notice_years(today)
     for a in soup.select('a[href]'):
         link=a['href'].strip().replace('\\','/').replace(' ','%20')
         if not link:continue
@@ -36,7 +38,7 @@ def notices(b,raw,year):
         if re.search(r'holiday|portal unavailable|promotion to|^order\b|^Hindi Advertisement$|^Detailed Advertisement$|^brief advertisement|unauthorised circulation',title,re.I):continue
         if b['name']=='Gujarat High Court' and re.match('Detailed Advertisement for the Posts of (Gujarati Stenographer|English Stenographer|Translator)',title,re.I):continue
         if not 10<len(title)<650 or not re.search(r'recruit|vacanc|advt|advertis|exam schedule|trainee|civil judge|judicial service|district judge|stenograph|apprentice|engagement of|document verification|notice for DV|staff selection|ભરતી|જાહેરાત',title,re.I):continue
-        if not any(str(y) in title+path for y in (year,year+1)):continue
+        if not any(y in title+path for y in eligible):continue
         row=dict(site=b['name'],state=b['state'],id=url,url=url,title=title[:430],name=title[:85],level=0,stage='Notice',category='Jobs',sector=sector(b),sourceType='authority',status='Official document • Check eligibility and dates')
         if 'civil judge' in title.lower() or 'judicial service' in title.lower():row.update(level=3,sector='Judiciary',eligibility='Check law degree, practice and other conditions in the notice.')
         if b['name']=='Gujarat High Court OJAS':
@@ -62,7 +64,7 @@ def extend(result,old):
     boards=json.loads(DIRECTORY.read_text(encoding='utf8'))
     sources={b['url']:b for b in boards if sector(b) and (sector(b)!='State PCS' or b['state']=='Gujarat')}
     def read(b):
-        try:return notices(b,collect(b['url']),int(result['checked'][:4]))
+        try:return notices(b,collect(b['url']),date.fromisoformat(result['checked'][:10]))
         except Exception:return None
     seen={i['url'] for i in result['items'] if i.get('sourceType')!='publisher'}
     with ThreadPoolExecutor(8) as pool:

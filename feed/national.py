@@ -33,9 +33,17 @@ def collect(url):
             raise ValueError('Unrecognised redirect')
         return decode(response.read(3_000_000),3_000_000)
 
+def notice_years(today):
+    """Allow the previous exam cycle for the first 60 calendar days of the year."""
+    years={str(today.year),str(today.year+1)}
+    if (today-date(today.year,1,1)).days<60:
+        years.add(str(today.year-1))
+    return years
+
 def parse_board(site,state,url,raw,today):
     soup=BeautifulSoup(raw,'html.parser')
     rows={}
+    eligible=notice_years(today)
     for a in soup.select('a[href]'):
         href=urljoin(url,a['href'].strip())
         parts=urlparse(href)
@@ -45,7 +53,7 @@ def parse_board(site,state,url,raw,today):
         if len(title)<20 or len(title)>460 or not re.search(r'exam|notif|recruit|advt|advertis|appoint|vacanc|applicat|corrigendum|interview|answer key',title,re.I):continue
         if irrelevant(title):continue
         years=re.findall(r'20(?:1[0-9]|2[0-9]|3[0-9])',title+' '+parts.path)
-        if not years or str(today.year) not in years and str(today.year+1) not in years:continue
+        if eligible.isdisjoint(years):continue
         rows[href]=dict(id=href,title=title,url=href,site=site,state=state,name=site+' • '+title[:58],stage='Notice',level=0,category='Jobs',status='Official listing • Check PDF for dates')
         if len(rows)>=16:break
     return list(rows.values())
