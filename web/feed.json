@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T12:03:58+05:30",
+  "checked": "2027-01-01T12:49:00+05:30",
   "items": [
     {
       "title": "Display of Provisional Answer Keys and Question Papers with recorded Responses for Answer Key Challenge of Joint CSIR-UGC NET December 2026.",
@@ -4607,11 +4607,19 @@
       "seen": "2027-01-01",
       "officialLinks": [
         {
+          "url": "https://www.neist.res.in/public/storage/documents/1798454264_TE_Advertisement_Full_Final.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://www.neist.res.in/notification",
+          "kind": "Application portal"
+        },
+        {
           "url": "https://www.neist.res.in",
           "kind": "Official site"
         }
       ],
-      "linkChecked": "2026-12-30"
+      "linkChecked": "2027-01-01"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/upsc-advertisement-no-15-2026.html",
@@ -4637,7 +4645,7 @@
           "kind": "Official site"
         }
       ],
-      "linkChecked": "2026-12-25"
+      "linkChecked": "2027-01-01"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/jkdfc-experienced-professionals.html",
@@ -9450,8 +9458,8 @@
     }
   ],
   "health": {
-    "NTA": "2027-01-01T12:03:58+05:30",
-    "BPSC": "2027-01-01T12:03:58+05:30",
+    "NTA": "2027-01-01T12:49:00+05:30",
+    "BPSC": "2027-01-01T12:49:00+05:30",
     "Sarkari Result": null
   },
   "results": {
@@ -9505,7 +9513,7 @@
     "CSIR": "No matching notices",
     "BARC": "Notices found",
     "Department of Atomic Energy": "No matching notices",
-    "NIELIT": "Unavailable",
+    "NIELIT": "No matching notices",
     "AIIMS Exams": "No matching notices",
     "Central Reserve Police Force Recruitment": "Unavailable",
     "Border Security Force": "Unavailable",
@@ -9526,11 +9534,11 @@
     "Supreme Court of India": "No matching notices",
     "National Legal Services Authority": "No matching notices",
     "Indian Council of Medical Research": "Notices found",
-    "National Health Mission": "No matching notices",
+    "National Health Mission": "Unavailable",
     "Prasar Bharati": "No matching notices",
     "National Highways Authority of India": "No matching notices",
     "Central Public Works Department": "Unavailable",
-    "Bureau of Indian Standards": "Unavailable",
+    "Bureau of Indian Standards": "No matching notices",
     "Food Safety and Standards Authority of India": "No matching notices",
     "National Institute of Open Schooling": "Unavailable",
     "Indian Council of Forestry Research and Education": "No matching notices",
@@ -9538,7 +9546,7 @@
     "Geological Survey of India": "Unavailable",
     "Survey of India": "No matching notices",
     "National Council of Educational Research and Training": "Unavailable",
-    "National Institute of Educational Planning and Administration": "No matching notices",
+    "National Institute of Educational Planning and Administration": "Unavailable",
     "Staff Selection Commission Northern Region": "Notices found",
     "Staff Selection Commission Southern Region": "Unavailable",
     "Staff Selection Commission Karnataka Kerala Region": "Unavailable",
@@ -9606,7 +9614,7 @@
     "JEE Main": "No matching notices",
     "NEET UG": "No matching notices",
     "CUET UG": "No matching notices",
-    "CUET PG": "Unavailable",
+    "CUET PG": "No matching notices",
     "UGC NET": "No matching notices",
     "CSIR UGC NET": "No matching notices",
     "JEE Advanced": "No matching notices",
