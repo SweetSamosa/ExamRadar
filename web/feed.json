@@ -1,6 +1,18 @@
 {
-  "checked": "2027-01-01T12:49:00+05:30",
+  "checked": "2027-01-01T23:07:12+05:30",
   "items": [
+    {
+      "title": "Display of Admit Cards for the Candidates of Course Code IMB26_MG250 – SWAYAM July 2026 Semester Examination – reg.",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20270101154558.pdf",
+      "site": "NTA",
+      "category": "Entrance",
+      "stage": "Admit card",
+      "state": "Central",
+      "name": "Display of Admit Cards for the Candidates of Course Code",
+      "level": 0,
+      "id": "https://nta.ac.in/Download/Notice/Notice_20270101154558.pdf",
+      "seen": "2027-01-01"
+    },
     {
       "title": "Display of Provisional Answer Keys and Question Papers with recorded Responses for Answer Key Challenge of Joint CSIR-UGC NET December 2026.",
       "url": "https://nta.ac.in/Download/Notice/Notice_20261231174821.pdf",
@@ -708,18 +720,6 @@
       "name": "Advance City Intimation Slip for the Candidates of Study",
       "level": 0,
       "id": "https://nta.ac.in/Download/Notice/Notice_20261120160752.pdf",
-      "seen": "2027-01-01"
-    },
-    {
-      "title": "Public Notice for Subject-wise schedule of UGC-NET December 2026 Examination-Reg.",
-      "url": "https://nta.ac.in/Download/Notice/Notice_20261119125453.pdf",
-      "site": "NTA",
-      "category": "Jobs",
-      "stage": "Schedule",
-      "state": "Central",
-      "name": "UGC NET • Dec 2026",
-      "level": 4,
-      "id": "UGC NET • Dec 2026",
       "seen": "2027-01-01"
     },
     {
@@ -2073,6 +2073,20 @@
       "seen": "2027-01-01"
     },
     {
+      "id": "https://admission.uod.ac.in/userfiles/downloads/01012027_Corrigendum_Med.pdf",
+      "title": "Corrigendum_Master of Education (M.Ed.)",
+      "url": "https://admission.uod.ac.in/userfiles/downloads/01012027_Corrigendum_Med.pdf",
+      "site": "Delhi University Admissions",
+      "state": "Delhi",
+      "name": "Corrigendum_Master of Education (M.Ed.)",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Entrance",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2027-01-01"
+    },
+    {
       "id": "https://admission.uod.ac.in/userfiles/downloads/28112026-Ph.d.%20Hindi%20Corrigendum%20interview%20Phase%20I,%202026-27%20(1).pdf",
       "title": "Corrigendum for interview",
       "url": "https://admission.uod.ac.in/userfiles/downloads/28112026-Ph.d.%20Hindi%20Corrigendum%20interview%20Phase%20I,%202026-27%20(1).pdf",
@@ -2121,20 +2135,6 @@
       "site": "Delhi University Admissions",
       "state": "Delhi",
       "name": "Answer Key Category 3",
-      "stage": "Notice",
-      "level": 0,
-      "category": "Entrance",
-      "status": "Official listing • Check PDF for dates",
-      "sourceType": "regional",
-      "seen": "2027-01-01"
-    },
-    {
-      "id": "https://admission.uod.ac.in/userfiles/downloads/14122026_ANSWER_KEY_CATEGORY_4.pdf",
-      "title": "Answer Key Category 4",
-      "url": "https://admission.uod.ac.in/userfiles/downloads/14122026_ANSWER_KEY_CATEGORY_4.pdf",
-      "site": "Delhi University Admissions",
-      "state": "Delhi",
-      "name": "Answer Key Category 4",
       "stage": "Notice",
       "level": 0,
       "category": "Entrance",
@@ -2378,6 +2378,66 @@
       "sector": "Judiciary"
     },
     {
+      "id": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/Deposition_Typist_18042026.pdf",
+      "title": "➤ List of candidates shortlisted for the Interview for the posts of Deposition Typist, Court Reader-cum-Deposition Writer and Typist/Copyist for Civil Courts of the State of Jharkhand, under Advt. No. 03/Admn. Misc./2024 [18-04-2026] [PDF, 291 KB]",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/Deposition_Typist_18042026.pdf",
+      "site": "Jharkhand High Court",
+      "state": "Jharkhand",
+      "name": "➤ List of candidates shortlisted for the Interview for the posts of Deposition",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2027-01-01",
+      "sector": "Judiciary"
+    },
+    {
+      "id": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/candidates_shortlisted_13032026.pdf",
+      "title": "➤ List of candidates shortlisted - Assistant/ Clerk of the Civil Courts in the State of Jharkhand - Advt. No. 05/Admn. Misc./2024. [13-03-2026] [PDF, 378 KB]",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/candidates_shortlisted_13032026.pdf",
+      "site": "Jharkhand High Court",
+      "state": "Jharkhand",
+      "name": "➤ List of candidates shortlisted - Assistant/ Clerk of the Civil Courts in the",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2027-01-01",
+      "sector": "Judiciary"
+    },
+    {
+      "id": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/eligible_candidates_interview_12032026.pdf",
+      "title": "➤ List of candidates eligible for interview of Legal Assistant in the High Court legal Services Committee. [12-03-2026] [PDF, 406 KB]",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/eligible_candidates_interview_12032026.pdf",
+      "site": "Jharkhand High Court",
+      "state": "Jharkhand",
+      "name": "➤ List of candidates eligible for interview of Legal Assistant in the High Cou",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2027-01-01",
+      "sector": "Judiciary"
+    },
+    {
+      "id": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/corrigendum_adv_05admn_misc_2024_24022026.pdf",
+      "title": "➤ Corrigendum of Advt. 05/Admn. Misc. /2024. [24-02-2026] [PDF, 247 KB]",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/corrigendum_adv_05admn_misc_2024_24022026.pdf",
+      "site": "Jharkhand High Court",
+      "state": "Jharkhand",
+      "name": "➤ Corrigendum of Advt. 05/Admn. Misc. /2024. [24-02-2026] [PDF, 247 KB]",
+      "stage": "Notice",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official listing • Check PDF for dates",
+      "sourceType": "regional",
+      "seen": "2027-01-01",
+      "sector": "Judiciary"
+    },
+    {
       "id": "https://hcmimphal.nic.in/Documents/Answer key for System Assistant_0001.pdf",
       "title": "Notification regarding the Answer Keys for the written Examination held on 27th December, 2027 for recruitment to the post of System Assistant.",
       "url": "https://hcmimphal.nic.in/Documents/Answer key for System Assistant_0001.pdf",
@@ -2518,6 +2578,34 @@
       "stage": "Notice",
       "state": "Dadra and Nagar Haveli and Daman and Diu",
       "site": "DNH and DD recruitment",
+      "sourceType": "regional",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official notice • Confirm the latest dates with the authority.",
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2027/01/17988062676527.pdf",
+      "url": "https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2027/01/17988062676527.pdf",
+      "title": "Interview of the shortlisted candidates for selection for the position Sector Experts in IT & Data Analytics and Tourism",
+      "name": "Interview of the shortlisted candidates for selection for the position S",
+      "stage": "Notice",
+      "state": "Lakshadweep",
+      "site": "Lakshadweep Administration",
+      "sourceType": "regional",
+      "level": 0,
+      "category": "Jobs",
+      "status": "Official notice • Confirm the latest dates with the authority.",
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2027/01/17988060255896.pdf",
+      "url": "https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2027/01/17988060255896.pdf",
+      "title": "Engagement of Sector Export (Transport) under the State Support Mission (SSM) of NITI Aayog- Re-Notification",
+      "name": "Engagement of Sector Export (Transport) under the State Support Mission ",
+      "stage": "Notice",
+      "state": "Lakshadweep",
+      "site": "Lakshadweep Administration",
       "sourceType": "regional",
       "level": 0,
       "category": "Jobs",
@@ -4547,6 +4635,80 @@
       ]
     },
     {
+      "id": "https://www.indgovtjobs.in/2026/12/railway-level-1-recruitment-2027.html",
+      "name": "Railway Level 1",
+      "title": "Railway Level 1 Recruitment 2027 - Notification for 35600 Group D Posts",
+      "url": "https://www.indgovtjobs.in/2026/12/railway-level-1-recruitment-2027.html",
+      "state": "Central",
+      "site": "IndGovtJobs",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2027-02-03",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2027-01-01",
+      "officialLinks": [
+        {
+          "url": "https://www.rrbapply.gov.in/#/auth/landing",
+          "kind": "Application portal"
+        }
+      ],
+      "linkChecked": "2027-01-01"
+    },
+    {
+      "id": "https://www.indgovtjobs.in/2026/11/asrb-ta-sta-recruitment.html",
+      "name": "ASRB TA STA",
+      "title": "ASRB TA STA Recruitment 2026 - Apply Online for 1393 Posts",
+      "url": "https://www.indgovtjobs.in/2026/11/asrb-ta-sta-recruitment.html",
+      "state": "Central",
+      "site": "IndGovtJobs",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2027-01-06",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2027-01-01",
+      "officialLinks": [
+        {
+          "url": "https://asrb.gov.in/",
+          "kind": "Official site"
+        }
+      ],
+      "linkChecked": "2026-12-31"
+    },
+    {
+      "id": "https://www.indgovtjobs.in/2026/12/nit-arunachal-pradesh-faculty.html",
+      "name": "NIT Arunachal Pradesh Faculty",
+      "title": "NIT Arunachal Pradesh Faculty Recruitment 2027 - Apply Online for 30 Vacancies",
+      "url": "https://www.indgovtjobs.in/2026/12/nit-arunachal-pradesh-faculty.html",
+      "state": "Central",
+      "site": "IndGovtJobs",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2027-02-01",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2027-01-01",
+      "officialLinks": [
+        {
+          "url": "https://api.nitap.ac.in/nitap/documents/cmmopvzkf000007ohp63p4zvb/1797483305066-Faculty_Recruitment_Advertisement_2026_L14.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://api.nitap.ac.in/nitap/documents/cmmopvzkf000007ohp63p4zvb/1797602900572-Faculty_Recruitment_Advertisement_2026_L13A2.pdf",
+          "kind": "Document"
+        },
+        {
+          "url": "https://api.nitap.ac.in/nitap/documents/0BbS3ef3AkCMWtyufXuerYUiii48GSsQ/1798095601513-NOTIFICATION.pdf",
+          "kind": "Document"
+        }
+      ],
+      "linkChecked": "2027-01-01"
+    },
+    {
       "id": "https://www.indgovtjobs.in/2026/12/barc-scientific-officer-recruitment.html",
       "name": "BARC OCES / DGFS Scientific Officer",
       "title": "BARC OCES / DGFS Scientific Officer Recruitment 2027 Apply Online",
@@ -4931,28 +5093,6 @@
       "linkChecked": "2027-01-01"
     },
     {
-      "id": "https://www.indgovtjobs.in/2026/12/railway-level-1-recruitment-2027.html",
-      "name": "Railway Level 1",
-      "title": "Railway Level 1 Recruitment 2027 - Notification for 35600 Group D Posts",
-      "url": "https://www.indgovtjobs.in/2026/12/railway-level-1-recruitment-2027.html",
-      "state": "Central",
-      "site": "IndGovtJobs",
-      "stage": "Check dates",
-      "category": "Jobs",
-      "level": 0,
-      "reportedClose": "2027-02-03",
-      "sourceType": "publisher",
-      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2027-01-01",
-      "officialLinks": [
-        {
-          "url": "https://www.rrbapply.gov.in/#/auth/landing",
-          "kind": "Application portal"
-        }
-      ],
-      "linkChecked": "2027-01-01"
-    },
-    {
       "id": "https://www.indgovtjobs.in/2026/12/bank-of-baroda-deputy-chief-officer.html",
       "name": "Bank of Baroda Deputy Chief Officer Vacancy 2027 - Notification,",
       "title": "Bank of Baroda Deputy Chief Officer Vacancy 2027 - Notification, Online Form",
@@ -5236,36 +5376,6 @@
       "linkChecked": "2026-12-31"
     },
     {
-      "id": "https://www.indgovtjobs.in/2026/12/nit-arunachal-pradesh-faculty.html",
-      "name": "NIT Arunachal Pradesh Faculty",
-      "title": "NIT Arunachal Pradesh Faculty Recruitment 2027 - Apply Online for 30 Vacancies",
-      "url": "https://www.indgovtjobs.in/2026/12/nit-arunachal-pradesh-faculty.html",
-      "state": "Central",
-      "site": "IndGovtJobs",
-      "stage": "Check dates",
-      "category": "Jobs",
-      "level": 0,
-      "reportedClose": "2027-02-01",
-      "sourceType": "publisher",
-      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2027-01-01",
-      "officialLinks": [
-        {
-          "url": "https://api.nitap.ac.in/nitap/documents/cmmopvzkf000007ohp63p4zvb/1797483305066-Faculty_Recruitment_Advertisement_2026_L14.pdf",
-          "kind": "Document"
-        },
-        {
-          "url": "https://api.nitap.ac.in/nitap/documents/cmmopvzkf000007ohp63p4zvb/1797602900572-Faculty_Recruitment_Advertisement_2026_L13A2.pdf",
-          "kind": "Document"
-        },
-        {
-          "url": "https://api.nitap.ac.in/nitap/documents/0BbS3ef3AkCMWtyufXuerYUiii48GSsQ/1798095601513-NOTIFICATION.pdf",
-          "kind": "Document"
-        }
-      ],
-      "linkChecked": "2027-01-01"
-    },
-    {
       "id": "https://www.indgovtjobs.in/2026/12/indian-navy-102-btech-cadet-entry.html",
       "name": "Indian Navy 10+2 B.Tech Cadet Entry Scheme 2027",
       "title": "Indian Navy 10+2 B.Tech Cadet Entry Scheme 2027 - Apply Online for 60 Posts",
@@ -5460,28 +5570,6 @@
       "employer": "NLC India",
       "origin": "https://www.nlcindia.in/",
       "reportedPosts": "74"
-    },
-    {
-      "id": "https://www.indgovtjobs.in/2026/11/asrb-ta-sta-recruitment.html",
-      "name": "ASRB TA STA",
-      "title": "ASRB TA STA Recruitment 2026 - Apply Online for 1393 Posts",
-      "url": "https://www.indgovtjobs.in/2026/11/asrb-ta-sta-recruitment.html",
-      "state": "Central",
-      "site": "IndGovtJobs",
-      "stage": "Check dates",
-      "category": "Jobs",
-      "level": 0,
-      "reportedClose": "2027-01-06",
-      "sourceType": "publisher",
-      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2027-01-01",
-      "officialLinks": [
-        {
-          "url": "https://asrb.gov.in/",
-          "kind": "Official site"
-        }
-      ],
-      "linkChecked": "2026-12-31"
     },
     {
       "id": "https://www.indgovtjobs.in/2026/12/sainik-school-amethi-recruitment-2027.html",
@@ -5695,51 +5783,6 @@
         }
       ],
       "linkChecked": "2026-12-31"
-    },
-    {
-      "id": "https://www.indgovtjobs.in/2026/12/seci-experienced-professionals.html",
-      "name": "SECI Experienced Professionals",
-      "title": "SECI Experienced Professionals Recruitment 2027 - Apply Online for 04 Posts",
-      "url": "https://www.indgovtjobs.in/2026/12/seci-experienced-professionals.html",
-      "state": "Central",
-      "site": "IndGovtJobs",
-      "stage": "Check dates",
-      "category": "Jobs",
-      "level": 0,
-      "reportedClose": "2027-01-15",
-      "sourceType": "publisher",
-      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2027-01-01"
-    },
-    {
-      "id": "https://www.indgovtjobs.in/2026/12/ntpc-limited-executive-internal-audit.html",
-      "name": "NTPC Limited Executive Internal Audit",
-      "title": "NTPC Limited Executive Internal Audit Recruitment 2026 - Apply Online for 03 Posts",
-      "url": "https://www.indgovtjobs.in/2026/12/ntpc-limited-executive-internal-audit.html",
-      "state": "Central",
-      "site": "IndGovtJobs",
-      "stage": "Check dates",
-      "category": "Jobs",
-      "level": 0,
-      "reportedClose": "2027-01-07",
-      "sourceType": "publisher",
-      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2027-01-01",
-      "officialLinks": [
-        {
-          "url": "https://careers.ntpc.co.in/recruitment/",
-          "kind": "Official site"
-        },
-        {
-          "url": "https://careers.ntpc.co.in/",
-          "kind": "Official site"
-        }
-      ],
-      "linkChecked": "2026-12-31",
-      "sector": "Central PSU",
-      "employer": "NTPC Limited",
-      "origin": "https://careers.ntpc.co.in/",
-      "reportedPosts": "03"
     },
     {
       "name": "NIT Warangal • Group A",
@@ -6188,6 +6231,86 @@
       "seen": "2027-01-01"
     },
     {
+      "site": "Jharkhand High Court",
+      "state": "Jharkhand",
+      "id": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/final_result_typist_12052026.pdf",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/final_result_typist_12052026.pdf",
+      "title": "➤ Final result for the posts of Deposition Typist, Court Reader-cum-Deposition Writer and Typist/Copyist for Civil Courts of the State of Jharkhand, vide Advt. No. 03/Admn. Misc./2024 [12-05-2026] [PDF, 549 KB]",
+      "name": "➤ Final result for the posts of Deposition Typist, Court Reader-cum-Deposition Writer",
+      "level": 0,
+      "stage": "Notice",
+      "category": "Jobs",
+      "sector": "Judiciary",
+      "sourceType": "authority",
+      "status": "Official document • Check eligibility and dates",
+      "origin": "https://jharkhandhighcourt.nic.in/",
+      "seen": "2027-01-01"
+    },
+    {
+      "site": "Jharkhand High Court",
+      "state": "Jharkhand",
+      "id": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/Final_Result_Assistant_Civil_Courts_29042026.pdf",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/Final_Result_Assistant_Civil_Courts_29042026.pdf",
+      "title": "➤ Final result for the post of Assistant/ Clerk of Civil Courts in the State of Jharkhand, under Advt. No. 05/Admn. Misc./2024 [29-04-2026] [PDF, 551 KB]",
+      "name": "➤ Final result for the post of Assistant/ Clerk of Civil Courts in the State of Jhark",
+      "level": 0,
+      "stage": "Notice",
+      "category": "Jobs",
+      "sector": "Judiciary",
+      "sourceType": "authority",
+      "status": "Official document • Check eligibility and dates",
+      "origin": "https://jharkhandhighcourt.nic.in/",
+      "seen": "2027-01-01"
+    },
+    {
+      "site": "Jharkhand High Court",
+      "state": "Jharkhand",
+      "id": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/RESULT_LEGAL_ASSISTANT_26032026.pdf",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/RESULT_LEGAL_ASSISTANT_26032026.pdf",
+      "title": "➤ Final result for the post of Legal Assistant on Contractual basis vide Advt. No.01/2026. [26-03-2026] [PDF, 198 KB]",
+      "name": "➤ Final result for the post of Legal Assistant on Contractual basis vide Advt. No.01/",
+      "level": 0,
+      "stage": "Notice",
+      "category": "Jobs",
+      "sector": "Judiciary",
+      "sourceType": "authority",
+      "status": "Official document • Check eligibility and dates",
+      "origin": "https://jharkhandhighcourt.nic.in/",
+      "seen": "2027-01-01"
+    },
+    {
+      "site": "Jharkhand High Court",
+      "state": "Jharkhand",
+      "id": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/merit_list_714_candidate_12032026.pdf",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/merit_list_714_candidate_12032026.pdf",
+      "title": "➤ Merit list of 714 candidates for engagement of Legal Assistant in the High Court legal Services Committee. [12-03-2026] [PDF, 1581 KB]",
+      "name": "➤ Merit list of 714 candidates for engagement of Legal Assistant in the High Court le",
+      "level": 0,
+      "stage": "Notice",
+      "category": "Jobs",
+      "sector": "Judiciary",
+      "sourceType": "authority",
+      "status": "Official document • Check eligibility and dates",
+      "origin": "https://jharkhandhighcourt.nic.in/",
+      "seen": "2027-01-01"
+    },
+    {
+      "site": "Jharkhand High Court",
+      "state": "Jharkhand",
+      "id": "https://jharkhandhighcourt.nic.in/display_pdf/tender/tender%20DAVP%2019112026.pdf",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/tender/tender%20DAVP%2019112026.pdf",
+      "title": "➤ Sealed Tender are invited for empanelment of advertising agency for publication of various advertisements. [18-11-2026] [PDF, 361 KB]",
+      "name": "➤ Sealed Tender are invited for empanelment of advertising agency for publication of ",
+      "level": 0,
+      "stage": "Notice",
+      "category": "Jobs",
+      "sector": "Judiciary",
+      "sourceType": "authority",
+      "status": "Official document • Check eligibility and dates",
+      "origin": "https://jharkhandhighcourt.nic.in/",
+      "seen": "2027-01-01"
+    },
+    {
       "site": "Manipur High Court",
       "state": "Manipur",
       "id": "https://hcmimphal.nic.in/Documents/Answer%20key%20for%20System%20Assistant_0001.pdf",
@@ -6510,10 +6633,10 @@
     {
       "site": "DFCCIL",
       "state": "Central",
-      "id": "https://dfccil.com/upload/VN_51_26_311226_QC6E.pdf",
-      "url": "https://dfccil.com/upload/VN_51_26_311226_QC6E.pdf",
-      "title": "Vacancy Notice No. 51/2026 for the posts of Dy. CPM/PM (Mechanical) at Ahmedabad Unit of DFCCIL on deputation basis.",
-      "name": "Vacancy Notice No. 51/2026 for the posts of Dy. CPM/PM (Mechanical) at Ahmedabad Unit",
+      "id": "https://dfccil.com/upload/Advt-No-03_2027_merged_OUL2.pdf",
+      "url": "https://dfccil.com/upload/Advt-No-03_2027_merged_OUL2.pdf",
+      "title": "Advertisement No. 03/2027 regarding Walk-in Interview for Re-employment of Retired Government Employees in various Department of DFCCIL",
+      "name": "Advertisement No. 03/2027 regarding Walk-in Interview for Re-employment of Retired Go",
       "level": 0,
       "stage": "Notice",
       "category": "Jobs",
@@ -6526,10 +6649,10 @@
     {
       "site": "DFCCIL",
       "state": "Central",
-      "id": "https://dfccil.com/upload/VN_50_26_311226_C3F9.pdf",
-      "url": "https://dfccil.com/upload/VN_50_26_311226_C3F9.pdf",
-      "title": "Vacancy Notice No. 50/2026 for the post of General Manager (Mechanical) at Corporate Office, DFCCIL on deputation basis.",
-      "name": "Vacancy Notice No. 50/2026 for the post of General Manager (Mechanical) at Corporate ",
+      "id": "https://dfccil.com/upload/Advt-No-02_2027_merged_ZP80.pdf",
+      "url": "https://dfccil.com/upload/Advt-No-02_2027_merged_ZP80.pdf",
+      "title": "Advertisement No. 02/2027 regarding Walk-in Interview for Re-employment of Retired Government Employees in Mechanical Department of DFCCIL",
+      "name": "Advertisement No. 02/2027 regarding Walk-in Interview for Re-employment of Retired Go",
       "level": 0,
       "stage": "Notice",
       "category": "Jobs",
@@ -7489,85 +7612,95 @@
       "sourceType": "guide",
       "detail": "IIT Bombay lists the examination on 17 January 2027 and the planned result date as 6 March 2027. Admission applications are separate.",
       "status": "Directory listing",
-      "portalCheck": "2027-01-01",
+      "portalCheck": null,
       "examDate": "2027-01-17",
       "notices": [
-        {
-          "title": "Registration",
-          "url": "https://www.uceed.iitb.ac.in/2027/registration.html",
-          "stage": "Registration",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Important Dates",
-          "url": "https://www.uceed.iitb.ac.in/2027/important-dates.html",
-          "stage": "Schedule",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Eligibility for Exam",
-          "url": "https://www.uceed.iitb.ac.in/2027/eligibility-exam.html",
-          "stage": "Eligibility",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Syllabus",
-          "url": "https://www.uceed.iitb.ac.in/2027/syllabus.html",
-          "stage": "Information",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Admit Card",
-          "url": "https://www.uceed.iitb.ac.in/2027/admit-card.html",
-          "stage": "Admit card",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Admission Schedule",
-          "url": "https://www.uceed.iitb.ac.in/2027/admission-schedule.html",
-          "stage": "Schedule",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Eligibility for Admission",
-          "url": "https://www.uceed.iitb.ac.in/2027/eligibility-admission.html",
-          "stage": "Eligibility",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Seat Allotment",
-          "url": "https://www.uceed.iitb.ac.in/2027/seat-allotment.html",
-          "stage": "Counselling",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Information Brochure",
-          "url": "https://www.uceed.iitb.ac.in/2027/assets/downloads/docs/UCEED2027_Information_Brochure.pdf#view=FitV",
-          "stage": "Information",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Results March 06, 2027 View Results and download Score Card from the Candidate Portal",
-          "url": "https://www.uceed.iitb.ac.in/2027/results.html",
-          "stage": "Result",
-          "seen": "2027-01-01",
-          "archive": false
-        },
         {
           "title": "UCEED 2027 examination and BDes admission timeline",
           "url": "https://www.uceed.iitb.ac.in/2027/",
           "stage": "Schedule",
           "seen": "2026-12-26",
           "archive": false
+        },
+        {
+          "title": "Registration",
+          "url": "https://www.uceed.iitb.ac.in/2027/registration.html",
+          "stage": "Registration",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Important Dates",
+          "url": "https://www.uceed.iitb.ac.in/2027/important-dates.html",
+          "stage": "Schedule",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Eligibility for Exam",
+          "url": "https://www.uceed.iitb.ac.in/2027/eligibility-exam.html",
+          "stage": "Eligibility",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Syllabus",
+          "url": "https://www.uceed.iitb.ac.in/2027/syllabus.html",
+          "stage": "Information",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Admit Card",
+          "url": "https://www.uceed.iitb.ac.in/2027/admit-card.html",
+          "stage": "Admit card",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Admission Schedule",
+          "url": "https://www.uceed.iitb.ac.in/2027/admission-schedule.html",
+          "stage": "Schedule",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Eligibility for Admission",
+          "url": "https://www.uceed.iitb.ac.in/2027/eligibility-admission.html",
+          "stage": "Eligibility",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Seat Allotment",
+          "url": "https://www.uceed.iitb.ac.in/2027/seat-allotment.html",
+          "stage": "Counselling",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Information Brochure",
+          "url": "https://www.uceed.iitb.ac.in/2027/assets/downloads/docs/UCEED2027_Information_Brochure.pdf#view=FitV",
+          "stage": "Information",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Results March 06, 2027 View Results and download Score Card from the Candidate Portal",
+          "url": "https://www.uceed.iitb.ac.in/2027/results.html",
+          "stage": "Result",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
         }
       ]
     },
@@ -8466,85 +8599,95 @@
       "sourceType": "guide",
       "detail": "The exam is scheduled for 17 January 2027, 9 AM to noon. Admit card download is scheduled from 1 January 2027 at 1 PM.",
       "status": "Directory listing",
-      "portalCheck": "2027-01-01",
+      "portalCheck": null,
       "examDate": "2027-01-17",
       "notices": [
-        {
-          "title": "Information Brochure",
-          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED2027_Brochure.pdf",
-          "stage": "Information",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Registration Portal",
-          "url": "https://ceedapp.iitb.ac.in/",
-          "stage": "Registration",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "CEED 2027 Information Brochure",
-          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED2027_Brochure.pdf#view=FitV",
-          "stage": "Information",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Answer Key",
-          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2026_Answer_Key.pdf#view=FitV",
-          "stage": "Answer key",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Answer Key",
-          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2025_Answer_Key.pdf#view=FitV",
-          "stage": "Answer key",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Answer Key",
-          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2024_Answer_Key.pdf#view=FitV",
-          "stage": "Answer key",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Answer Key",
-          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2023_Answer_Key.pdf#view=FitV",
-          "stage": "Answer key",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Answer Key",
-          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2022_Answer_Key.pdf#view=FitV",
-          "stage": "Answer key",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Answer Key",
-          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2021_Final_Answer_Keys.pdf",
-          "stage": "Answer key",
-          "seen": "2027-01-01",
-          "archive": false
-        },
-        {
-          "title": "Answer Key",
-          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED2020ans.pdf",
-          "stage": "Answer key",
-          "seen": "2027-01-01",
-          "archive": false
-        },
         {
           "title": "CEED 2027 key dates and answer key timeline",
           "url": "https://www.ceed.iitb.ac.in/2027/",
           "stage": "Schedule",
           "seen": "2026-12-26",
           "archive": false
+        },
+        {
+          "title": "Information Brochure",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED2027_Brochure.pdf",
+          "stage": "Information",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Registration Portal",
+          "url": "https://ceedapp.iitb.ac.in/",
+          "stage": "Registration",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "CEED 2027 Information Brochure",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED2027_Brochure.pdf#view=FitV",
+          "stage": "Information",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Answer Key",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2026_Answer_Key.pdf#view=FitV",
+          "stage": "Answer key",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Answer Key",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2025_Answer_Key.pdf#view=FitV",
+          "stage": "Answer key",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Answer Key",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2024_Answer_Key.pdf#view=FitV",
+          "stage": "Answer key",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Answer Key",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2023_Answer_Key.pdf#view=FitV",
+          "stage": "Answer key",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Answer Key",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2022_Answer_Key.pdf#view=FitV",
+          "stage": "Answer key",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Answer Key",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2021_Final_Answer_Keys.pdf",
+          "stage": "Answer key",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
+        },
+        {
+          "title": "Answer Key",
+          "url": "https://www.ceed.iitb.ac.in/2027/downloads/CEED2020ans.pdf",
+          "stage": "Answer key",
+          "seen": "2027-01-01",
+          "archive": false,
+          "cached": true
         }
       ]
     },
@@ -9458,8 +9601,8 @@
     }
   ],
   "health": {
-    "NTA": "2027-01-01T12:49:00+05:30",
-    "BPSC": "2027-01-01T12:49:00+05:30",
+    "NTA": "2027-01-01T23:07:12+05:30",
+    "BPSC": "2027-01-01T23:07:12+05:30",
     "Sarkari Result": null
   },
   "results": {
@@ -9534,7 +9677,7 @@
     "Supreme Court of India": "No matching notices",
     "National Legal Services Authority": "No matching notices",
     "Indian Council of Medical Research": "Notices found",
-    "National Health Mission": "Unavailable",
+    "National Health Mission": "No matching notices",
     "Prasar Bharati": "No matching notices",
     "National Highways Authority of India": "No matching notices",
     "Central Public Works Department": "Unavailable",
@@ -9546,7 +9689,7 @@
     "Geological Survey of India": "Unavailable",
     "Survey of India": "No matching notices",
     "National Council of Educational Research and Training": "Unavailable",
-    "National Institute of Educational Planning and Administration": "Unavailable",
+    "National Institute of Educational Planning and Administration": "No matching notices",
     "Staff Selection Commission Northern Region": "Notices found",
     "Staff Selection Commission Southern Region": "Unavailable",
     "Staff Selection Commission Karnataka Kerala Region": "Unavailable",
@@ -9584,7 +9727,7 @@
     "Tamil Nadu Medical Services Recruitment Board": "Unavailable",
     "Telangana EAPCET": "Unavailable",
     "Andhra Pradesh State Council of Higher Education": "Unavailable",
-    "Andhra Pradesh EAPCET": "No matching notices",
+    "Andhra Pradesh EAPCET": "Unavailable",
     "Andhra Pradesh Police": "Unavailable",
     "Odisha Staff Selection Commission": "Unavailable",
     "Odisha Sub-ordinate Staff Selection Commission": "No matching notices",
@@ -9622,8 +9765,8 @@
     "IIT JAM": "No matching notices",
     "CAT": "No matching notices",
     "CLAT": "No matching notices",
-    "UCEED": "No matching notices",
-    "CEED": "No matching notices",
+    "UCEED": "Unavailable",
+    "CEED": "Unavailable",
     "TS ICET": "Unavailable",
     "CTET": "No matching notices",
     "BHU Admissions": "No matching notices",
@@ -9701,7 +9844,7 @@
     "Karnataka High Court": "Unavailable",
     "Andhra Pradesh High Court": "Notices found",
     "Telangana High Court": "Unavailable",
-    "Jharkhand High Court": "Unavailable",
+    "Jharkhand High Court": "Notices found",
     "Chhattisgarh High Court": "Unavailable",
     "Gauhati High Court": "Unavailable",
     "Meghalaya High Court": "No matching notices",
@@ -9727,7 +9870,7 @@
     "Nicobar Forest Division": "No matching notices",
     "SSC": "Unavailable",
     "Railway RRB": "Unavailable",
-    "IBPS recruitment pages": "0 new notices",
+    "IBPS recruitment pages": "Unavailable",
     "SarkariExam": "3 new notices",
     "GovExamTracker railway": "5 new notices",
     "GovExamTracker ssc": "3 new notices",
@@ -9735,7 +9878,7 @@
     "GovExamTracker defence": "2 new notices",
     "Sarkari Result Jobs": "Unavailable",
     "Sarkari Result Entrance": "Unavailable",
-    "IndGovtJobs": "52 listings",
+    "IndGovtJobs": "50 listings",
     "NIT Warangal": "Official notice checked",
     "UIIC": "Review required",
     "Gujarat Public Service Commission": "Unavailable",
@@ -9761,14 +9904,14 @@
     "NHPC": "No matching notices",
     "BHEL": "Unavailable",
     "BEL": "Unavailable",
-    "ONGC": "No matching notices",
+    "ONGC": "Unavailable",
     "Power Grid PGCIL": "Notices found",
     "IOCL": "Unavailable",
     "GAIL": "Unavailable",
     "SAIL": "No matching notices",
     "Coal India": "Unavailable",
     "NLC India": "Unavailable",
-    "HAL": "Unavailable",
+    "HAL": "No matching notices",
     "BPCL": "Unavailable",
     "HPCL": "No matching notices",
     "Oil India": "Unavailable",
@@ -9806,7 +9949,7 @@
     "study:NEST": "Reviewed references",
     "study:NATA": "Reviewed references",
     "study:NCHMCT JEE": "Official notices",
-    "study:UCEED": "Official notices",
+    "study:UCEED": "Reviewed references",
     "study:NID Entrance Exam · BDes": "Reviewed references",
     "study:NIFT Entrance Exam · BDes and BFTech": "Official notices",
     "study:CLAT · UG": "Official notices",
@@ -9823,7 +9966,7 @@
     "study:CMAT": "Official notices",
     "study:IIT JAM": "Official notices",
     "study:GATE": "Official notices",
-    "study:CEED": "Official notices",
+    "study:CEED": "Reviewed references",
     "study:NEET PG": "Reviewed references",
     "study:GPAT": "Reviewed references",
     "study:MAH MCA CET": "Reviewed references",
