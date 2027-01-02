@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-02T05:23:35+05:30",
+  "checked": "2027-01-02T12:19:55+05:30",
   "items": [
     {
       "title": "Display of Admit Cards for the Candidates of Course Code IMB26_MG250 – SWAYAM July 2026 Semester Examination – reg.",
@@ -4544,6 +4544,21 @@
       ]
     },
     {
+      "id": "https://www.indgovtjobs.in/2026/12/mprdc-agm-and-computer-technician.html",
+      "name": "MPRDC AGM and Computer Technician",
+      "title": "MPRDC AGM and Computer Technician Recruitment 2026 - Apply Online for 48 Posts",
+      "url": "https://www.indgovtjobs.in/2026/12/mprdc-agm-and-computer-technician.html",
+      "state": "Other",
+      "site": "IndGovtJobs",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2027-01-03",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2027-01-02"
+    },
+    {
       "id": "https://www.indgovtjobs.in/2026/12/railway-level-1-recruitment-2027.html",
       "name": "Railway Level 1",
       "title": "Railway Level 1 Recruitment 2027 - Notification for 35600 Group D Posts",
@@ -5281,6 +5296,22 @@
       "linkChecked": "2027-01-02"
     },
     {
+      "id": "https://www.indgovtjobs.in/2026/12/gujarat-high-court-stenographer.html",
+      "name": "Gujarat High Court Stenographer & Translator",
+      "title": "Gujarat High Court Stenographer & Translator Recruitment 2027 - Apply Online for 237 Posts",
+      "url": "https://www.indgovtjobs.in/2026/12/gujarat-high-court-stenographer.html",
+      "state": "Gujarat",
+      "site": "IndGovtJobs",
+      "stage": "Check dates",
+      "category": "Jobs",
+      "level": 0,
+      "reportedClose": "2027-01-20",
+      "sourceType": "publisher",
+      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
+      "seen": "2027-01-02",
+      "sector": "Judiciary"
+    },
+    {
       "id": "https://www.indgovtjobs.in/2026/12/indian-navy-ssc-officer-recruitment.html",
       "name": "Indian Navy SSC Officer",
       "title": "Indian Navy SSC Officer Recruitment 2027 - Apply Online for 270 Vacancies",
@@ -5606,36 +5637,6 @@
         },
         {
           "url": "https://cihts.ac.in/",
-          "kind": "Official site"
-        }
-      ],
-      "linkChecked": "2027-01-02"
-    },
-    {
-      "id": "https://www.indgovtjobs.in/2026/12/ichr-jrf-recruitment.html",
-      "name": "ICHR JRF",
-      "title": "ICHR JRF Recruitment 2026-27 Apply Online for 80 Posts",
-      "url": "https://www.indgovtjobs.in/2026/12/ichr-jrf-recruitment.html",
-      "state": "Central",
-      "site": "IndGovtJobs",
-      "stage": "Check dates",
-      "category": "Jobs",
-      "level": 0,
-      "reportedClose": "2027-01-22",
-      "sourceType": "publisher",
-      "status": "Publisher listing only. Confirm dates and eligibility with the organising authority.",
-      "seen": "2027-01-02",
-      "officialLinks": [
-        {
-          "url": "https://ichr.ac.in/assets/upload-pdf/Notification-for-ICHR-JRF-2026-27.pdf",
-          "kind": "Document"
-        },
-        {
-          "url": "https://ichr.ac.in/assets/upload-pdf/Application-Form-for-ICHR-JRF-2026-27.docx",
-          "kind": "Application portal"
-        },
-        {
-          "url": "https://ichr.ac.in/",
           "kind": "Official site"
         }
       ],
@@ -9458,8 +9459,8 @@
     }
   ],
   "health": {
-    "NTA": "2027-01-02T05:23:35+05:30",
-    "BPSC": "2027-01-02T05:23:35+05:30",
+    "NTA": "2027-01-02T12:19:55+05:30",
+    "BPSC": "2027-01-02T12:19:55+05:30",
     "Sarkari Result": null
   },
   "results": {
@@ -9534,7 +9535,7 @@
     "Supreme Court of India": "No matching notices",
     "National Legal Services Authority": "No matching notices",
     "Indian Council of Medical Research": "Notices found",
-    "National Health Mission": "No matching notices",
+    "National Health Mission": "Unavailable",
     "Prasar Bharati": "No matching notices",
     "National Highways Authority of India": "No matching notices",
     "Central Public Works Department": "Unavailable",
@@ -9797,7 +9798,7 @@
     "Tamil Nadu Newsprint TNPL": "No matching notices",
     "Shiksha entrance index": "Reviewed index 2026-12-26 • 30 exams",
     "Collegedunia entrance index": "Reviewed index 2026-12-26 • 18 exams",
-    "AglaSem entrance index": "Public index • 39 exams",
+    "AglaSem entrance index": "Public index • 38 exams",
     "study:JEE Main": "Official notices",
     "study:JEE Advanced": "Official notices",
     "study:NEET UG": "Official notices",
